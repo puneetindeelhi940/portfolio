@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T05:16:48Z",
+  "generated_at": "2026-11-29T16:40:50Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -88,11 +88,11 @@
     },
     {
       "n": 11,
-      "claim": "AI Companies Give ‘Creepy’ Vibes Owing To Americans’ Lost Sense Of Purpose, Tim Dillon Speculates",
+      "claim": "WSJ, Israeli TV Expose Alleged IDF Use Of Palestinians As Human Shields During Gaza War",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/11/28/tim-dillon-show-artificial-intelligence-companies-creepy-vibes-americans-lost-sense-purpose",
-      "topic": "Tech / AI"
+      "url": "https://dailycaller.com/2026/11/29/idf-palestinians-human-shields-gaza-israeli-tv-report",
+      "topic": "World"
     },
     {
       "n": 12,
@@ -146,27 +146,27 @@
   "reliable": [
     {
       "n": 1,
-      "headline": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "headline": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-      "topic": "Politics",
-      "published": "2026-11-29T04:12:53+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-11-29T14:47:03+00:00"
     },
     {
       "n": 2,
-      "headline": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+      "headline": "College Board says hackers likely used AI to access student accounts",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
-      "topic": "Money",
-      "published": "2026-11-29T02:03:19+00:00"
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+      "topic": "Tech / AI",
+      "published": "2026-11-29T16:32:50+00:00"
     },
     {
       "n": 3,
-      "headline": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
+      "headline": "U.S. shoppers spent billions on Black Friday while seeking wide-ranging deals",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment",
+      "url": "https://www.pbs.org/newshour/economy/u-s-shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals",
       "topic": "Trending",
-      "published": "2026-11-28T22:57:54+00:00"
+      "published": "2026-11-29T16:25:33+00:00"
     },
     {
       "n": 4,
@@ -178,11 +178,11 @@
     },
     {
       "n": 5,
-      "headline": "Bondi beach attack hero receives Australia's civilian bravery award",
+      "headline": "Israel: Eisenkot, Netanyahu hold 'unity government' talks",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/bondi-beach-attack-hero-receives-australia-s-civilian-bravery-award/a-80088957?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-11-29T04:00:00+00:00"
+      "url": "https://www.dw.com/en/israel-eisenkot-netanyahu-hold-unity-government-talks/a-80090741?maca=en-rss-en-all-1573-rdf",
+      "topic": "World",
+      "published": "2026-11-29T15:39:00+00:00"
     },
     {
       "n": 6,
@@ -194,19 +194,19 @@
     },
     {
       "n": 7,
-      "headline": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+      "headline": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
       "topic": "Trending",
-      "published": "2026-11-28T22:30:32+00:00"
+      "published": "2026-11-29T13:31:15+00:00"
     },
     {
       "n": 8,
-      "headline": "Voters delivered a rebuke. But Trump is sticking to his agenda",
+      "headline": "Mike Love, co-founder of the Beach Boys, has died at 85",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda",
-      "topic": "Politics",
-      "published": "2026-11-28T22:29:03+00:00"
+      "url": "https://www.pbs.org/newshour/arts/mike-love-co-founder-of-the-beach-boys-has-died-at-85",
+      "topic": "Celebrity",
+      "published": "2026-11-29T16:15:15+00:00"
     },
     {
       "n": 9,
@@ -218,11 +218,11 @@
     },
     {
       "n": 10,
-      "headline": "UN expert Albanese arrives in Mexico after Costa Rica denied entry",
+      "headline": "Kurds in the Middle East: Does 2026 mark the end of all political hopes?",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf",
-      "topic": "World",
-      "published": "2026-11-29T01:15:00+00:00"
+      "url": "https://www.dw.com/en/kurds-in-the-middle-east-does-2026-mark-the-end-of-all-political-hopes/a-80073867?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-11-29T14:33:00+00:00"
     },
     {
       "n": 11,
@@ -234,19 +234,19 @@
     },
     {
       "n": 12,
-      "headline": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+      "headline": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
       "topic": "Trending",
-      "published": "2026-11-28T17:32:26+00:00"
+      "published": "2026-11-29T12:00:00+00:00"
     },
     {
       "n": 13,
-      "headline": "Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region",
+      "headline": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/rivers-overflow-in-peru-and-ecuador-as-a-powerful-el-nino-drenches-the-region",
+      "url": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment",
       "topic": "Trending",
-      "published": "2026-11-28T21:41:52+00:00"
+      "published": "2026-11-28T22:57:54+00:00"
     },
     {
       "n": 14,
@@ -258,27 +258,27 @@
     },
     {
       "n": 15,
-      "headline": "Amid Russian strikes, Ukraine restricts reporting on their impact",
+      "headline": "Why are there so many systems for tracking inequality and deprivation?",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/why-are-there-so-many-systems-for-tracking-inequality-and-deprivation/a-80027986?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-11-28T22:44:00+00:00"
+      "published": "2026-11-29T13:51:00+00:00"
     },
     {
       "n": 16,
-      "headline": "Google halts 'illegal construction' of Belgian AI data centre",
+      "headline": "Switzerland votes to ease strict arms export rules",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-      "topic": "Tech / AI",
-      "published": "2026-11-29T02:28:05+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-11-29T14:09:46+00:00"
     },
     {
       "n": 17,
-      "headline": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+      "headline": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
-      "topic": "Science",
-      "published": "2026-11-28T14:28:45+00:00"
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+      "topic": "World",
+      "published": "2026-11-29T11:46:08+00:00"
     }
   ]
 }
