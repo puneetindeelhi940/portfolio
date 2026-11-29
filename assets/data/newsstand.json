@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:34:39Z",
+  "generated_at": "2026-11-29T05:16:48Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -16,10 +16,10 @@
     },
     {
       "n": 2,
-      "claim": "Did Trump offer press secretary job to wrong Dana White?",
+      "claim": "Did Trump not renew Biden-era funding for air traffic control upgrades?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/news/2026/11/09/trump-press-secretary-dana-white/",
+      "url": "https://www.snopes.com/fact-check/trump-biden-air-traffic-control/",
       "topic": "Politics"
     },
     {
@@ -32,11 +32,11 @@
     },
     {
       "n": 4,
-      "claim": "GOP Senator Deb Fischer’s Late Husband Died By Suicide",
+      "claim": "Mexican President Blasts DEA, Says New Narcoterrorism Hotline Is ‘Interference’ In Her Country’s Affairs",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/11/27/deb-fischer-husband-bruce-died-suicide",
-      "topic": "Celebrity"
+      "url": "https://dailycaller.com/2026/11/28/new-united-states-drug-enforcement-agency-tip-line-mexico-prompts-diplomatic-rebuke-claudia-sheinbaum",
+      "topic": "Politics"
     },
     {
       "n": 5,
@@ -72,10 +72,10 @@
     },
     {
       "n": 9,
-      "claim": "Did Katie Miller say car seat mandates would 'kill the birth rate'?",
+      "claim": "14 otherworldly rumors about UFOs and aliens",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/kate-miller-car-seats/",
+      "url": "https://www.snopes.com/collections/otherworldly-aliens-ufo-uap/",
       "topic": "Trending"
     },
     {
@@ -88,11 +88,11 @@
     },
     {
       "n": 11,
-      "claim": "Congress Gives Mercedes-Benz Days To Explain Its Chinese Investors As Car Ban Push Gains Ground",
+      "claim": "AI Companies Give ‘Creepy’ Vibes Owing To Americans’ Lost Sense Of Purpose, Tim Dillon Speculates",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/11/28/mercedes-benz-chinese-cars-ban-bernie-moreno-elissa-slotkin-john-moolenaar-teamsters",
-      "topic": "Politics"
+      "url": "https://dailycaller.com/2026/11/28/tim-dillon-show-artificial-intelligence-companies-creepy-vibes-americans-lost-sense-purpose",
+      "topic": "Tech / AI"
     },
     {
       "n": 12,
@@ -128,11 +128,11 @@
     },
     {
       "n": 16,
-      "claim": "Real video of NYC lawmaker Jordan Wright's eye roll fuels lizard conspiracy theory",
+      "claim": "Did Trump offer press secretary job to wrong Dana White?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/nyc-assemblyman-eye-roll-lizard/",
-      "topic": "Trending"
+      "url": "https://www.snopes.com/news/2026/11/09/trump-press-secretary-dana-white/",
+      "topic": "Politics"
     },
     {
       "n": 17,
@@ -146,27 +146,27 @@
   "reliable": [
     {
       "n": 1,
-      "headline": "Argentina's bid to stop Falklands oil drilling rejected",
+      "headline": "Israeli leadership rivals to hold critical talks to break election deadlock",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-11-28T13:36:36+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "topic": "Politics",
+      "published": "2026-11-29T04:12:53+00:00"
     },
     {
       "n": 2,
-      "headline": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+      "headline": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
-      "topic": "Science",
-      "published": "2026-11-28T14:28:45+00:00"
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+      "topic": "Money",
+      "published": "2026-11-29T02:03:19+00:00"
     },
     {
       "n": 3,
-      "headline": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
+      "headline": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa",
+      "url": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment",
       "topic": "Trending",
-      "published": "2026-11-28T16:07:23+00:00"
+      "published": "2026-11-28T22:57:54+00:00"
     },
     {
       "n": 4,
@@ -178,35 +178,35 @@
     },
     {
       "n": 5,
-      "headline": "Germany news: Leftist BSW rules out limiting ties with far-right AfD",
+      "headline": "Bondi beach attack hero receives Australia's civilian bravery award",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/germany-news-leftist-bsw-rules-out-limiting-ties-with-far-right-afd/live-80084280?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/bondi-beach-attack-hero-receives-australia-s-civilian-bravery-award/a-80088957?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-11-28T15:30:00+00:00"
+      "published": "2026-11-29T04:00:00+00:00"
     },
     {
       "n": 6,
-      "headline": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "headline": "They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2026-11-28T10:34:58+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+      "topic": "Health",
+      "published": "2026-11-28T23:14:55+00:00"
     },
     {
       "n": 7,
-      "headline": "Perspective: A hero's name lives on",
+      "headline": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
       "topic": "Trending",
-      "published": "2026-11-28T13:00:00+00:00"
+      "published": "2026-11-28T22:30:32+00:00"
     },
     {
       "n": 8,
-      "headline": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Middle East news",
+      "headline": "Voters delivered a rebuke. But Trump is sticking to his agenda",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-middle-east-news",
-      "topic": "World",
-      "published": "2026-11-28T15:53:36+00:00"
+      "url": "https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda",
+      "topic": "Politics",
+      "published": "2026-11-28T22:29:03+00:00"
     },
     {
       "n": 9,
@@ -218,35 +218,35 @@
     },
     {
       "n": 10,
-      "headline": "AI-generated lawsuits flood German courts",
+      "headline": "UN expert Albanese arrives in Mexico after Costa Rica denied entry",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/ai-generated-lawsuits-flood-german-courts/a-80076247?maca=en-rss-en-all-1573-rdf",
-      "topic": "Tech / AI",
-      "published": "2026-11-28T14:13:00+00:00"
+      "url": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf",
+      "topic": "World",
+      "published": "2026-11-29T01:15:00+00:00"
     },
     {
       "n": 11,
-      "headline": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "headline": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-11-28T14:10:01+00:00"
+      "published": "2026-11-29T02:17:31+00:00"
     },
     {
       "n": 12,
-      "headline": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+      "headline": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
       "topic": "Trending",
-      "published": "2026-11-28T11:32:37+00:00"
+      "published": "2026-11-28T17:32:26+00:00"
     },
     {
       "n": 13,
-      "headline": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
+      "headline": "Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media",
-      "topic": "Politics",
-      "published": "2026-11-28T15:38:03+00:00"
+      "url": "https://www.pbs.org/newshour/world/rivers-overflow-in-peru-and-ecuador-as-a-powerful-el-nino-drenches-the-region",
+      "topic": "Trending",
+      "published": "2026-11-28T21:41:52+00:00"
     },
     {
       "n": 14,
@@ -258,27 +258,27 @@
     },
     {
       "n": 15,
-      "headline": "Azerbaijan's opposition leader Ali Karimli: A year behind bars",
+      "headline": "Amid Russian strikes, Ukraine restricts reporting on their impact",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/azerbaijan-s-opposition-leader-ali-karimli-a-year-behind-bars/a-80036095?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-11-28T12:52:00+00:00"
+      "published": "2026-11-28T22:44:00+00:00"
     },
     {
       "n": 16,
-      "headline": "Spanish PM and rivals rally supporters in final pitch for votes",
+      "headline": "Google halts 'illegal construction' of Belgian AI data centre",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-11-27T21:55:53+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "topic": "Tech / AI",
+      "published": "2026-11-29T02:28:05+00:00"
     },
     {
       "n": 17,
-      "headline": "New wave of Democratic attorneys general may reshape the justice system",
+      "headline": "COP31 climate talks fail to reach an agreement on fossil fuel language",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas",
-      "topic": "Trending",
-      "published": "2026-11-28T10:00:00+00:00"
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+      "topic": "Science",
+      "published": "2026-11-28T14:28:45+00:00"
     }
   ]
 }
