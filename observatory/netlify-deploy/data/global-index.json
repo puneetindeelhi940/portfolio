@@ -1,19 +1,19 @@
 {
   "composite_index": {
-    "current_value": 7.2,
-    "previous_value": 7.1,
-    "change_pct": 1.4,
-    "trend": "rising",
-    "ai_contribution_ppt": 1.2,
-    "description": "AI contributed approximately 1.2 percentage points to technology inflation globally this quarter.",
+    "current_value": 7.1,
+    "previous_value": 7.2,
+    "change_pct": -1.4,
+    "trend": "falling",
+    "ai_contribution_ppt": 1.1,
+    "description": "AI contributed approximately 1.1 percentage points to technology inflation globally this quarter.",
     "period": "Q2 2026"
   },
   "components": {
     "technology_hardware": {
       "label": "Technology Hardware",
       "weight": 0.2,
-      "value": 7.4,
-      "trend": "rising",
+      "value": 7.3,
+      "trend": "falling",
       "drivers": [
         "GPU demand",
         "HBM memory shortage",
@@ -24,7 +24,7 @@
     "cloud_services": {
       "label": "Cloud Computing",
       "weight": 0.15,
-      "value": 4.8,
+      "value": 4.7,
       "trend": "falling",
       "drivers": [
         "GPU instance demand",
@@ -36,8 +36,8 @@
     "ai_subscriptions": {
       "label": "AI Subscriptions",
       "weight": 0.1,
-      "value": 13.2,
-      "trend": "falling",
+      "value": 13.3,
+      "trend": "rising",
       "drivers": [
         "Inference cost",
         "Model competition",
@@ -49,7 +49,7 @@
       "label": "Electricity & Energy",
       "weight": 0.2,
       "value": 9.2,
-      "trend": "rising",
+      "trend": "stable",
       "drivers": [
         "Data center demand",
         "Grid strain",
@@ -60,7 +60,7 @@
     "consumer_electronics": {
       "label": "Consumer Electronics",
       "weight": 0.15,
-      "value": 6.4,
+      "value": 6.2,
       "trend": "falling",
       "drivers": [
         "Component allocation to AI",
@@ -72,8 +72,8 @@
     "enterprise_software": {
       "label": "Enterprise Software",
       "weight": 0.1,
-      "value": 5.3,
-      "trend": "stable",
+      "value": 5.2,
+      "trend": "falling",
       "drivers": [
         "AI feature premiums",
         "Copilot add-ons",
@@ -84,8 +84,8 @@
     "infrastructure": {
       "label": "Infrastructure & Construction",
       "weight": 0.1,
-      "value": 3.2,
-      "trend": "falling",
+      "value": 3.3,
+      "trend": "rising",
       "drivers": [
         "Data center construction",
         "Power infrastructure",
@@ -124,7 +124,7 @@
       "source": "IDC, Gartner"
     }
   ],
-  "last_updated": "2026-11-29T14:38:51Z",
+  "last_updated": "2026-11-30T17:34:41Z",
   "methodology_version": "1.0",
   "sources_summary": "Composite index weighted from BLS, IEA, Synergy Research, SIA, IDC, Gartner, company pricing data, and national statistics offices."
 }
