@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:29:14Z",
+  "generated_at": "2026-12-03T17:45:27Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -8,35 +8,35 @@
   "popular": [
     {
       "n": 1,
-      "claim": "FAKE Image Shows Andrew and Tristan Tate Leaving U.S. District Court in Miami in Beige Jumpsuits, Handcuffs",
+      "claim": "FAKE Video Claims American Couple Who Moved to London to Escape Trump Could Not Get Home During Muslim Prayer, Were Robbed, and Wife Was Arrested for Posting Suspect's Photo -- It Is AI-Generated",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-image-shows-andrew-and-tristan-tate-leaving-us-district-court-in-miami-in-beige-jumpsuits-handcuffs.html",
-      "topic": "Trending"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-claims-american-couple-who-moved-to-london-to-escape-trump-could-not-get-home-during-muslim-prayer-were-robbed-and-wife-was-arrested-for-posting-suspects-photo.html",
+      "topic": "Politics"
     },
     {
       "n": 2,
-      "claim": "Did Education Secretary Linda McMahon post 'Parents, know best'?",
+      "claim": "Is Trump buying Red Cross property for his presidential library? What we know",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/linda-mcmahon-parents-know-best/",
-      "topic": "Trending"
+      "url": "https://www.snopes.com/news/2026/12/02/trump-red-cross-presidential-library/",
+      "topic": "Politics"
     },
     {
       "n": 3,
-      "claim": "With Measles No Longer Eliminated, Politicians Point Fingers",
-      "verdict": "FALSE",
+      "claim": "Trump Offers No Evidence to Support His Claims of ‘Fake’ GDP Figures",
+      "verdict": "UNPROVEN",
       "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/11/with-measles-no-longer-eliminated-politicians-point-fingers/",
-      "topic": "Trending"
+      "url": "https://www.factcheck.org/2026/12/trump-offers-no-evidence-to-support-his-claims-of-fake-gdp-figures/",
+      "topic": "Politics"
     },
     {
       "n": 4,
-      "claim": "House Sends Major Permitting Reform Legislation To Trump’s Desk",
+      "claim": "EXCLUSIVE: American Religious Freedom Advocate Detained For Seven Hours, Tormented By Israeli Authorities Before Being Denied Entry For West Bank Christmas Celebrations",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/01/house-passes-permitting-reform-baaja-energy-prices",
-      "topic": "Politics"
+      "url": "https://dailycaller.com/2026/12/02/vulnerable-people-project-west-bank-israel-alexandrya-pouliot-taybeh-detained-christian-persecution-mike-huckabee",
+      "topic": "Money"
     },
     {
       "n": 5,
@@ -48,50 +48,50 @@
     },
     {
       "n": 6,
-      "claim": "clip showing Sonia Gandhi’s memoir being sold as scrap in Mumbai is AI-generated",
+      "claim": "Amit Shah uses anti-Muslim slur ‘Kathmullah’ in Rajya Sabha speech; BJP MPs cheer",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/viral-clip-showing-sonia-gandhis-memoir-being-sold-as-scrap-in-mumbai-is-ai-generated/",
-      "topic": "Tech / AI"
-    },
-    {
-      "n": 7,
-      "claim": "Fake video of woman complaining about church bells was made with AI",
-      "verdict": "FALSE",
-      "source": "Full Fact",
-      "url": "https://fullfact.org/culture-and-society/AI-video-woman-complaining-church-bells/",
-      "topic": "Tech / AI"
-    },
-    {
-      "n": 8,
-      "claim": "FAKE Photo Showing Donald Trump Walking With JFK Jr. Is AI-Generated",
-      "verdict": "FALSE",
-      "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-photo-showing-donald-trump-walking-with-jfk-jr-ai-generated.html",
-      "topic": "Politics"
-    },
-    {
-      "n": 9,
-      "claim": "Abdul El-Sayed doesn't make female staffers wear hijab, despite claims",
-      "verdict": "FALSE",
-      "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/abdul-el-sayed-women-office-hijab/",
+      "url": "https://www.altnews.in/amit-shah-uses-anti-muslim-slur-kathmullah-in-rajya-sabha-speech-bjp-mps-cheer/",
       "topic": "Trending"
     },
     {
+      "n": 7,
+      "claim": "There is no £500 winter fuel allowance for MPs",
+      "verdict": "FALSE",
+      "source": "Full Fact",
+      "url": "https://fullfact.org/politics/mps-500-winter-fuel-allowance/",
+      "topic": "Trending"
+    },
+    {
+      "n": 8,
+      "claim": "Does NOT Show Madrid Encampment Being Cleaned Up After Spanish Elections in 2026",
+      "verdict": "FALSE",
+      "source": "Lead Stories",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-video-does-not-show-madrid-encampment-being-cleared-up-after-spanish-elections-in-2026.html",
+      "topic": "Trending"
+    },
+    {
+      "n": 9,
+      "claim": "How parents can claim 'Trump Accounts' for their kids",
+      "verdict": "FALSE",
+      "source": "Snopes",
+      "url": "https://www.snopes.com/news/2026/12/02/trump-accounts-spacex-musk/",
+      "topic": "Politics"
+    },
+    {
       "n": 10,
-      "claim": "Trump Officials Overstate Role in Drug-Death Decline",
+      "claim": "Trump Incorrectly Claims ‘Extreme’ Climate Science Was ‘Debunked’",
       "verdict": "FALSE",
       "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/11/trump-officials-overstate-role-in-drug-death-decline/",
-      "topic": "Health"
+      "url": "https://www.factcheck.org/2026/12/trump-incorrectly-claims-extreme-climate-science-was-debunked/",
+      "topic": "Science"
     },
     {
       "n": 11,
-      "claim": "Violent Gangsters Apparently Let Off The Hook Because DC Police Scared Of Being Racist",
+      "claim": "STATE OF THURSDAY: They Shrieked Antisemitism — Who Listened To Them?",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/01/gangsters-violent-crime-police-racism-dc",
+      "url": "https://dailycaller.com/2026/12/03/state-of-thursday-antisemitism-imeu-nbc-fcc-adl",
       "topic": "Trending"
     },
     {
@@ -104,181 +104,181 @@
     },
     {
       "n": 13,
-      "claim": "Delhi court returns Dainik Jagran’s case against Alt News over jurisdiction, finds no actionable defamation",
+      "claim": "Kakoli Ghosh Dastidar, NCPI ‘MP’, NDA ‘ally’, Trinamool ‘chief whip’: It’s complicated",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/delhi-court-returns-dainik-jagrans-case-against-alt-news-over-jurisdiction-finds-no-actionable-defamation/",
+      "url": "https://www.altnews.in/kakoli-ghosh-dastidar-ncpi-mp-nda-ally-trinamool-chief-whip-its-complicated/",
       "topic": "Trending"
     },
     {
       "n": 14,
-      "claim": "Andy Burnham corrects parliamentary record over PMQs offshore wind claim",
+      "claim": "Footage of London disorder was filmed after World Cup match in July",
       "verdict": "FALSE",
       "source": "Full Fact",
-      "url": "https://fullfact.org/politics/andy-burnham-hansard-correction-scotland-offshore-funding/",
+      "url": "https://fullfact.org/culture-and-society/clip-london-disorder-world-cup-match-not-recent/",
       "topic": "Trending"
     },
     {
       "n": 15,
-      "claim": "Montpellier Christmas Market Did NOT Permanently Close Due to 'Residents Protesting Against the Celebration of Christmas' -- It Was Brief Closure During Nov. 28, 2026, Rallies Against High Cost of Living",
+      "claim": "EFSA Site Does NOT Contain Report About 57% Of Ukrainian Food Samples Containing Toxic Substances -- No Source For Video With 'FBI' Logo",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-montpellier-christmas-market-did-not-permanently-close-due-to-residents-protesting-against-the-celebration-of-christmas.html",
-      "topic": "Money"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fbi-did-not-publish-video-about-efsa-report-addressing-quality-of-ukrainian-food.html",
+      "topic": "Trending"
     },
     {
       "n": 16,
-      "claim": "Does video show ICE arresting mother with daughter and dog nearby? Here's the truth",
+      "claim": "Did Taliban ban women's names, replacing them with 'cow' or 'goat'?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/ice-arrest-mother-video/",
+      "url": "https://www.snopes.com/fact-check/taliban-women-names-cow-goat/",
       "topic": "Trending"
     },
     {
       "n": 17,
-      "claim": "Trump’s Auto Plants Claims",
+      "claim": "With Measles No Longer Eliminated, Politicians Point Fingers",
       "verdict": "FALSE",
       "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/11/factchecking-trumps-auto-plants-claims/",
-      "topic": "Politics"
+      "url": "https://www.factcheck.org/2026/11/with-measles-no-longer-eliminated-politicians-point-fingers/",
+      "topic": "Trending"
     }
   ],
   "reliable": [
     {
       "n": 1,
-      "headline": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "headline": "Tech companies issue urgent call for advanced security over AI threat",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-02T09:37:40+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "topic": "Tech / AI",
+      "published": "2026-12-03T14:55:41+00:00"
     },
     {
       "n": 2,
-      "headline": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+      "headline": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
-      "topic": "Politics",
-      "published": "2026-12-02T12:59:13+00:00"
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
+      "topic": "Trending",
+      "published": "2026-12-03T17:34:54+00:00"
     },
     {
       "n": 3,
-      "headline": "MLB says it is locking out players, advancing labor fight that could risk 2027 season",
+      "headline": "Tech companies back U.S. call to upgrade encryption systems as cybersecurity fears mount",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/mlb-says-it-is-locking-out-players-advancing-labor-fight-that-could-risk-2027-season",
+      "url": "https://www.pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount",
       "topic": "Trending",
-      "published": "2026-12-02T00:22:42+00:00"
+      "published": "2026-12-03T17:26:50+00:00"
     },
     {
       "n": 4,
-      "headline": "Milan’s La Scala to drop blackface from Otello for first time in its history",
+      "headline": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
+      "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
       "topic": "Trending",
-      "published": "2026-12-02T07:00:25+00:00"
+      "published": "2026-12-03T16:13:15+00:00"
     },
     {
       "n": 5,
-      "headline": "Japan's nuclear-powered submarine plans open divisive defense debate",
+      "headline": "AI to create and destroy millions of jobs by 2032, says WEF",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/japan-s-nuclear-powered-submarine-plans-open-divisive-defense-debate/a-80116889?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-02T13:07:00+00:00"
+      "url": "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-all-1573-rdf",
+      "topic": "Tech / AI",
+      "published": "2026-12-03T17:16:00+00:00"
     },
     {
       "n": 6,
-      "headline": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+      "headline": "Record-breaking El Niño pushes global temperatures to new heights",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
-      "topic": "Health",
-      "published": "2026-12-02T00:23:36+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-03T09:49:12+00:00"
     },
     {
       "n": 7,
-      "headline": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+      "headline": "Adrienne Kennedy, a trailblazing playwright, has died at 95",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
-      "topic": "Trending",
-      "published": "2026-12-02T12:06:30+00:00"
+      "url": "https://www.npr.org/2026/12/03/1186267326/adrienne-kennedy-obit",
+      "topic": "Celebrity",
+      "published": "2026-12-03T16:20:55+00:00"
     },
     {
       "n": 8,
-      "headline": "WATCH: Vance tells GOP to 'stop licking our wounds' after losses and address economic insecurity",
+      "headline": "U.S. unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/watch-vance-tells-gop-to-stop-licking-our-wounds-after-losses-and-address-economic-insecurity",
+      "url": "https://www.pbs.org/newshour/economy/u-s-unemployment-claims-tumble-to-181000-lowest-since-1969-as-layoffs-remain-scarce",
       "topic": "Trending",
-      "published": "2026-12-02T00:15:39+00:00"
+      "published": "2026-12-03T17:18:02+00:00"
     },
     {
       "n": 9,
-      "headline": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+      "headline": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+      "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
       "topic": "Trending",
-      "published": "2026-11-30T05:00:30+00:00"
+      "published": "2026-12-03T05:00:42+00:00"
     },
     {
       "n": 10,
-      "headline": "Looksmaxxing: The online trend pushing young men to extremes",
+      "headline": "Gaza's embattled population struck by rains, winds",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/looksmaxxing-the-online-trend-pushing-young-men-to-extremes/a-80059034?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-02T12:59:00+00:00"
+      "url": "https://www.dw.com/en/gaza-s-embattled-population-struck-by-rains-winds/a-80134616?maca=en-rss-en-all-1573-rdf",
+      "topic": "World",
+      "published": "2026-12-03T17:06:00+00:00"
     },
     {
       "n": 11,
-      "headline": "US considering new Arctic strategy that would push allies to ramp up security spending",
+      "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-02T10:18:44+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "topic": "World",
+      "published": "2026-12-03T16:49:43+00:00"
     },
     {
       "n": 12,
-      "headline": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+      "headline": "There's a better way to FaceTime with your grandkids",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
-      "topic": "World",
-      "published": "2026-12-02T10:22:26+00:00"
+      "url": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
+      "topic": "Trending",
+      "published": "2026-12-03T15:28:16+00:00"
     },
     {
       "n": 13,
-      "headline": "WATCH LIVE: Duffy expected to testify in Senate hearing on 'preventing the next ground stop",
+      "headline": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/watch-live-duffy-expected-to-testify-in-senate-hearing-on-preventing-the-next-ground-stop",
-      "topic": "Politics",
-      "published": "2026-12-02T00:02:02+00:00"
+      "url": "https://www.pbs.org/newshour/economy/bitcoin-falls-sharply-while-u-s-stocks-swing-in-the-wake-of-nvidias-moves",
+      "topic": "Money",
+      "published": "2026-12-03T17:04:53+00:00"
     },
     {
       "n": 14,
-      "headline": "Mad about mara: the DIY dance movement helping young Nigerians escape the daily grind",
+      "headline": "Ibrahim Mahama tops annual art power list for second consecutive year",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
       "topic": "Trending",
-      "published": "2026-11-27T06:00:56+00:00"
+      "published": "2026-12-03T00:01:35+00:00"
     },
     {
       "n": 15,
-      "headline": "Germany's plans for Rwanda deportations face criticism",
+      "headline": "African leaders push to end reliance on outside money",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/germany-s-plans-for-rwanda-deportations-face-criticism/a-80117312?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/african-leaders-push-to-end-reliance-on-outside-money/a-80132106?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-02T12:49:00+00:00"
+      "published": "2026-12-03T16:08:00+00:00"
     },
     {
       "n": 16,
-      "headline": "China tested a new space-based weapon, Pentagon says",
+      "headline": "Seven of my relatives secretly left on a boat from Senegal for Europe, they all died",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-      "topic": "Science",
-      "published": "2026-12-02T11:10:28+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+      "topic": "Celebrity",
+      "published": "2026-12-03T16:46:35+00:00"
     },
     {
       "n": 17,
-      "headline": "Job hunting? Employers prefer critical-thinking skills to AI chops",
+      "headline": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
-      "topic": "Tech / AI",
-      "published": "2026-12-02T10:00:00+00:00"
+      "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+      "topic": "Politics",
+      "published": "2026-12-03T14:26:00+00:00"
     }
   ]
 }
