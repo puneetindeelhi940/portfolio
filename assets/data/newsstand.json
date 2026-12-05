@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:57:20Z",
+  "generated_at": "2026-12-05T05:47:20Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -16,10 +16,10 @@
     },
     {
       "n": 2,
-      "claim": "Was Mamdani 'furious' about Illinois marching band's Times Square performance?",
+      "claim": "Did NBC remove Christopher Columbus' name from 'Frosty the Snowman' broadcast?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/mamdani-furious-marching-band/",
+      "url": "https://www.snopes.com/fact-check/nbc-remove-columbus-frosty-snowman/",
       "topic": "Trending"
     },
     {
@@ -32,11 +32,11 @@
     },
     {
       "n": 4,
-      "claim": "EXCLUSIVE: FDA Rejected Moderna’s Vaccine Application. Then Blackstone Called The White House",
+      "claim": "EXCLUSIVE: ICE Arrests Dozens Of Illegal Aliens In Indiana, Including 9 With Final Deportation Orders",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/04/exclusive-fda-moderna-blackstone-flu-vaccine",
-      "topic": "Health"
+      "url": "https://dailycaller.com/2026/12/04/ice-arrests-indiana-criminal-illegal-aliens",
+      "topic": "Trending"
     },
     {
       "n": 5,
@@ -72,11 +72,11 @@
     },
     {
       "n": 9,
-      "claim": "Did Trump share post calling Warren Buffett's life 'wasted'?",
+      "claim": "Was Mamdani 'furious' about Illinois marching band's Times Square performance?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/trump-warren-buffett-overrated-post/",
-      "topic": "Politics"
+      "url": "https://www.snopes.com/fact-check/mamdani-furious-marching-band/",
+      "topic": "Trending"
     },
     {
       "n": 10,
@@ -88,10 +88,10 @@
     },
     {
       "n": 11,
-      "claim": "EXCLUSIVE: ICE Boots 123 Illegal Aliens, Including Violent Criminals On Peru Deportation Flight",
+      "claim": "First Duffy, Now Ingraham: Fox New Host Under Fire After Committing Thought Crimes",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/04/ice-deportation-flight-violent-criminals-peru",
+      "url": "https://dailycaller.com/2026/12/04/laura-ingraham-jeffrey-lax-fox-news-iran-war",
       "topic": "Trending"
     },
     {
@@ -128,11 +128,11 @@
     },
     {
       "n": 16,
-      "claim": "Is 'California Backyard Barbecue Permit Act of 2027' real?",
+      "claim": "Did Trump share post calling Warren Buffett's life 'wasted'?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/satire-california-grilling-permit/",
-      "topic": "Trending"
+      "url": "https://www.snopes.com/fact-check/trump-warren-buffett-overrated-post/",
+      "topic": "Politics"
     },
     {
       "n": 17,
@@ -146,27 +146,27 @@
   "reliable": [
     {
       "n": 1,
-      "headline": "Five killed in explosion at Russian nuclear centre, officials say",
+      "headline": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-04T18:19:52+00:00"
+      "published": "2026-12-05T03:44:06+00:00"
     },
     {
       "n": 2,
-      "headline": "Federal court allows Kennedy Center's main building to close for renovations",
+      "headline": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
-      "topic": "Trending",
-      "published": "2026-12-04T20:55:52+00:00"
+      "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+      "topic": "Politics",
+      "published": "2026-12-05T05:33:26+00:00"
     },
     {
       "n": 3,
-      "headline": "Fact-checking Jensen Huang's Senate testimony against his past comments",
+      "headline": "110 House members and 19 senators will not return to their seats in Congress next term",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/fact-checking-jensen-huangs-senate-testimony-against-his-past-comments",
+      "url": "https://www.pbs.org/newshour/politics/110-house-members-and-19-senators-will-not-return-to-their-seats-in-congress-next-term",
       "topic": "Politics",
-      "published": "2026-12-04T22:01:41+00:00"
+      "published": "2026-12-05T00:19:56+00:00"
     },
     {
       "n": 4,
@@ -178,35 +178,35 @@
     },
     {
       "n": 5,
-      "headline": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
+      "headline": "Pakistan: Separatists seize hostages at Canadian-run mine",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/pakistan-separatists-seize-hostages-at-canadian-run-mine/a-80147501?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-04T20:03:00+00:00"
+      "published": "2026-12-05T04:04:00+00:00"
     },
     {
       "n": 6,
-      "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "headline": "The biggest revelations of Jensen Huang's week in Washington",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "topic": "Politics",
-      "published": "2026-12-04T21:13:36+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-05T02:08:26+00:00"
     },
     {
       "n": 7,
-      "headline": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+      "headline": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
       "topic": "Trending",
-      "published": "2026-12-04T19:43:17+00:00"
+      "published": "2026-12-05T03:49:54+00:00"
     },
     {
       "n": 8,
-      "headline": "Small plane drops leaflets over Havana calling for free elections in Cuba",
+      "headline": "F-16 goes down over Strait of Hormuz and drone boat helps rescue pilot, U.S. says",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/small-plane-drops-leaflets-over-havana-calling-for-free-elections-in-cuba",
+      "url": "https://www.pbs.org/newshour/world/f-16-goes-down-over-strait-of-hormuz-and-drone-boat-helps-rescue-pilot-u-s-says",
       "topic": "Trending",
-      "published": "2026-12-04T21:40:52+00:00"
+      "published": "2026-12-05T00:01:12+00:00"
     },
     {
       "n": 9,
@@ -218,35 +218,35 @@
     },
     {
       "n": 10,
-      "headline": "US Supreme Court refuses to halt Nidal Hasan's firing squad execution",
+      "headline": "US immigration agent shoots, critically injures man in Texas",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/us-immigration-agent-shoots-critically-injures-man-in-texas/a-80147265?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-04T19:54:00+00:00"
+      "published": "2026-12-05T03:24:00+00:00"
     },
     {
       "n": 11,
-      "headline": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "topic": "Politics",
-      "published": "2026-12-04T22:26:29+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-05T03:57:42+00:00"
     },
     {
       "n": 12,
-      "headline": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+      "headline": "Federal court allows Kennedy Center's main building to close for renovations",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
       "topic": "Trending",
-      "published": "2026-12-04T19:33:51+00:00"
+      "published": "2026-12-04T20:55:52+00:00"
     },
     {
       "n": 13,
-      "headline": "House GOP looks to extend stock trading restrictions to the president and Supreme Court",
+      "headline": "Economy 'closer to 1920s' than we should be comfortable with, economist warns",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/house-gop-looks-to-extend-stock-trading-restrictions-to-the-president-and-supreme-court",
-      "topic": "Politics",
-      "published": "2026-12-04T21:11:49+00:00"
+      "url": "https://www.pbs.org/newshour/show/economy-closer-to-1920s-than-we-should-be-comfortable-with-economist-warns",
+      "topic": "Trending",
+      "published": "2026-12-04T23:55:38+00:00"
     },
     {
       "n": 14,
@@ -258,27 +258,27 @@
     },
     {
       "n": 15,
-      "headline": "Ex-Trump adviser John Bolton receives 6-month prison sentence",
+      "headline": "US F-16 fighter jet goes down near Strait of Hormuz",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641?maca=en-rss-en-all-1573-rdf",
-      "topic": "Politics",
-      "published": "2026-12-04T18:42:00+00:00"
+      "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-05T00:33:00+00:00"
     },
     {
       "n": 16,
-      "headline": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "headline": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-04T19:02:19+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "topic": "Politics",
+      "published": "2026-12-05T03:48:08+00:00"
     },
     {
       "n": 17,
-      "headline": "Planes drop leaflets over Havana calling for free Cuban elections",
+      "headline": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
       "topic": "Trending",
-      "published": "2026-12-04T17:45:22+00:00"
+      "published": "2026-12-04T19:43:17+00:00"
     }
   ]
 }
