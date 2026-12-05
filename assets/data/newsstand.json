@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:47:20Z",
+  "generated_at": "2026-12-05T16:46:00Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -48,10 +48,10 @@
     },
     {
       "n": 6,
-      "claim": "Scripted video falsely viral as distressed father confronting “spoilt” daughter in Bihar",
+      "claim": "‘We’ll chop off your hands, bulldoze your house’: ‘RSS men’ threaten Christian couple in Bengal, ask them to leave ‘Hindu village’",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/scripted-video-falsely-viral-as-distressed-father-confronting-spoilt-daughter-in-bihar/",
+      "url": "https://www.altnews.in/well-chop-off-your-hands-bulldoze-your-house-rss-men-threaten-christian-couple-in-bengal-ask-them-to-leave-hindu-village/",
       "topic": "Trending"
     },
     {
@@ -88,11 +88,11 @@
     },
     {
       "n": 11,
-      "claim": "First Duffy, Now Ingraham: Fox New Host Under Fire After Committing Thought Crimes",
+      "claim": "Trump Announces Former National Security Adviser, UN Ambassador Mike Waltz As New White House Press Secretary",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/04/laura-ingraham-jeffrey-lax-fox-news-iran-war",
-      "topic": "Trending"
+      "url": "https://dailycaller.com/2026/12/05/donald-trump-announces-mike-waltz-new-white-house-press-secretary",
+      "topic": "Politics"
     },
     {
       "n": 12,
@@ -104,10 +104,10 @@
     },
     {
       "n": 13,
-      "claim": "showing woman, minor daughter collecting used condoms to resell is scripted",
+      "claim": "Scripted video falsely viral as distressed father confronting “spoilt” daughter in Bihar",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/viral-video-showing-woman-minor-daughter-collecting-used-condoms-to-resell-is-scripted/",
+      "url": "https://www.altnews.in/scripted-video-falsely-viral-as-distressed-father-confronting-spoilt-daughter-in-bihar/",
       "topic": "Trending"
     },
     {
@@ -146,27 +146,27 @@
   "reliable": [
     {
       "n": 1,
-      "headline": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "headline": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-05T03:44:06+00:00"
+      "published": "2026-12-05T15:39:33+00:00"
     },
     {
       "n": 2,
-      "headline": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+      "headline": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
-      "topic": "Politics",
-      "published": "2026-12-05T05:33:26+00:00"
+      "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+      "topic": "Trending",
+      "published": "2026-12-05T14:22:41+00:00"
     },
     {
       "n": 3,
-      "headline": "110 House members and 19 senators will not return to their seats in Congress next term",
+      "headline": "Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/110-house-members-and-19-senators-will-not-return-to-their-seats-in-congress-next-term",
-      "topic": "Politics",
-      "published": "2026-12-05T00:19:56+00:00"
+      "url": "https://www.pbs.org/newshour/nation/chinese-immigrant-chef-dies-after-nyc-subway-attack-12-year-old-among-charged",
+      "topic": "Trending",
+      "published": "2026-12-05T16:07:12+00:00"
     },
     {
       "n": 4,
@@ -178,35 +178,35 @@
     },
     {
       "n": 5,
-      "headline": "Pakistan: Separatists seize hostages at Canadian-run mine",
+      "headline": "Armenia's draft equality law leaves queer citizens skeptical",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/pakistan-separatists-seize-hostages-at-canadian-run-mine/a-80147501?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/armenia-s-draft-equality-law-leaves-queer-citizens-skeptical/a-80135231?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-05T04:04:00+00:00"
+      "published": "2026-12-05T14:44:00+00:00"
     },
     {
       "n": 6,
-      "headline": "The biggest revelations of Jensen Huang's week in Washington",
+      "headline": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-05T02:08:26+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "topic": "Politics",
+      "published": "2026-12-05T10:04:08+00:00"
     },
     {
       "n": 7,
-      "headline": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+      "headline": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
-      "topic": "Trending",
-      "published": "2026-12-05T03:49:54+00:00"
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
+      "topic": "Money",
+      "published": "2026-12-05T12:39:58+00:00"
     },
     {
       "n": 8,
-      "headline": "F-16 goes down over Strait of Hormuz and drone boat helps rescue pilot, U.S. says",
+      "headline": "Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/f-16-goes-down-over-strait-of-hormuz-and-drone-boat-helps-rescue-pilot-u-s-says",
+      "url": "https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood",
       "topic": "Trending",
-      "published": "2026-12-05T00:01:12+00:00"
+      "published": "2026-12-05T15:52:19+00:00"
     },
     {
       "n": 9,
@@ -218,11 +218,11 @@
     },
     {
       "n": 10,
-      "headline": "US immigration agent shoots, critically injures man in Texas",
+      "headline": "Act now' on AI weapons threat, warns UK spy chief",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/us-immigration-agent-shoots-critically-injures-man-in-texas/a-80147265?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-05T03:24:00+00:00"
+      "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf",
+      "topic": "Tech / AI",
+      "published": "2026-12-05T13:45:00+00:00"
     },
     {
       "n": 11,
@@ -230,23 +230,23 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-05T03:57:42+00:00"
+      "published": "2026-12-05T12:28:39+00:00"
     },
     {
       "n": 12,
-      "headline": "Federal court allows Kennedy Center's main building to close for renovations",
+      "headline": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
-      "topic": "Trending",
-      "published": "2026-12-04T20:55:52+00:00"
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+      "topic": "Tech / AI",
+      "published": "2026-12-05T12:00:00+00:00"
     },
     {
       "n": 13,
-      "headline": "Economy 'closer to 1920s' than we should be comfortable with, economist warns",
+      "headline": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/economy-closer-to-1920s-than-we-should-be-comfortable-with-economist-warns",
+      "url": "https://www.pbs.org/newshour/politics/nvidia-ceo-huang-said-he-did-not-know-or-could-not-recall-more-than-200-times-in-private-interview",
       "topic": "Trending",
-      "published": "2026-12-04T23:55:38+00:00"
+      "published": "2026-12-05T15:42:04+00:00"
     },
     {
       "n": 14,
@@ -258,27 +258,27 @@
     },
     {
       "n": 15,
-      "headline": "US F-16 fighter jet goes down near Strait of Hormuz",
+      "headline": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-05T00:33:00+00:00"
+      "url": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246?maca=en-rss-en-all-1573-rdf",
+      "topic": "World",
+      "published": "2026-12-05T12:46:00+00:00"
     },
     {
       "n": 16,
-      "headline": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "headline": "Highway tunnel fire in China kills 26, state media reports",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "topic": "Politics",
-      "published": "2026-12-05T03:48:08+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "topic": "World",
+      "published": "2026-12-05T06:05:38+00:00"
     },
     {
       "n": 17,
-      "headline": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+      "headline": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+      "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
       "topic": "Trending",
-      "published": "2026-12-04T19:43:17+00:00"
+      "published": "2026-12-05T10:43:08+00:00"
     }
   ]
 }
