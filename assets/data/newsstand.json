@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:46:13Z",
+  "generated_at": "2026-12-07T05:54:15Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -16,11 +16,11 @@
     },
     {
       "n": 2,
-      "claim": "What's in new Bigfoot files released by US government?",
+      "claim": "Did Trump sign executive order banning word 'Epstein'?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/bigfoot-files-government/",
-      "topic": "Trending"
+      "url": "https://www.snopes.com/fact-check/trump-epstein-executive-order/",
+      "topic": "Politics"
     },
     {
       "n": 3,
@@ -32,10 +32,10 @@
     },
     {
       "n": 4,
-      "claim": "Fort Hood Jihadist Shooter Nidal Hasan Executed, Capping 17-Year Demand For Justice",
+      "claim": "Sen Chuck Schumer Announces Intent To Retire After 2028",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/05/fort-hood-shooter-nidal-hasan-executed-army",
+      "url": "https://dailycaller.com/2026/12/06/chuck-schumer-announces-retiring-2028-senate-majority-leader-new-york-times",
       "topic": "Trending"
     },
     {
@@ -72,10 +72,10 @@
     },
     {
       "n": 9,
-      "claim": "5 claims about Army's lead azide detonation in Iowa, investigated",
+      "claim": "Snopes' holiday playlist: Fact-checking claims about Christmas tunes",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/collections/lead-azide-detonation-rumors/",
+      "url": "https://www.snopes.com/collections/snopes-holiday-christmas-tunes/",
       "topic": "Trending"
     },
     {
@@ -88,10 +88,10 @@
     },
     {
       "n": 11,
-      "claim": "Sen Chuck Schumer Announces Intent To Retire After 2028",
+      "claim": "Pentagon Draws Fire Over Move To Shelve ‘Friendly Fire’ After Probe Links Term To Downed US F-16",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/06/chuck-schumer-announces-retiring-2028-senate-majority-leader-new-york-times",
+      "url": "https://dailycaller.com/2026/12/06/incorrect-targeting-not-friendly-fire-f-16-downing-near-strait-of-hormuz-iran-sean-parnell-centcom-pentagon",
       "topic": "Trending"
     },
     {
@@ -128,10 +128,10 @@
     },
     {
       "n": 16,
-      "claim": "Did NBC remove Christopher Columbus' name from 'Frosty the Snowman' broadcast?",
+      "claim": "What's in new Bigfoot files released by US government?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/nbc-remove-columbus-frosty-snowman/",
+      "url": "https://www.snopes.com/fact-check/bigfoot-files-government/",
       "topic": "Trending"
     },
     {
@@ -146,27 +146,27 @@
   "reliable": [
     {
       "n": 1,
-      "headline": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "headline": "Eisenkot says he's ready to form Israeli government",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-06T10:51:18+00:00"
+      "published": "2026-12-07T01:32:32+00:00"
     },
     {
       "n": 2,
-      "headline": "Israeli strike kills Hamas military chief in Gaza",
+      "headline": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-      "topic": "World",
-      "published": "2026-12-06T14:55:35+00:00"
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+      "topic": "Politics",
+      "published": "2026-12-06T20:46:57+00:00"
     },
     {
       "n": 3,
-      "headline": "Israeli airstrike kills Hamas' military chief and 3 senior commanders in Gaza",
+      "headline": "Gambian President Adama Barrow secures third term",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/israeli-airstrike-kills-hamas-military-chief-and-3-senior-commanders-in-gaza",
-      "topic": "World",
-      "published": "2026-12-06T15:45:29+00:00"
+      "url": "https://www.pbs.org/newshour/world/gambian-president-adama-barrow-secures-third-term",
+      "topic": "Politics",
+      "published": "2026-12-06T23:14:59+00:00"
     },
     {
       "n": 4,
@@ -178,35 +178,35 @@
     },
     {
       "n": 5,
-      "headline": "Ukraine: Volodymyr Zelenskyy in UK to strengthen cooperation",
+      "headline": "US military kills 2 in Caribbean boat strike",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/ukraine-volodymyr-zelenskyy-in-uk-to-strengthen-cooperation/live-80149246?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-06T16:28:00+00:00"
+      "published": "2026-12-07T01:28:00+00:00"
     },
     {
       "n": 6,
-      "headline": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "headline": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "topic": "Politics",
-      "published": "2026-12-06T16:08:49+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-07T00:45:21+00:00"
     },
     {
       "n": 7,
-      "headline": "California could be the first state to require standards for powerful AI models",
+      "headline": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
-      "topic": "Tech / AI",
-      "published": "2026-12-06T12:38:44+00:00"
+      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+      "topic": "World",
+      "published": "2026-12-06T17:13:38+00:00"
     },
     {
       "n": 8,
-      "headline": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028",
+      "headline": "F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/senate-democratic-leader-chuck-schumer-wont-seek-reelection-in-2028",
-      "topic": "Politics",
-      "published": "2026-12-06T15:16:11+00:00"
+      "url": "https://www.pbs.org/newshour/world/f-16-crashed-near-strait-of-hormuz-after-incorrect-targeting-by-another-u-s-aircraft-military-says",
+      "topic": "Trending",
+      "published": "2026-12-06T21:49:24+00:00"
     },
     {
       "n": 9,
@@ -218,35 +218,35 @@
     },
     {
       "n": 10,
-      "headline": "Some scientists have linked tear gas to reproduction issues",
+      "headline": "US F-16 downed near Iran mistakenly targeted by own side, US says",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/some-scientists-have-linked-tear-gas-to-reproduction-issues/a-80151025?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-06T16:03:00+00:00"
+      "url": "https://www.dw.com/en/us-f-16-downed-near-iran-mistakenly-targeted-by-own-side-us-says/a-80154172?maca=en-rss-en-all-1573-rdf",
+      "topic": "World",
+      "published": "2026-12-06T23:26:00+00:00"
     },
     {
       "n": 11,
-      "headline": "Hamas military chief killed in overnight Gaza strike",
+      "headline": "One year on from Bondi Beach shooting, Australia remembers",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2026-12-06T12:17:02+00:00"
+      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-06T13:04:25+00:00"
     },
     {
       "n": 12,
-      "headline": "​Democratic leader Chuck Schumer to retire at the end of 2028",
+      "headline": "Israeli strike kills Hamas military chief in Gaza",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
-      "topic": "Trending",
-      "published": "2026-12-06T12:25:35+00:00"
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+      "topic": "World",
+      "published": "2026-12-06T14:55:35+00:00"
     },
     {
       "n": 13,
-      "headline": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
+      "headline": "GOP midterm losses mean new openings and risks for potential 2028 presidential candidates",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/man-shot-by-ice-in-san-antonio-in-critical-but-stable-condition-hispanic-civil-rights-group-says",
+      "url": "https://www.pbs.org/newshour/politics/gop-midterm-losses-mean-new-openings-and-risks-for-potential-2028-presidential-candidates",
       "topic": "Trending",
-      "published": "2026-12-05T20:46:34+00:00"
+      "published": "2026-12-06T21:24:54+00:00"
     },
     {
       "n": 14,
@@ -258,27 +258,27 @@
     },
     {
       "n": 15,
-      "headline": "Chuck Schumer to retire from US Senate in 2029",
+      "headline": "Gadi Eisenkot: A former IDF general and Israel's next prime minister",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/chuck-schumer-to-retire-from-us-senate-in-2029/a-80153184?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
       "topic": "Politics",
-      "published": "2026-12-06T15:55:00+00:00"
+      "published": "2026-12-06T19:30:00+00:00"
     },
     {
       "n": 16,
-      "headline": "Surfer dies in shark attack in eastern Australia",
+      "headline": "New 23-hour-a-day Wall Street trading kicks off in Asia",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-06T13:24:41+00:00"
+      "published": "2026-12-07T04:25:00+00:00"
     },
     {
       "n": 17,
-      "headline": "Could a new treatment for West Nile and dengue come from… iguanas?",
+      "headline": "California could be the first state to require standards for powerful AI models",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
-      "topic": "Trending",
-      "published": "2026-12-06T12:00:00+00:00"
+      "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+      "topic": "Tech / AI",
+      "published": "2026-12-06T12:38:44+00:00"
     }
   ]
 }
