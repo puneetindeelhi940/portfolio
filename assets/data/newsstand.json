@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:19:14Z",
+  "generated_at": "2026-12-08T09:35:50Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -8,18 +8,18 @@
   "popular": [
     {
       "n": 1,
-      "claim": "FAKE Video Shows Putin Shouting And Screaming In Parliament -- Labeled As 'AI-Generated Media",
+      "claim": "Britney Spears Did NOT Say Mark Zuckerberg Barbecued And Ate Her Son On Epstein Island -- Story Came From Prolific Fake News Site",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-putin-shouting-and-screaming-in-parliament-labeled-as-ai-generated-media.html",
-      "topic": "Politics"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-britney-spears-did-not-say-mark-zuckerberg-barbecued-and-ate-her-son-on-epstein-island-story-from-prolific-fake-news-site.html",
+      "topic": "Trending"
     },
     {
       "n": 2,
-      "claim": "Did Vogue promote 'wine and eggs' crash diet in 1977?",
+      "claim": "Is the Salvation Army anti-LGBTQ+ rights? What we know",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/vogue-wine-eggs-crash-diet/",
+      "url": "https://www.snopes.com/news/2026/12/03/salvation-army-lgbtq-rights/",
       "topic": "Trending"
     },
     {
@@ -32,11 +32,11 @@
     },
     {
       "n": 4,
-      "claim": "Global War On Terror’s Ghosts Resurface With Iran",
+      "claim": "Cross-Dressing Illegals Indicted For Defrauding ObamaCare To Buy Flashy Cars, Thoroughbred Horses",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/07/global-war-on-terror-ghost-iran-war",
-      "topic": "World"
+      "url": "https://dailycaller.com/2026/12/07/cross-dressing-illegal-immigrants-luxury-cars-horses-spending-obamacare-fraud-stolen-funds-doj-indictment",
+      "topic": "Trending"
     },
     {
       "n": 5,
@@ -64,18 +64,18 @@
     },
     {
       "n": 8,
-      "claim": "FAKE Photos Show Hasan Piker And Tucker Carlson Posing Together In Qatar -- Created Using OpenAI Tools",
+      "claim": "FAKE Video Of Rescued Mother Doe Is AI-Generated",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-photos-of-hasan-piker-tucker-carlson-at-doha-forum-openai.html",
-      "topic": "Trending"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-of-rescued-mother-doe-ai.html",
+      "topic": "Tech / AI"
     },
     {
       "n": 9,
-      "claim": "Uncovering the facts behind 13 USAID rumors",
+      "claim": "Did 'impenetrable' fence appear around White House, Capitol? Picking apart claim",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/collections/usaid-rumors-trump-collection/",
+      "url": "https://www.snopes.com/fact-check/fence-white-house-capitol/",
       "topic": "Trending"
     },
     {
@@ -88,10 +88,10 @@
     },
     {
       "n": 11,
-      "claim": "Dem Lawmaker Steered $600,000 In Taxpayer Cash To Husband’s Political Allies In Flint, Records Show",
+      "claim": "Major Provision Left Out Of Swamp’s Favorite Pork Bill — But No One Is Saying Why",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/07/mayor-sheldon-neeley-cynthia-600-thousand-dollars-taxpayer-funds-husbands-allies-nonprofit-flint-michigan",
+      "url": "https://dailycaller.com/2026/12/07/save-our-bacon-act-farm-bill",
       "topic": "Trending"
     },
     {
@@ -120,19 +120,19 @@
     },
     {
       "n": 15,
-      "claim": "FAKE Photo Shows Russian Soldiers Alongside Ukrainian POWs With Nazi-Related Chest Tattoos -- Made With OpenAI",
+      "claim": "FAKE Video Shows Putin Shouting And Screaming In Parliament -- Labeled As 'AI-Generated Media",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-photo-shows-russian-soldiers-alongside-ukrainian-pows-with-nazi-related-chest-tattoos-made-with-openai.html",
-      "topic": "Trending"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-putin-shouting-and-screaming-in-parliament-labeled-as-ai-generated-media.html",
+      "topic": "Politics"
     },
     {
       "n": 16,
-      "claim": "Did Mamdani approve $850K in raises for City Hall staff despite $12B budget deficit?",
+      "claim": "Is John Deere exiting US and moving to Canada, citing Trump's tariffs?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/news/2026/12/07/mamdani-raises-city-hall/",
-      "topic": "Trending"
+      "url": "https://www.snopes.com/fact-check/john-deere-moving-to-canada/",
+      "topic": "Politics"
     },
     {
       "n": 17,
@@ -146,30 +146,70 @@
   "reliable": [
     {
       "n": 1,
-      "headline": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "headline": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
       "topic": "Politics",
-      "published": "2026-12-07T15:21:07+00:00"
+      "published": "2026-12-08T09:33:08+00:00"
     },
     {
       "n": 2,
-      "headline": "Tesla and SpaceX call off a merger — at least for now",
+      "headline": "Trump celebrates Kennedy Center Honors that was moved across town",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
-      "topic": "Tech / AI",
-      "published": "2026-12-07T15:38:23+00:00"
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors",
+      "topic": "Politics",
+      "published": "2026-12-08T08:04:48+00:00"
     },
     {
       "n": 3,
-      "headline": "Congress poised to vote on aviation safety reforms to prevent another D.C. midair collision",
+      "headline": "Schumer says Democrats will launch new majority with bills on stock trading, healthcare and tariffs",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/congress-poised-to-vote-on-aviation-safety-reforms-to-prevent-another-d-c-midair-collision",
-      "topic": "Politics",
-      "published": "2026-12-07T21:17:22+00:00"
+      "url": "https://www.pbs.org/newshour/politics/schumer-says-democrats-will-launch-new-majority-with-bills-on-stock-trading-healthcare-and-tariffs",
+      "topic": "Money",
+      "published": "2026-12-07T23:57:39+00:00"
     },
     {
       "n": 4,
+      "headline": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+      "topic": "Trending",
+      "published": "2026-12-08T05:00:51+00:00"
+    },
+    {
+      "n": 5,
+      "headline": "Ukraine: Zelenskyy says US 'pressure' on Russia can stop the war",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-all-1573-rdf",
+      "topic": "World",
+      "published": "2026-12-08T09:14:00+00:00"
+    },
+    {
+      "n": 6,
+      "headline": "Two years after Assad, optimism gives way to realism in Syria",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-08T05:53:15+00:00"
+    },
+    {
+      "n": 7,
+      "headline": "Federal court blocks Trump administration's posting of unredacted 'USAID files",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
+      "topic": "Politics",
+      "published": "2026-12-07T22:59:54+00:00"
+    },
+    {
+      "n": 8,
+      "headline": "How friendly fire brought down a U.S. fighter jet near the Strait of Hormuz",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/show/how-friendly-fire-brought-down-a-u-s-fighter-jet-near-strait-of-hormuz",
+      "topic": "Trending",
+      "published": "2026-12-07T23:55:49+00:00"
+    },
+    {
+      "n": 9,
       "headline": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
@@ -177,39 +217,39 @@
       "published": "2026-12-04T07:00:39+00:00"
     },
     {
-      "n": 5,
-      "headline": "Audi greenlights US plant amid German auto sector woes",
+      "n": 10,
+      "headline": "UK youth social media ban set to start in May",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/audi-greenlights-us-plant-amid-german-auto-sector-woes/a-80162698?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-07T20:07:00+00:00"
+      "published": "2026-12-08T08:04:00+00:00"
     },
     {
-      "n": 6,
-      "headline": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "n": 11,
+      "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2026-12-07T13:10:26+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-08T08:04:14+00:00"
     },
     {
-      "n": 7,
-      "headline": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+      "n": 12,
+      "headline": "First images from NASA's Roman Space Telescope capture the universe like never before",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
-      "topic": "Trending",
-      "published": "2026-12-07T15:38:13+00:00"
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+      "topic": "Science",
+      "published": "2026-12-07T21:57:52+00:00"
     },
     {
-      "n": 8,
-      "headline": "Malaysia resumes search for MH370 airliner missing for 12 years",
+      "n": 13,
+      "headline": "Eisenkot moves to form new Israeli government, but Netanyahu not giving up",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/malaysia-resumes-search-for-mh370-airliner-missing-for-12-years",
+      "url": "https://www.pbs.org/newshour/show/eisenkot-moves-to-form-new-israeli-government-but-netanyahu-not-giving-up",
       "topic": "Trending",
-      "published": "2026-12-07T21:01:43+00:00"
+      "published": "2026-12-07T23:53:49+00:00"
     },
     {
-      "n": 9,
+      "n": 14,
       "headline": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
@@ -217,68 +257,28 @@
       "published": "2026-12-03T16:13:15+00:00"
     },
     {
-      "n": 10,
-      "headline": "China condemns killing of immigrant chef Liang Jie Cai in New York",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf",
-      "topic": "World",
-      "published": "2026-12-07T17:27:00+00:00"
-    },
-    {
-      "n": 11,
-      "headline": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-07T21:16:30+00:00"
-    },
-    {
-      "n": 12,
-      "headline": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
-      "topic": "Trending",
-      "published": "2026-12-07T13:51:42+00:00"
-    },
-    {
-      "n": 13,
-      "headline": "New York gunman showed 'no mercy' in killing 10 Black people, prosecutor says in death penalty case",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/new-york-gunman-showed-no-mercy-in-killing-10-black-people-prosecutor-says-in-death-penalty-case",
-      "topic": "Trending",
-      "published": "2026-12-07T20:57:03+00:00"
-    },
-    {
-      "n": 14,
-      "headline": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
-      "topic": "Trending",
-      "published": "2026-12-03T05:00:42+00:00"
-    },
-    {
       "n": 15,
-      "headline": "Will Balochistan militancy harm Pakistan's foreign investment push?",
+      "headline": "Why Fields Medal winner Peter Scholze refuses to use AI",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/will-balochistan-militancy-harm-pakistan-s-foreign-investment-push/a-80161468?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-07T15:54:00+00:00"
+      "url": "https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029?maca=en-rss-en-all-1573-rdf",
+      "topic": "Tech / AI",
+      "published": "2026-12-08T07:40:00+00:00"
     },
     {
       "n": 16,
-      "headline": "Belgian murderer swaps clothes with daughter to escape prison",
+      "headline": "Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-07T17:08:23+00:00"
+      "published": "2026-12-08T01:09:29+00:00"
     },
     {
       "n": 17,
-      "headline": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+      "headline": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
-      "topic": "World",
-      "published": "2026-12-07T12:09:08+00:00"
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
+      "topic": "Politics",
+      "published": "2026-12-07T21:38:10+00:00"
     }
   ]
 }
