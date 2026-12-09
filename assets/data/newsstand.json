@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:36:58Z",
+  "generated_at": "2026-12-09T23:00:18Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -8,18 +8,18 @@
   "popular": [
     {
       "n": 1,
-      "claim": "Prebunk: The Many Faces of a British Teen Quoted About Islam and Prophet Muhammad -- Learn About Fakes Proud to Go Viral",
+      "claim": "China Has NOT Officially Requested That Trump Extradite the Suspects Charged in Killing of Jacky Liang to China",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/prebunk-the-many-faces-of-a-british-teen-quoted-about-islam-and-prophet-muhammad.html",
-      "topic": "Trending"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-china-has-not-officially-requested-that-trump-extradite-the-suspects-charged-in-killing-of-jacky-liang-to-china.html",
+      "topic": "Politics"
     },
     {
       "n": 2,
-      "claim": "Was Trump's ballroom designed without bathrooms? Unpacking rumor",
+      "claim": "Did Microsoft president warn about AI language that humans can't understand?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/news/2026/12/08/trump-ballroom-bathrooms/",
+      "url": "https://www.snopes.com/fact-check/microsoft-warning-ai-language/",
       "topic": "Politics"
     },
     {
@@ -32,11 +32,11 @@
     },
     {
       "n": 4,
-      "claim": "Trump Vowed To Torch Biden’s Disinfo Machine. This Shadowy WH Office Appears To Be Quietly Reviving It",
+      "claim": "‘It’s Not A Report … No One Asked Them’: Rubio Disavows NSC Study Targeting Tucker Carlson, Megyn Kelly",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/08/national-security-council-shawn-chenoweth-sebastian-gorka-american-influencers-information-warfare-psyop",
-      "topic": "Politics"
+      "url": "https://dailycaller.com/2026/12/09/marco-rubio-national-security-council-shawn-chenoweth-sebastian-gorka-cognitive-advantage-censorship-social-media-psyop",
+      "topic": "Science"
     },
     {
       "n": 5,
@@ -48,34 +48,34 @@
     },
     {
       "n": 6,
-      "claim": "Bengal interfaith couple gets HC protection; Hindutva outfit says won’t allow Hindu-Muslim relationships",
+      "claim": "Nehru did not use the word ‘kathmullah’ in Parliament; Amit Shah’s claim false",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/bengal-interfaith-couple-receives-hc-protection-hindutva-outfit-says-wont-allow-hindu-muslim-relationships/",
-      "topic": "Trending"
+      "url": "https://www.altnews.in/fact-check-amit-shah-falsely-claim-nehru-used-the-word-kathmulla-in-parliament/",
+      "topic": "Politics"
     },
     {
       "n": 7,
-      "claim": "comparison of UK and European energy bills recirculates online",
+      "claim": "Deepfake video of Martin Lewis discussing TV licence fee changes circulates online",
       "verdict": "FALSE",
       "source": "Full Fact",
-      "url": "https://fullfact.org/economy/posts-confusing-wholesale-prices-consumer-energy-bills/",
-      "topic": "Science"
+      "url": "https://fullfact.org/economy/deepfake-martin-lewis-bbc-tv-licence-fee/",
+      "topic": "Tech / AI"
     },
     {
       "n": 8,
-      "claim": "FAKE Image of Crying ICE Agent Who Was Kicked in the Head in LA Was AI-Generated",
+      "claim": "Clips Of NYPD Arresting ICE Agents Are NOT Real Footage -- They Are AI-Generated",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-image-of-crying-ice-agent-who-was-kicked-in-the-head-in-la-was-ai-generated.html",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-clips-of-nypd-arresting-ice-agents-are-not-real-footage.html",
       "topic": "Tech / AI"
     },
     {
       "n": 9,
-      "claim": "Vance said it's 'important' to have a government 'committed to fraud.' Here's the context",
+      "claim": "Did Netanyahu say he won't step down even if opposition forms government? We examined footage",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/vance-government-fraud/",
+      "url": "https://www.snopes.com/fact-check/video-israel-government-netanyahu-opposition/",
       "topic": "Trending"
     },
     {
@@ -88,11 +88,11 @@
     },
     {
       "n": 11,
-      "claim": "White House Denies Trump Waved Off Call From Netanyahu Amid Push For Iran War Escalation",
+      "claim": "EXCLUSIVE: Fauci Exchanged Intimate Messages With Special Assistant He Nicknamed ‘Bellissima’",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/08/white-house-denies-trump-snubbed-netanyahu-iran-war",
-      "topic": "Politics"
+      "url": "https://dailycaller.com/2026/12/09/exclusive-anthony-fauci-messages-special-assistant-patricia-conrad",
+      "topic": "Trending"
     },
     {
       "n": 12,
@@ -104,35 +104,35 @@
     },
     {
       "n": 13,
-      "claim": "‘We’ll chop off your hands, bulldoze your house’: ‘RSS men’ threaten Christian couple in Bengal, ask them to leave ‘Hindu village’",
+      "claim": "Muslims attacked Hindu pilgrims? No, viral video shows Himachali tradition of throwing pine cones at local deity",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/well-chop-off-your-hands-bulldoze-your-house-rss-men-threaten-christian-couple-in-bengal-ask-them-to-leave-hindu-village/",
+      "url": "https://www.altnews.in/muslims-attacked-hindu-pilgrims-no-viral-video-shows-himachali-tradition-of-throwing-pinecones-at-local-deity/",
       "topic": "Trending"
     },
     {
       "n": 14,
-      "claim": "LA wine shop earthquake videos show two different tremors",
+      "claim": "Are 27 ‘young foreign workers’ hired for every one young Brit?",
       "verdict": "FALSE",
       "source": "Full Fact",
-      "url": "https://fullfact.org/world/la-wine-shop-two-different-tremors-videos/",
+      "url": "https://fullfact.org/immigration/young-british-and-foreign-workers-hired/",
       "topic": "Trending"
     },
     {
       "n": 15,
-      "claim": "FAKE Pictures Show 'Furious' Trump Leaving White House With Natalie Harp As Melania Watches -- NO Reports Of Such Incident",
+      "claim": "Does NOT Show Climate Activists Blocking A Car With A Pregnant Woman Trying To Go Have A Baby",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-pictures-show-donald-trump-furious-as-he-leaves-white-house-with-natalie-harp-while-melania-trump-watches.html",
-      "topic": "Politics"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-video-does-not-show-climate-activists-blocking-pregnant-woman.html",
+      "topic": "Science"
     },
     {
       "n": 16,
-      "claim": "Did Trump forget 2026 midterms were already held?",
+      "claim": "Does playing 'Whamageddon' harm charities?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/trump-forgot-midterms/",
-      "topic": "Politics"
+      "url": "https://www.snopes.com/fact-check/last-christmas-charities-whamageddon/",
+      "topic": "Trending"
     },
     {
       "n": 17,
@@ -146,139 +146,139 @@
   "reliable": [
     {
       "n": 1,
-      "headline": "World on borrowed time with AI safety, Microsoft warns",
+      "headline": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "topic": "Tech / AI",
-      "published": "2026-12-08T17:47:05+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "topic": "Politics",
+      "published": "2026-12-09T21:41:34+00:00"
     },
     {
       "n": 2,
-      "headline": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+      "headline": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
-      "topic": "Tech / AI",
-      "published": "2026-12-09T01:05:27+00:00"
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+      "topic": "Politics",
+      "published": "2026-12-09T19:05:41+00:00"
     },
     {
       "n": 3,
-      "headline": "Senate turns down resolution to reject Trump's nuclear deal with Saudi Arabia",
+      "headline": "AOC isn't running for president. Which other Bernie Sanders loyalists are stepping into the void?",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia",
+      "url": "https://www.pbs.org/newshour/politics/aoc-isnt-running-for-president-which-other-bernie-sanders-loyalists-are-stepping-into-the-void",
       "topic": "Politics",
-      "published": "2026-12-09T00:29:17+00:00"
+      "published": "2026-12-09T22:16:43+00:00"
     },
     {
       "n": 4,
-      "headline": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
+      "headline": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
-      "topic": "Celebrity",
-      "published": "2026-12-08T12:40:52+00:00"
+      "url": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
+      "topic": "Trending",
+      "published": "2026-12-09T16:00:02+00:00"
     },
     {
       "n": 5,
-      "headline": "President Steinmeier's Middle East farewell tour: A focus on diplomacy",
+      "headline": "Israel: Eisenkot strikes deal with ultra-Orthodox party",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/president-steinmeier-s-middle-east-farewell-tour-a-focus-on-diplomacy/a-80172365?maca=en-rss-en-all-1573-rdf",
-      "topic": "Politics",
-      "published": "2026-12-08T18:16:00+00:00"
+      "url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-all-1573-rdf",
+      "topic": "World",
+      "published": "2026-12-09T19:54:00+00:00"
     },
     {
       "n": 6,
-      "headline": "Far right takes power in German state for first time since World War Two",
+      "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2026-12-08T16:56:50+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+      "topic": "Politics",
+      "published": "2026-12-09T19:25:51+00:00"
     },
     {
       "n": 7,
-      "headline": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+      "headline": "Republicans are on divergent paths as they try to avoid another government shutdown",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
-      "topic": "Science",
-      "published": "2026-12-09T00:00:54+00:00"
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
+      "topic": "Trending",
+      "published": "2026-12-09T18:20:36+00:00"
     },
     {
       "n": 8,
-      "headline": "Shamed for slow election results, California sped up vote counting this year. Here's how",
+      "headline": "As women like Ocasio-Cortez pass on running for president, the 2028 field may be overwhelmingly male",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/shamed-for-slow-election-results-california-sped-up-vote-counting-this-year-heres-how",
+      "url": "https://www.pbs.org/newshour/politics/as-women-like-ocasio-cortez-pass-on-running-for-president-the-2028-field-may-be-overwhelmingly-male",
       "topic": "Politics",
-      "published": "2026-12-09T00:18:36+00:00"
+      "published": "2026-12-09T21:58:59+00:00"
     },
     {
       "n": 9,
-      "headline": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+      "headline": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+      "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
       "topic": "Trending",
-      "published": "2026-12-08T05:00:51+00:00"
+      "published": "2026-12-09T11:00:38+00:00"
     },
     {
       "n": 10,
-      "headline": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
+      "headline": "Former ICC judge Pillay to collect Nobel Peace Prize in Oslo",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-all-1573-rdf",
-      "topic": "World",
-      "published": "2026-12-08T16:20:00+00:00"
+      "url": "https://www.dw.com/en/former-icc-judge-pillay-to-collect-nobel-peace-prize-in-oslo/a-80184204?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-09T18:50:00+00:00"
     },
     {
       "n": 11,
-      "headline": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "headline": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2026-12-08T18:58:15+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-09T21:02:37+00:00"
     },
     {
       "n": 12,
-      "headline": "Supreme Court heads toward possibly dismantling another federal voting law",
+      "headline": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
       "topic": "Trending",
-      "published": "2026-12-08T22:56:49+00:00"
+      "published": "2026-12-09T16:20:13+00:00"
     },
     {
       "n": 13,
-      "headline": "House and Senate Republicans at odds over how to avoid government shutdown",
+      "headline": "Here's how the Federal Reserve's latest rate hike could affect you",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/house-and-senate-republicans-at-odds-over-how-to-avoid-government-shutdown",
-      "topic": "Politics",
-      "published": "2026-12-08T23:55:39+00:00"
+      "url": "https://www.pbs.org/newshour/economy/heres-how-the-federal-reserves-latest-rate-hike-could-affect-you",
+      "topic": "Trending",
+      "published": "2026-12-09T21:53:33+00:00"
     },
     {
       "n": 14,
-      "headline": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+      "headline": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+      "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
       "topic": "Trending",
-      "published": "2026-12-04T07:00:39+00:00"
+      "published": "2026-12-09T11:00:37+00:00"
     },
     {
       "n": 15,
-      "headline": "Senegal: Is Russia intentionally forging a political crisis in Dakar?",
+      "headline": "Azerbaijan opposition leader Karimli sentenced to 17 years in prison",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/senegal-is-russia-intentionally-forging-a-political-crisis-in-dakar/a-80168993?maca=en-rss-en-all-1573-rdf",
-      "topic": "World",
-      "published": "2026-12-08T16:18:00+00:00"
+      "url": "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-09T18:00:00+00:00"
     },
     {
       "n": 16,
-      "headline": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "headline": "Iran in public shutdown over flu outbreak and gas shortages",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-08T19:15:56+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "topic": "World",
+      "published": "2026-12-09T12:49:43+00:00"
     },
     {
       "n": 17,
-      "headline": "NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+      "headline": "Hacks on water facilities more widespread than previously thought, new research finds",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
-      "topic": "World",
-      "published": "2026-12-08T20:34:56+00:00"
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
+      "topic": "Trending",
+      "published": "2026-12-09T13:00:00+00:00"
     }
   ]
 }
