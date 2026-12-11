@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:42:23Z",
+  "generated_at": "2026-12-11T07:54:07Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -8,35 +8,35 @@
   "popular": [
     {
       "n": 1,
-      "claim": "Task & Purpose Did NOT Report That High-Ranking Military Officers Were Arrested for €14 Million Theft at NATO Bases in Estonia -- Story Came from Clone Website",
+      "claim": "Jensen Huang Did NOT Make X Post with First Letters of Each Line Spelling 'I Love Alice' -- He Was Not on X Yet",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-task-and-purpose-did-not-report-that-high-ranking-military-officers-were-arrested-for-14-million-euro-theft-at-nato-bases-in-estonia.html",
-      "topic": "World"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-jensen-huang-did-not-make-x-post-with-first-letters-of-each-line-spelling-i-love-alice-he-was-not-on-x-yet.html",
+      "topic": "Trending"
     },
     {
       "n": 2,
-      "claim": "Did Warren Buffett say, 'Until you can manage your emotions, don't expect to manage money'?",
+      "claim": "Did Jackie Chan offer to help Liang Jiecai's family after NYC subway attack?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/warren-buffett-emotions-money/",
+      "url": "https://www.snopes.com/fact-check/jackie-chan-liang-jiecai-jacky/",
       "topic": "Trending"
     },
     {
       "n": 3,
-      "claim": "Trump Offers No Evidence to Support His Claims of ‘Fake’ GDP Figures",
-      "verdict": "UNPROVEN",
+      "claim": "Medicaid Work Requirements Are Coming Soon. Here’s What to Know",
+      "verdict": "FALSE",
       "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/12/trump-offers-no-evidence-to-support-his-claims-of-fake-gdp-figures/",
-      "topic": "Politics"
+      "url": "https://www.factcheck.org/2026/12/medicaid-work-requirements-are-coming-soon-heres-what-to-know/",
+      "topic": "Trending"
     },
     {
       "n": 4,
-      "claim": "House Passes Bill Restricting Lawmakers From Purchasing New Stock",
+      "claim": "Netanyahu’s Political Chums Call For Mass Protests As Their Boss’s Grip On Power Finally Breaks",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/09/house-bryan-steil-stock-trading-restriction",
-      "topic": "Money"
+      "url": "https://dailycaller.com/2026/12/10/israeli-leaders-call-for-mass-protests-as-netanyahu-era-ends",
+      "topic": "Trending"
     },
     {
       "n": 5,
@@ -48,50 +48,50 @@
     },
     {
       "n": 6,
-      "claim": "Nehru did not use the word ‘kathmullah’ in Parliament; Amit Shah’s claim false",
+      "claim": "YouTube transparency report: 3.44 million videos removed in India in 2026 Q3, highest globally",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/fact-check-amit-shah-falsely-claim-nehru-used-the-word-kathmulla-in-parliament/",
-      "topic": "Politics"
+      "url": "https://www.altnews.in/youtube-community-guidelines-report-took-down-34-4-lakh-videos-in-india/",
+      "topic": "Trending"
     },
     {
       "n": 7,
-      "claim": "Full Fact’s Year of AI",
+      "claim": "Smyths Toys is not giving away free PS5s to people who fill in a survey",
       "verdict": "FALSE",
       "source": "Full Fact",
-      "url": "https://fullfact.org/technology/fact-checking-with-ai/",
-      "topic": "Tech / AI"
+      "url": "https://fullfact.org/shopping/smyths-toys-playstation-5-survey-offer-false/",
+      "topic": "Trending"
     },
     {
       "n": 8,
-      "claim": "China Has NOT Officially Requested That Trump Extradite the Suspects Charged in Killing of Jacky Liang to China",
+      "claim": "FAKE, AI-Generated TIME Magazine Cover Shows 'The Ordinary Man Who Fought Back' as 2026 'Person of the Year",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-china-has-not-officially-requested-that-trump-extradite-the-suspects-charged-in-killing-of-jacky-liang-to-china.html",
-      "topic": "Politics"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-ai-generated-time-magazine-cover-shows-the-ordinary-man-who-fought-back-as-2026-person-of-the-year.html",
+      "topic": "Tech / AI"
     },
     {
       "n": 9,
-      "claim": "Inflation: 10 rumors we've investigated",
+      "claim": "Did Trump order deportations for parents of suspects in NYC subway killing?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/collections/inflation-rumors-collection/",
-      "topic": "Money"
+      "url": "https://www.snopes.com/fact-check/trump-deport-parents-subway/",
+      "topic": "Politics"
     },
     {
       "n": 10,
-      "claim": "Trump Incorrectly Claims ‘Extreme’ Climate Science Was ‘Debunked’",
-      "verdict": "FALSE",
+      "claim": "Trump Offers No Evidence to Support His Claims of ‘Fake’ GDP Figures",
+      "verdict": "UNPROVEN",
       "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/12/trump-incorrectly-claims-extreme-climate-science-was-debunked/",
-      "topic": "Science"
+      "url": "https://www.factcheck.org/2026/12/trump-offers-no-evidence-to-support-his-claims-of-fake-gdp-figures/",
+      "topic": "Politics"
     },
     {
       "n": 11,
-      "claim": "EXCLUSIVE: Fauci Exchanged Intimate Messages With Special Assistant He Nicknamed ‘Bellissima’",
+      "claim": "GOP Senator Decorates Bomb Like A Christmas Tree",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/09/exclusive-anthony-fauci-messages-special-assistant-patricia-conrad",
+      "url": "https://dailycaller.com/2026/12/10/james-lankford-bomb-christmas-tree-oklahoma",
       "topic": "Trending"
     },
     {
@@ -104,181 +104,181 @@
     },
     {
       "n": 13,
-      "claim": "Muslims attacked Hindu pilgrims? No, viral video shows Himachali tradition of throwing pine cones at local deity",
+      "claim": "Film shoot footage falsely viral as Atiq Ahmed brandishing severed head in public",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/muslims-attacked-hindu-pilgrims-no-viral-video-shows-himachali-tradition-of-throwing-pinecones-at-local-deity/",
+      "url": "https://www.altnews.in/film-shoot-footage-falsely-viral-as-atiq-ahmed-brandishing-severed-head-in-public/",
       "topic": "Trending"
     },
     {
       "n": 14,
-      "claim": "Deepfake video of Martin Lewis discussing TV licence fee changes circulates online",
+      "claim": "Full Fact’s Year of AI",
       "verdict": "FALSE",
       "source": "Full Fact",
-      "url": "https://fullfact.org/economy/deepfake-martin-lewis-bbc-tv-licence-fee/",
+      "url": "https://fullfact.org/technology/fact-checking-with-ai/",
       "topic": "Tech / AI"
     },
     {
       "n": 15,
-      "claim": "Clips Of NYPD Arresting ICE Agents Are NOT Real Footage -- They Are AI-Generated",
+      "claim": "FAKE Video Shows Trump Announcing Deportation Proceedings Against Parents Of Three Minors Accused Of Killing Jacky Liang",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-clips-of-nypd-arresting-ice-agents-are-not-real-footage.html",
-      "topic": "Tech / AI"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-trump-announcing-deportation-proceedings-against-parents-of-three-teenagers-accused-of-killing-jacky-liang.html",
+      "topic": "Politics"
     },
     {
       "n": 16,
-      "claim": "Did man give Lowe's Black Friday prize to another family?",
+      "claim": "Costco sells halal meat. What does that mean?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/news/2026/12/09/lowes-black-friday-arizona/",
+      "url": "https://www.snopes.com/fact-check/costco-halal-meat/",
       "topic": "Trending"
     },
     {
       "n": 17,
-      "claim": "With Measles No Longer Eliminated, Politicians Point Fingers",
+      "claim": "Trump Incorrectly Claims ‘Extreme’ Climate Science Was ‘Debunked’",
       "verdict": "FALSE",
       "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/11/with-measles-no-longer-eliminated-politicians-point-fingers/",
-      "topic": "Trending"
+      "url": "https://www.factcheck.org/2026/12/trump-incorrectly-claims-extreme-climate-science-was-debunked/",
+      "topic": "Science"
     }
   ],
   "reliable": [
     {
       "n": 1,
-      "headline": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+      "headline": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
-      "topic": "Politics",
-      "published": "2026-12-10T05:49:20+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-11T04:22:31+00:00"
     },
     {
       "n": 2,
-      "headline": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+      "headline": "A Birmingham exhibit highlights the 'sacred' U.S. history that exists beyond museums",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
-      "topic": "World",
-      "published": "2026-12-10T12:19:15+00:00"
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham",
+      "topic": "Trending",
+      "published": "2026-12-10T22:40:57+00:00"
     },
     {
       "n": 3,
-      "headline": "Why the Fed raised interest rates despite White House pressure",
+      "headline": "FBI portal hack compromised personal data of at least 100,000 people, lawmaker says",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/why-the-fed-raised-interest-rates-despite-white-house-pressure",
-      "topic": "Money",
-      "published": "2026-12-09T23:55:22+00:00"
+      "url": "https://www.pbs.org/newshour/politics/fbi-portal-hack-compromised-personal-data-of-at-least-100000-people-lawmaker-says",
+      "topic": "Trending",
+      "published": "2026-12-11T00:47:37+00:00"
     },
     {
       "n": 4,
-      "headline": "Starvation is being used as a weapon of war in Sudan, investigators warn",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
-      "topic": "World",
-      "published": "2026-12-10T12:00:27+00:00"
-    },
-    {
-      "n": 5,
-      "headline": "Women's football: Study finds 1 in 5 players unpaid for country",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf",
-      "topic": "Science",
-      "published": "2026-12-10T12:23:00+00:00"
-    },
-    {
-      "n": 6,
-      "headline": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2026-12-10T11:20:41+00:00"
-    },
-    {
-      "n": 7,
-      "headline": "This California city already had a soda tax. Voters just agreed to double it",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/10/nx-s1-6049119/this-california-city-already-had-a-soda-tax-voters-just-agreed-to-double-it",
-      "topic": "Money",
-      "published": "2026-12-10T10:00:00+00:00"
-    },
-    {
-      "n": 8,
-      "headline": "Houthis strike central Riyadh with direct hit on Saudi landmark",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/houthi-strikeshouthis-strike-central-riyadh-with-direct-hit-on-saudi-landmark",
-      "topic": "Trending",
-      "published": "2026-12-09T23:50:08+00:00"
-    },
-    {
-      "n": 9,
       "headline": "Home Office bans all Eritreans from visiting UK in unprecedented move",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
       "topic": "Trending",
-      "published": "2026-12-10T11:52:03+00:00"
+      "published": "2026-12-10T17:42:51+00:00"
+    },
+    {
+      "n": 5,
+      "headline": "Can humans have babies on Mars? Why science isn't ready yet",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/can-humans-have-babies-on-mars-why-science-isn-t-ready-yet/a-80169534?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-11T06:57:00+00:00"
+    },
+    {
+      "n": 6,
+      "headline": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "topic": "World",
+      "published": "2026-12-11T00:12:22+00:00"
+    },
+    {
+      "n": 7,
+      "headline": "I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
+      "topic": "Trending",
+      "published": "2026-12-10T22:00:00+00:00"
+    },
+    {
+      "n": 8,
+      "headline": "Trump's plan to fund DC projects with TikTok settlement leaves national parks behind, advocates say",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-leaves-national-parks-behind-advocates-say",
+      "topic": "Politics",
+      "published": "2026-12-11T00:38:48+00:00"
+    },
+    {
+      "n": 9,
+      "headline": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+      "topic": "Politics",
+      "published": "2026-12-10T12:00:27+00:00"
     },
     {
       "n": 10,
-      "headline": "Russia sentences investigative journalist to nearly six years prison",
+      "headline": "India news: Sikh protests mark Modi's visit to Canada",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/russia-sentences-investigative-journalist-to-nearly-six-years-prison/a-80188880?maca=en-rss-en-all-1573-rdf",
-      "topic": "World",
-      "published": "2026-12-10T11:53:00+00:00"
+      "url": "https://www.dw.com/en/india-news-sikh-protests-mark-modi-s-visit-to-canada/live-80196014?maca=en-rss-en-all-1573-rdf",
+      "topic": "Politics",
+      "published": "2026-12-11T05:24:00+00:00"
     },
     {
       "n": 11,
-      "headline": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+      "headline": "Anthony Albanese reassures Australians after high profile cyber attacks",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-10T10:55:51+00:00"
+      "published": "2026-12-11T03:11:04+00:00"
     },
     {
       "n": 12,
-      "headline": "Morning news brief",
+      "headline": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/10/nx-s1-6064818/morning-news-brief",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
       "topic": "Trending",
-      "published": "2026-12-10T09:47:41+00:00"
+      "published": "2026-12-10T20:19:00+00:00"
     },
     {
       "n": 13,
-      "headline": "News Wrap: Russian strikes target Ukrainian facilities producing drones and missile fuel",
+      "headline": "Zelenskyy says Russia is boosting its forces near Poland and Lithuania",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/news-wrap-russian-strikes-target-ukrainian-facilities-producing-drones-and-missile-fuel",
-      "topic": "Trending",
-      "published": "2026-12-09T23:45:04+00:00"
+      "url": "https://www.pbs.org/newshour/world/zelenskyy-says-russia-is-boosting-its-forces-near-poland-and-lithuania",
+      "topic": "World",
+      "published": "2026-12-11T00:23:08+00:00"
     },
     {
       "n": 14,
-      "headline": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+      "headline": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-      "topic": "World",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+      "topic": "Trending",
       "published": "2026-12-10T06:00:20+00:00"
     },
     {
       "n": 15,
-      "headline": "How China's WTO membership changed global trade forever",
+      "headline": "US lawmakers blast Nvidia as it outlines new chip controls",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf",
-      "topic": "World",
-      "published": "2026-12-10T10:25:00+00:00"
+      "url": "https://www.dw.com/en/us-lawmakers-blast-nvidia-as-it-outlines-new-chip-controls/a-80196000?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-11T04:43:00+00:00"
     },
     {
       "n": 16,
-      "headline": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+      "headline": "Cubans' mental health at breaking point as US blockade bites",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-10T10:27:49+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+      "topic": "Health",
+      "published": "2026-12-11T06:03:06+00:00"
     },
     {
       "n": 17,
-      "headline": "What to know about Israel's new government",
+      "headline": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
-      "topic": "World",
-      "published": "2026-12-10T09:44:44+00:00"
+      "url": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
+      "topic": "Science",
+      "published": "2026-12-10T19:01:50+00:00"
     }
   ]
 }
