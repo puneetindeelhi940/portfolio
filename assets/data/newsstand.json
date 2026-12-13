@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T23:38:09Z",
+  "generated_at": "2026-12-13T11:24:08Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -16,22 +16,14 @@
     },
     {
       "n": 2,
-      "claim": "5 claims about measles, debunked",
+      "claim": "Can Nature's Own bread work as a sponge? We put claim to the test",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/collections/5-claims-about-measles-debunked/",
+      "url": "https://www.snopes.com/fact-check/natures-own-bread-sponge/",
       "topic": "Trending"
     },
     {
       "n": 3,
-      "claim": "CDC Director Wrongly Suggests Lawsuit Prevents Vaccine Promotion, Website Update",
-      "verdict": "FALSE",
-      "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/12/cdc-director-wrongly-suggests-lawsuit-prevents-vaccine-promotion-website-update/",
-      "topic": "Health"
-    },
-    {
-      "n": 4,
       "claim": "Pro-2A Advocates Fume Over ‘Backroom Deal’ That Killed ‘Shall-Issue’ Carry On Military Bases",
       "verdict": "FALSE",
       "source": "Check Your Fact",
@@ -39,7 +31,7 @@
       "topic": "Trending"
     },
     {
-      "n": 5,
+      "n": 4,
       "claim": "The reality of solar geoengineering: science against the conspiracy theories",
       "verdict": "FALSE",
       "source": "Science Feedback",
@@ -47,15 +39,15 @@
       "topic": "Science"
     },
     {
-      "n": 6,
-      "claim": "Meta restricts Wayanad Lit Fest’s Instagram post announcing lineup; organisers to challenge decision",
+      "n": 5,
+      "claim": "Meet Mohit Raj: From actor and content creator to Hindutva influencer and ‘saint’",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/meta-restricts-wayanad-lit-fests-instagram-post-announcing-lineup-organisers-to-challenge-decision/",
-      "topic": "Tech / AI"
+      "url": "https://www.altnews.in/who-is-mohit-raj-an-actor-or-national-spokesperson-or-hindutva-propagandist/",
+      "topic": "Celebrity"
     },
     {
-      "n": 7,
+      "n": 6,
       "claim": "Fake image of a baby Zohran Mamdani alongside Jeffrey Epstein reappears online",
       "verdict": "FALSE",
       "source": "Full Fact",
@@ -63,7 +55,7 @@
       "topic": "Trending"
     },
     {
-      "n": 8,
+      "n": 7,
       "claim": "Bodycam Video Did NOT Show Meijer Manager Shoot Autistic Teen Employee Accused Of Stealing Food -- Fake Clip Added To Real Footage",
       "verdict": "FALSE",
       "source": "Lead Stories",
@@ -71,31 +63,23 @@
       "topic": "Trending"
     },
     {
-      "n": 9,
-      "claim": "Sudafed: How to pick the kind that works",
+      "n": 8,
+      "claim": "5 claims about measles, debunked",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/sudafed-pe-ineffective/",
+      "url": "https://www.snopes.com/collections/5-claims-about-measles-debunked/",
+      "topic": "Trending"
+    },
+    {
+      "n": 9,
+      "claim": "Comedian Tim Dillon Suggests ‘Subway Summit’ Between Blacks And Asians After NYC Killing",
+      "verdict": "FALSE",
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/12/tim-dillon-suggests-new-york-city-zohran-mamdani-hold-subway-summit-african-americans-asians-racial-tensions-fatal-stomping-jie-cai-jacky-liang",
       "topic": "Trending"
     },
     {
       "n": 10,
-      "claim": "Medicaid Work Requirements Are Coming Soon. Here’s What to Know",
-      "verdict": "FALSE",
-      "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/12/medicaid-work-requirements-are-coming-soon-heres-what-to-know/",
-      "topic": "Trending"
-    },
-    {
-      "n": 11,
-      "claim": "Uncle Sam’s Finest Help Santa Deliver Christmas Cheer To America’s Children",
-      "verdict": "FALSE",
-      "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/12/toys-for-tots-national-guard-rotc-toys-childrens-national-hospital",
-      "topic": "Trending"
-    },
-    {
-      "n": 12,
       "claim": "YouTube and TikTok rarely act on climate misinformation, even when it breaks their own rules",
       "verdict": "FALSE",
       "source": "Science Feedback",
@@ -103,15 +87,15 @@
       "topic": "Science"
     },
     {
-      "n": 13,
-      "claim": "of police flogging history-sheeter in Gujarat viral with false communal spin",
+      "n": 11,
+      "claim": "Meta restricts journalist Dilnawaz Pasha’s Facebook, Instagram accounts in India",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/video-of-police-flogging-history-sheeter-in-gujarat-viral-with-false-communal-spin/",
-      "topic": "Trending"
+      "url": "https://www.altnews.in/journalist-dilnawaz-pasha-instagram-account-restricted-in-india-meta-cites-legal-request/",
+      "topic": "Tech / AI"
     },
     {
-      "n": 14,
+      "n": 12,
       "claim": "Smyths Toys is not giving away free PS5s to people who fill in a survey",
       "verdict": "FALSE",
       "source": "Full Fact",
@@ -119,7 +103,7 @@
       "topic": "Trending"
     },
     {
-      "n": 15,
+      "n": 13,
       "claim": "FAKE Videos Show Barack Obama Wearing T-Shirt That Reads, 'I'm Not On The Epstein List And The World Hasn't Seen My Wife Naked' -- Created With OpenAI Tools",
       "verdict": "FALSE",
       "source": "Lead Stories",
@@ -127,46 +111,62 @@
       "topic": "Trending"
     },
     {
-      "n": 16,
-      "claim": "Does James Lankford have missile decorated like Christmas tree in Senate office?",
+      "n": 14,
+      "claim": "Sudafed: How to pick the kind that works",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/senator-lankford-christmas-bomb/",
-      "topic": "Politics"
+      "url": "https://www.snopes.com/fact-check/sudafed-pe-ineffective/",
+      "topic": "Trending"
+    },
+    {
+      "n": 15,
+      "claim": "Uncle Sam’s Finest Help Santa Deliver Christmas Cheer To America’s Children",
+      "verdict": "FALSE",
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/12/toys-for-tots-national-guard-rotc-toys-childrens-national-hospital",
+      "topic": "Trending"
+    },
+    {
+      "n": 16,
+      "claim": "Shedding light on sunscreen myths",
+      "verdict": "FALSE",
+      "source": "Science Feedback",
+      "url": "https://science.feedback.org/shedding-light-on-sunscreen-myths/",
+      "topic": "Trending"
     },
     {
       "n": 17,
-      "claim": "Trump Offers No Evidence to Support His Claims of ‘Fake’ GDP Figures",
-      "verdict": "UNPROVEN",
-      "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/12/trump-offers-no-evidence-to-support-his-claims-of-fake-gdp-figures/",
-      "topic": "Politics"
+      "claim": "Meta restricts Wayanad Lit Fest’s Instagram post announcing lineup; organisers to challenge decision",
+      "verdict": "FALSE",
+      "source": "Alt News",
+      "url": "https://www.altnews.in/meta-restricts-wayanad-lit-fests-instagram-post-announcing-lineup-organisers-to-challenge-decision/",
+      "topic": "Tech / AI"
     }
   ],
   "reliable": [
     {
       "n": 1,
-      "headline": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "headline": "Smoke rises from site of Serbia blast as cause remains unclear",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-12T21:08:28+00:00"
+      "published": "2026-12-13T10:38:08+00:00"
     },
     {
       "n": 2,
-      "headline": "How poetry can help you when you have a beauty emergency",
+      "headline": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
+      "url": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
       "topic": "Trending",
-      "published": "2026-12-12T22:35:43+00:00"
+      "published": "2026-12-13T10:00:00+00:00"
     },
     {
       "n": 3,
-      "headline": "12 Republican-led states press ahead with Medicaid work rules despite the option for delay",
+      "headline": "WATCH: 'The era of globalism is over,' Vance tells business leaders in Florida ahead of G20 summit",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/health/12-republican-led-states-press-ahead-with-medicaid-work-rules-despite-the-option-for-delay",
-      "topic": "Politics",
-      "published": "2026-12-12T22:58:03+00:00"
+      "url": "https://www.pbs.org/newshour/politics/watch-the-era-of-globalism-is-over-vance-tells-business-leaders-in-florida-ahead-of-g20-summit",
+      "topic": "Trending",
+      "published": "2026-12-13T00:00:36+00:00"
     },
     {
       "n": 4,
@@ -178,35 +178,35 @@
     },
     {
       "n": 5,
-      "headline": "Rallies and recrimination in wake of brutal NY killing of Asian cook",
+      "headline": "Trump plays down reports of possible US military action against Cuba",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/rallies-and-recrimination-in-wake-of-brutal-ny-killing-of-asian-cook/a-80210725?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-12T23:35:00+00:00"
+      "url": "https://www.dw.com/en/trump-plays-down-reports-of-possible-us-military-action-against-cuba/a-80211462?maca=en-rss-en-all-1573-rdf",
+      "topic": "Politics",
+      "published": "2026-12-13T09:19:00+00:00"
     },
     {
       "n": 6,
-      "headline": "It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "headline": "What we know about the deadly Serbia factory blast",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-12T11:33:13+00:00"
+      "published": "2026-12-13T06:34:05+00:00"
     },
     {
       "n": 7,
-      "headline": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
+      "headline": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
-      "topic": "Politics",
-      "published": "2026-12-12T22:33:45+00:00"
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
+      "topic": "Trending",
+      "published": "2026-12-13T10:00:00+00:00"
     },
     {
       "n": 8,
-      "headline": "Canada and India conclude trade talks to cut or eliminate tariffs on over 95% of trade, Carney says",
+      "headline": "12 Republican-led states press ahead with Medicaid work rules despite the option for delay",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/canada-and-india-conclude-trade-talks-to-cut-or-eliminate-tariffs-on-over-95-of-trade-carney-says",
-      "topic": "Trending",
-      "published": "2026-12-12T22:41:32+00:00"
+      "url": "https://www.pbs.org/newshour/health/12-republican-led-states-press-ahead-with-medicaid-work-rules-despite-the-option-for-delay",
+      "topic": "Politics",
+      "published": "2026-12-12T22:58:03+00:00"
     },
     {
       "n": 9,
@@ -218,35 +218,35 @@
     },
     {
       "n": 10,
-      "headline": "India, Canada end trade talks to cut tariffs, Carney says",
+      "headline": "Serbian prosecutors probe deadly blast at explosives factory",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-12T22:24:00+00:00"
+      "published": "2026-12-13T08:44:00+00:00"
     },
     {
       "n": 11,
-      "headline": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "headline": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-12T19:36:43+00:00"
+      "published": "2026-12-13T00:13:23+00:00"
     },
     {
       "n": 12,
-      "headline": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+      "headline": "He went to buy a couch; that's when he found out he could be sent back to prison",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
       "topic": "Trending",
-      "published": "2026-12-12T20:20:28+00:00"
+      "published": "2026-12-13T10:00:00+00:00"
     },
     {
       "n": 13,
-      "headline": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+      "headline": "Canada and India reach free trade deal as Modi echoes Carney's Davos message",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks",
-      "topic": "Trending",
-      "published": "2026-12-12T21:20:19+00:00"
+      "url": "https://www.pbs.org/newshour/world/canada-and-india-conclude-trade-talks-to-cut-or-eliminate-tariffs-on-over-95-of-trade-carney-says",
+      "topic": "Politics",
+      "published": "2026-12-12T22:41:32+00:00"
     },
     {
       "n": 14,
@@ -258,27 +258,27 @@
     },
     {
       "n": 15,
-      "headline": "In Gaza, Morocco balances ties with Israel and aid for Palestinians",
+      "headline": "Germany news: Anti-AfD protests take place nationwide",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-all-1573-rdf",
-      "topic": "World",
-      "published": "2026-12-12T20:46:00+00:00"
+      "url": "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-13T08:27:00+00:00"
     },
     {
       "n": 16,
-      "headline": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "headline": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-12T23:17:00+00:00"
+      "published": "2026-12-13T03:36:30+00:00"
     },
     {
       "n": 17,
-      "headline": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway",
+      "headline": "New law bans Japanese princess from becoming empress, prompting protests",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
       "topic": "Trending",
-      "published": "2026-12-12T18:21:24+00:00"
+      "published": "2026-12-13T09:07:25+00:00"
     }
   ]
 }
