@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T11:24:08Z",
+  "generated_at": "2026-12-14T06:01:29Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -16,19 +16,19 @@
     },
     {
       "n": 2,
-      "claim": "Can Nature's Own bread work as a sponge? We put claim to the test",
+      "claim": "Are Trump's businesses seeking foreign workers this season? What records show",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/natures-own-bread-sponge/",
-      "topic": "Trending"
+      "url": "https://www.snopes.com/fact-check/trump-foreign-workers/",
+      "topic": "Politics"
     },
     {
       "n": 3,
-      "claim": "Pro-2A Advocates Fume Over ‘Backroom Deal’ That Killed ‘Shall-Issue’ Carry On Military Bases",
+      "claim": "CIA, State Department Treated American Protesters Who Opposed Vaccine Mandates Like National Security Threat",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/12/pro-2a-advocates-fume-over-backroom-deal-that-killed-shall-issue-carry-on-military-bases",
-      "topic": "Trending"
+      "url": "https://dailycaller.com/2026/12/13/central-intelligence-agency-state-department-report-monitored-march-against-vaccine-mandates-canada",
+      "topic": "Health"
     },
     {
       "n": 4,
@@ -64,19 +64,19 @@
     },
     {
       "n": 8,
-      "claim": "5 claims about measles, debunked",
+      "claim": "26 surprisingly real things Trump said or posted in 2026",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/collections/5-claims-about-measles-debunked/",
-      "topic": "Trending"
+      "url": "https://www.snopes.com/collections/real-trump-quotes-posts-2026/",
+      "topic": "Politics"
     },
     {
       "n": 9,
-      "claim": "Comedian Tim Dillon Suggests ‘Subway Summit’ Between Blacks And Asians After NYC Killing",
+      "claim": "Rep Crenshaw Argues Against Dems Leveraging Defense Authorization Package To Defund Iran War",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/12/tim-dillon-suggests-new-york-city-zohran-mamdani-hold-subway-summit-african-americans-asians-racial-tensions-fatal-stomping-jie-cai-jacky-liang",
-      "topic": "Trending"
+      "url": "https://dailycaller.com/2026/12/13/dan-crenshaw-argues-against-congressional-democrats-defund-iran-war-national-defense-authorization-act-cbs-news-face-nation-margaret-brennan",
+      "topic": "World"
     },
     {
       "n": 10,
@@ -112,19 +112,19 @@
     },
     {
       "n": 14,
-      "claim": "Sudafed: How to pick the kind that works",
+      "claim": "Can Nature's Own bread work as a sponge? We put claim to the test",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/sudafed-pe-ineffective/",
+      "url": "https://www.snopes.com/fact-check/natures-own-bread-sponge/",
       "topic": "Trending"
     },
     {
       "n": 15,
-      "claim": "Uncle Sam’s Finest Help Santa Deliver Christmas Cheer To America’s Children",
+      "claim": "Washington State Legislative Audit Urges Expiration Of Tax Break For Urban Data Centers",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/12/toys-for-tots-national-guard-rotc-toys-childrens-national-hospital",
-      "topic": "Trending"
+      "url": "https://dailycaller.com/2026/12/13/washington-urban-data-center-tax-break-audit-expire",
+      "topic": "Money"
     },
     {
       "n": 16,
@@ -146,30 +146,70 @@
   "reliable": [
     {
       "n": 1,
-      "headline": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "headline": "Burnham will call out Putin if he joins G20 via video",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-13T10:38:08+00:00"
+      "published": "2026-12-14T01:18:38+00:00"
     },
     {
       "n": 2,
-      "headline": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
+      "headline": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
       "topic": "Trending",
-      "published": "2026-12-13T10:00:00+00:00"
+      "published": "2026-12-13T22:28:54+00:00"
     },
     {
       "n": 3,
-      "headline": "WATCH: 'The era of globalism is over,' Vance tells business leaders in Florida ahead of G20 summit",
+      "headline": "Latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for U.S.-China relations",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/watch-the-era-of-globalism-is-over-vance-tells-business-leaders-in-florida-ahead-of-g20-summit",
-      "topic": "Trending",
-      "published": "2026-12-13T00:00:36+00:00"
+      "url": "https://www.pbs.org/newshour/world/latest-trump-xi-meeting-comes-as-nvidia-fallout-leaves-a-rockier-path-for-u-s-china-relations",
+      "topic": "Politics",
+      "published": "2026-12-13T23:16:05+00:00"
     },
     {
       "n": 4,
+      "headline": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+      "topic": "Trending",
+      "published": "2026-12-14T05:00:27+00:00"
+    },
+    {
+      "n": 5,
+      "headline": "Why earthlings want new rules to keep companies from cluttering space",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-rdf",
+      "topic": "Science",
+      "published": "2026-12-14T05:38:00+00:00"
+    },
+    {
+      "n": 6,
+      "headline": "Israel's new foreign minister says suffering of Gazans is 'human tragedy",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+      "topic": "Politics",
+      "published": "2026-12-13T18:45:13+00:00"
+    },
+    {
+      "n": 7,
+      "headline": "New York Archbishop named among Pope Leo's first new cardinals",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
+      "topic": "Trending",
+      "published": "2026-12-13T17:58:29+00:00"
+    },
+    {
+      "n": 8,
+      "headline": "Former Canadian Prime Minister Paul Martin dies at 88",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/former-canadian-prime-minister-paul-martin-dies-at-88",
+      "topic": "Politics",
+      "published": "2026-12-13T22:34:29+00:00"
+    },
+    {
+      "n": 9,
       "headline": "Eritrea condemns UK’s visa ban after clash over migrant returns",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
@@ -177,39 +217,39 @@
       "published": "2026-12-11T11:48:18+00:00"
     },
     {
-      "n": 5,
-      "headline": "Trump plays down reports of possible US military action against Cuba",
+      "n": 10,
+      "headline": "Organ donation: Why Germany excludes potential donors",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/trump-plays-down-reports-of-possible-us-military-action-against-cuba/a-80211462?maca=en-rss-en-all-1573-rdf",
-      "topic": "Politics",
-      "published": "2026-12-13T09:19:00+00:00"
+      "url": "https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-14T05:25:00+00:00"
     },
     {
-      "n": 6,
-      "headline": "What we know about the deadly Serbia factory blast",
+      "n": 11,
+      "headline": "Serbia explosion death toll rises to 14 as thousands still displaced",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-13T06:34:05+00:00"
+      "published": "2026-12-13T20:59:41+00:00"
     },
     {
-      "n": 7,
-      "headline": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
+      "n": 12,
+      "headline": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
-      "topic": "Trending",
-      "published": "2026-12-13T10:00:00+00:00"
+      "url": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
+      "topic": "Money",
+      "published": "2026-12-13T16:15:09+00:00"
     },
     {
-      "n": 8,
-      "headline": "12 Republican-led states press ahead with Medicaid work rules despite the option for delay",
+      "n": 13,
+      "headline": "New law bans Japanese princess from becoming empress. Her fans are protesting",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/health/12-republican-led-states-press-ahead-with-medicaid-work-rules-despite-the-option-for-delay",
-      "topic": "Politics",
-      "published": "2026-12-12T22:58:03+00:00"
+      "url": "https://www.pbs.org/newshour/world/new-law-bans-japanese-princess-from-becoming-empress-her-fans-are-protesting",
+      "topic": "Trending",
+      "published": "2026-12-13T22:14:24+00:00"
     },
     {
-      "n": 9,
+      "n": 14,
       "headline": "Home Office bans all Eritreans from visiting UK in unprecedented move",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
@@ -217,68 +257,28 @@
       "published": "2026-12-10T17:42:51+00:00"
     },
     {
-      "n": 10,
-      "headline": "Serbian prosecutors probe deadly blast at explosives factory",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-13T08:44:00+00:00"
-    },
-    {
-      "n": 11,
-      "headline": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-13T00:13:23+00:00"
-    },
-    {
-      "n": 12,
-      "headline": "He went to buy a couch; that's when he found out he could be sent back to prison",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
-      "topic": "Trending",
-      "published": "2026-12-13T10:00:00+00:00"
-    },
-    {
-      "n": 13,
-      "headline": "Canada and India reach free trade deal as Modi echoes Carney's Davos message",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/canada-and-india-conclude-trade-talks-to-cut-or-eliminate-tariffs-on-over-95-of-trade-carney-says",
-      "topic": "Politics",
-      "published": "2026-12-12T22:41:32+00:00"
-    },
-    {
-      "n": 14,
-      "headline": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
-      "topic": "Politics",
-      "published": "2026-12-10T12:00:27+00:00"
-    },
-    {
       "n": 15,
-      "headline": "Germany news: Anti-AfD protests take place nationwide",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf",
+      "headline": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-13T08:27:00+00:00"
+      "published": "2026-12-13T10:38:08+00:00"
     },
     {
       "n": 16,
-      "headline": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+      "headline": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
       "topic": "Trending",
-      "published": "2026-12-13T03:36:30+00:00"
+      "published": "2026-12-13T12:45:12+00:00"
     },
     {
       "n": 17,
-      "headline": "New law bans Japanese princess from becoming empress, prompting protests",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+      "headline": "The farm animal veterinarian shortage is becoming so dire that some vets feel they can't retire",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/the-farm-animal-veterinarian-shortage-is-becoming-so-dire-that-some-vets-feel-they-cant-retire",
       "topic": "Trending",
-      "published": "2026-12-13T09:07:25+00:00"
+      "published": "2026-12-13T21:22:16+00:00"
     }
   ]
 }
