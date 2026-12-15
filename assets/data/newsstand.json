@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:01:29Z",
+  "generated_at": "2026-12-15T04:22:54Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -8,30 +8,38 @@
   "popular": [
     {
       "n": 1,
-      "claim": "Okdiario Did NOT Publish Article, Video About Catalan Leader Carles Puigdemont Meeting Former Azov Commander Andriy Biletsky -- Story Came From Clone Website",
+      "claim": "FAKE Report Claims Elizabeth Warren Used An Autopen And The FBI Is Investigating Her For Felonies -- Started As Parody",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-okdiario-did-not-publish-article-video-about-puidgemont-meeting-biletsky.html",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-report-claims-elizabeth-warren-used-an-autopen-and-the-fbi-is-investigating-her-for-felonies-started-as-parody.html",
       "topic": "Trending"
     },
     {
       "n": 2,
-      "claim": "Are Trump's businesses seeking foreign workers this season? What records show",
+      "claim": "Are Democrats planning to impeach Trump in 2027? What we know",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/trump-foreign-workers/",
+      "url": "https://www.snopes.com/news/2026/12/14/democrats-trump-impeachment-2027/",
       "topic": "Politics"
     },
     {
       "n": 3,
-      "claim": "CIA, State Department Treated American Protesters Who Opposed Vaccine Mandates Like National Security Threat",
-      "verdict": "FALSE",
-      "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/13/central-intelligence-agency-state-department-report-monitored-march-against-vaccine-mandates-canada",
-      "topic": "Health"
+      "claim": "Trump’s False, Unsupported Claims About Interest Rates",
+      "verdict": "UNPROVEN",
+      "source": "FactCheck.org",
+      "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/",
+      "topic": "Politics"
     },
     {
       "n": 4,
+      "claim": "Trump Mulls More Fighting In Deeply Unpopular Iran War",
+      "verdict": "FALSE",
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/14/iran-war-powers-congress-trump-unpopular",
+      "topic": "Politics"
+    },
+    {
+      "n": 5,
       "claim": "The reality of solar geoengineering: science against the conspiracy theories",
       "verdict": "FALSE",
       "source": "Science Feedback",
@@ -39,47 +47,55 @@
       "topic": "Science"
     },
     {
-      "n": 5,
-      "claim": "Meet Mohit Raj: From actor and content creator to Hindutva influencer and ‘saint’",
+      "n": 6,
+      "claim": "Church vandalised, pastors beaten up in north Bengal: 2 attacks in 3 days in Jalpaiguri district",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/who-is-mohit-raj-an-actor-or-national-spokesperson-or-hindutva-propagandist/",
-      "topic": "Celebrity"
-    },
-    {
-      "n": 6,
-      "claim": "Fake image of a baby Zohran Mamdani alongside Jeffrey Epstein reappears online",
-      "verdict": "FALSE",
-      "source": "Full Fact",
-      "url": "https://fullfact.org/us/fake-image-baby-mamdani-epstein/",
+      "url": "https://www.altnews.in/church-vandalised-pastors-beaten-up-in-north-bengal-2-attacks-in-3-days-in-jalpaiguri-district/",
       "topic": "Trending"
     },
     {
       "n": 7,
-      "claim": "Bodycam Video Did NOT Show Meijer Manager Shoot Autistic Teen Employee Accused Of Stealing Food -- Fake Clip Added To Real Footage",
-      "verdict": "FALSE",
-      "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-bodycam-video-did-not-show-meijer-manager-shoot-teen-employee-accused-of-stealing-food.html",
-      "topic": "Trending"
-    },
-    {
-      "n": 8,
-      "claim": "26 surprisingly real things Trump said or posted in 2026",
-      "verdict": "FALSE",
-      "source": "Snopes",
-      "url": "https://www.snopes.com/collections/real-trump-quotes-posts-2026/",
-      "topic": "Politics"
-    },
-    {
-      "n": 9,
-      "claim": "Rep Crenshaw Argues Against Dems Leveraging Defense Authorization Package To Defund Iran War",
-      "verdict": "FALSE",
-      "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/13/dan-crenshaw-argues-against-congressional-democrats-defund-iran-war-national-defense-authorization-act-cbs-news-face-nation-margaret-brennan",
+      "claim": "Clip of refugee saying ‘I’m here for my money and my free house’ has been altered",
+      "verdict": "MISLEADING",
+      "source": "Full Fact",
+      "url": "https://fullfact.org/immigration/video-refugee-money-free-house-altered/",
       "topic": "World"
     },
     {
+      "n": 8,
+      "claim": "House Speaker Mike Johnson Did NOT Send Letter To 14 Incoming Democrats Saying They Can Only Swear The Oath On The Bible",
+      "verdict": "FALSE",
+      "source": "Lead Stories",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-speaker-mike-johnson-did-not-send-letter-14-incoming-democrats-saying-they-can-only-swear-oath-on-bible.html",
+      "topic": "Trending"
+    },
+    {
+      "n": 9,
+      "claim": "Does James Lankford have 'bomb' decorated like Christmas tree in Senate office?",
+      "verdict": "FALSE",
+      "source": "Snopes",
+      "url": "https://www.snopes.com/fact-check/senator-lankford-christmas-bomb/",
+      "topic": "Politics"
+    },
+    {
       "n": 10,
+      "claim": "CDC Director Wrongly Suggests Lawsuit Prevents Vaccine Promotion, Website Update",
+      "verdict": "FALSE",
+      "source": "FactCheck.org",
+      "url": "https://www.factcheck.org/2026/12/cdc-director-wrongly-suggests-lawsuit-prevents-vaccine-promotion-website-update/",
+      "topic": "Health"
+    },
+    {
+      "n": 11,
+      "claim": "Swamp’s Lame-Duck Push To ‘Rubber Stamp’ Warrantless Spy Powers Faces Conservative Wall",
+      "verdict": "FALSE",
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/14/swamp-fisa-702-rubber-stamp-house-freedom-caucus",
+      "topic": "Trending"
+    },
+    {
+      "n": 12,
       "claim": "YouTube and TikTok rarely act on climate misinformation, even when it breaks their own rules",
       "verdict": "FALSE",
       "source": "Science Feedback",
@@ -87,198 +103,182 @@
       "topic": "Science"
     },
     {
-      "n": 11,
-      "claim": "Meta restricts journalist Dilnawaz Pasha’s Facebook, Instagram accounts in India",
+      "n": 13,
+      "claim": "Meet Mohit Raj: From actor and content creator to Hindutva influencer and ‘saint’",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/journalist-dilnawaz-pasha-instagram-account-restricted-in-india-meta-cites-legal-request/",
-      "topic": "Tech / AI"
-    },
-    {
-      "n": 12,
-      "claim": "Smyths Toys is not giving away free PS5s to people who fill in a survey",
-      "verdict": "FALSE",
-      "source": "Full Fact",
-      "url": "https://fullfact.org/shopping/smyths-toys-playstation-5-survey-offer-false/",
-      "topic": "Trending"
-    },
-    {
-      "n": 13,
-      "claim": "FAKE Videos Show Barack Obama Wearing T-Shirt That Reads, 'I'm Not On The Epstein List And The World Hasn't Seen My Wife Naked' -- Created With OpenAI Tools",
-      "verdict": "FALSE",
-      "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-videos-show-barack-obama-wearing-t-shirt-that-reads-im-not-on-the-epstein-list-and-the-world-hasnt-seen-my-wife-naked-created-with-openai-tools.html",
-      "topic": "Trending"
+      "url": "https://www.altnews.in/who-is-mohit-raj-an-actor-or-national-spokesperson-or-hindutva-propagandist/",
+      "topic": "Celebrity"
     },
     {
       "n": 14,
-      "claim": "Can Nature's Own bread work as a sponge? We put claim to the test",
+      "claim": "Clip of Syrian refugee winning Pride of Britain award is from 2021",
       "verdict": "FALSE",
-      "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/natures-own-bread-sponge/",
-      "topic": "Trending"
+      "source": "Full Fact",
+      "url": "https://fullfact.org/culture-and-society/clip-syrian-refugee-pride-of-britain-award-miscaptioned/",
+      "topic": "World"
     },
     {
       "n": 15,
-      "claim": "Washington State Legislative Audit Urges Expiration Of Tax Break For Urban Data Centers",
+      "claim": "What We Know: AI Was Used To Enhance Image Of Trump And Miss Moscow '88 -- Earlier Image Shown On Russian TV In Mid-2000s",
       "verdict": "FALSE",
-      "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/13/washington-urban-data-center-tax-break-audit-expire",
-      "topic": "Money"
+      "source": "Lead Stories",
+      "url": "https://leadstories.com/hoax-alert/2026/12/what-we-know-ai-was-used-to-enhance-image-of-trump-and-miss-moscow-88-shown-on-russian-tv-in-mid-2000s.html",
+      "topic": "Politics"
     },
     {
       "n": 16,
-      "claim": "Shedding light on sunscreen myths",
+      "claim": "26 surprisingly real things Trump said or posted in 2026",
       "verdict": "FALSE",
-      "source": "Science Feedback",
-      "url": "https://science.feedback.org/shedding-light-on-sunscreen-myths/",
-      "topic": "Trending"
+      "source": "Snopes",
+      "url": "https://www.snopes.com/collections/real-trump-quotes-posts-2026/",
+      "topic": "Politics"
     },
     {
       "n": 17,
-      "claim": "Meta restricts Wayanad Lit Fest’s Instagram post announcing lineup; organisers to challenge decision",
+      "claim": "Medicaid Work Requirements Are Coming Soon. Here’s What to Know",
       "verdict": "FALSE",
-      "source": "Alt News",
-      "url": "https://www.altnews.in/meta-restricts-wayanad-lit-fests-instagram-post-announcing-lineup-organisers-to-challenge-decision/",
-      "topic": "Tech / AI"
+      "source": "FactCheck.org",
+      "url": "https://www.factcheck.org/2026/12/medicaid-work-requirements-are-coming-soon-heres-what-to-know/",
+      "topic": "Trending"
     }
   ],
   "reliable": [
     {
       "n": 1,
-      "headline": "Burnham will call out Putin if he joins G20 via video",
+      "headline": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-14T01:18:38+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+      "topic": "World",
+      "published": "2026-12-15T00:57:29+00:00"
     },
     {
       "n": 2,
-      "headline": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+      "headline": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
       "topic": "Trending",
-      "published": "2026-12-13T22:28:54+00:00"
+      "published": "2026-12-14T22:01:23+00:00"
     },
     {
       "n": 3,
-      "headline": "Latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for U.S.-China relations",
+      "headline": "G20 summit opens at Trump's golf resort with AI, energy and trade on agenda",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/latest-trump-xi-meeting-comes-as-nvidia-fallout-leaves-a-rockier-path-for-u-s-china-relations",
-      "topic": "Politics",
-      "published": "2026-12-13T23:16:05+00:00"
+      "url": "https://www.pbs.org/newshour/show/g20-summit-opens-at-trumps-golf-resort-with-ai-energy-and-trade-on-agenda",
+      "topic": "Science",
+      "published": "2026-12-14T23:55:16+00:00"
     },
     {
       "n": 4,
-      "headline": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+      "headline": "Morocco appoints first ambassador to Israel to deepen ties",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
-      "topic": "Trending",
-      "published": "2026-12-14T05:00:27+00:00"
+      "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+      "topic": "World",
+      "published": "2026-12-14T22:54:23+00:00"
     },
     {
       "n": 5,
-      "headline": "Why earthlings want new rules to keep companies from cluttering space",
+      "headline": "Venezuela grants amnesty to more than 1,000 detainees",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-rdf",
-      "topic": "Science",
-      "published": "2026-12-14T05:38:00+00:00"
+      "url": "https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-15T04:16:00+00:00"
     },
     {
       "n": 6,
-      "headline": "Israel's new foreign minister says suffering of Gazans is 'human tragedy",
+      "headline": "Guterres laments deepening conflict and division in farewell to United Nations",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-      "topic": "Politics",
-      "published": "2026-12-13T18:45:13+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-15T02:18:29+00:00"
     },
     {
       "n": 7,
-      "headline": "New York Archbishop named among Pope Leo's first new cardinals",
+      "headline": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
-      "topic": "Trending",
-      "published": "2026-12-13T17:58:29+00:00"
+      "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+      "topic": "Money",
+      "published": "2026-12-14T19:04:49+00:00"
     },
     {
       "n": 8,
-      "headline": "Former Canadian Prime Minister Paul Martin dies at 88",
+      "headline": "News Wrap: Supreme Court allows states to require Ten Commandments in classrooms",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/former-canadian-prime-minister-paul-martin-dies-at-88",
-      "topic": "Politics",
-      "published": "2026-12-13T22:34:29+00:00"
+      "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-allows-states-to-require-ten-commandments-in-classrooms",
+      "topic": "Trending",
+      "published": "2026-12-14T23:50:57+00:00"
     },
     {
       "n": 9,
-      "headline": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+      "headline": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-      "topic": "World",
-      "published": "2026-12-11T11:48:18+00:00"
+      "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+      "topic": "Trending",
+      "published": "2026-12-14T13:33:39+00:00"
     },
     {
       "n": 10,
-      "headline": "Organ donation: Why Germany excludes potential donors",
+      "headline": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-14T05:25:00+00:00"
+      "published": "2026-12-14T21:34:00+00:00"
     },
     {
       "n": 11,
-      "headline": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "headline": "First major redesign of euro banknotes revealed",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-13T20:59:41+00:00"
+      "published": "2026-12-15T02:21:05+00:00"
     },
     {
       "n": 12,
-      "headline": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
+      "headline": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
-      "topic": "Money",
-      "published": "2026-12-13T16:15:09+00:00"
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
+      "topic": "Trending",
+      "published": "2026-12-14T14:33:06+00:00"
     },
     {
       "n": 13,
-      "headline": "New law bans Japanese princess from becoming empress. Her fans are protesting",
+      "headline": "Israel launches Oct. 7 inquiry after years of Netanyahu resistance",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/new-law-bans-japanese-princess-from-becoming-empress-her-fans-are-protesting",
-      "topic": "Trending",
-      "published": "2026-12-13T22:14:24+00:00"
+      "url": "https://www.pbs.org/newshour/show/israel-launches-oct-7-inquiry-after-years-of-netanyahu-resistance",
+      "topic": "World",
+      "published": "2026-12-14T23:45:28+00:00"
     },
     {
       "n": 14,
-      "headline": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+      "headline": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-      "topic": "Trending",
-      "published": "2026-12-10T17:42:51+00:00"
+      "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+      "topic": "World",
+      "published": "2026-12-14T09:57:54+00:00"
     },
     {
       "n": 15,
-      "headline": "Smoke rises from site of Serbia blast as cause remains unclear",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-13T10:38:08+00:00"
+      "headline": "G20 Summit: Germany's Merz calls out Russia over Ukraine war",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/g20-summit-germany-s-merz-calls-out-russia-over-ukraine-war/live-80214236?maca=en-rss-en-all-1573-rdf",
+      "topic": "World",
+      "published": "2026-12-14T20:58:00+00:00"
     },
     {
       "n": 16,
-      "headline": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
-      "topic": "Trending",
-      "published": "2026-12-13T12:45:12+00:00"
+      "headline": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "topic": "World",
+      "published": "2026-12-14T16:03:02+00:00"
     },
     {
       "n": 17,
-      "headline": "The farm animal veterinarian shortage is becoming so dire that some vets feel they can't retire",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/the-farm-animal-veterinarian-shortage-is-becoming-so-dire-that-some-vets-feel-they-cant-retire",
-      "topic": "Trending",
-      "published": "2026-12-13T21:22:16+00:00"
+      "headline": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+      "topic": "World",
+      "published": "2026-12-14T12:42:40+00:00"
     }
   ]
 }
