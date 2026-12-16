@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:22:54Z",
+  "generated_at": "2026-12-16T03:24:40Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -8,11 +8,11 @@
   "popular": [
     {
       "n": 1,
-      "claim": "FAKE Report Claims Elizabeth Warren Used An Autopen And The FBI Is Investigating Her For Felonies -- Started As Parody",
+      "claim": "FAKE Image of White House Surrounded by Security Fence in December 2026 Is AI-Generated",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-report-claims-elizabeth-warren-used-an-autopen-and-the-fbi-is-investigating-her-for-felonies-started-as-parody.html",
-      "topic": "Trending"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-image-of-white-house-surrounded-by-security-fence-in-december-2026-is-ai-generated.html",
+      "topic": "Tech / AI"
     },
     {
       "n": 2,
@@ -24,22 +24,14 @@
     },
     {
       "n": 3,
-      "claim": "Trump’s False, Unsupported Claims About Interest Rates",
-      "verdict": "UNPROVEN",
-      "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/12/trumps-false-unsupported-claims-about-interest-rates/",
-      "topic": "Politics"
+      "claim": "House’s Attempt To Advance Major Defense Bill Fails",
+      "verdict": "FALSE",
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/15/rule-vote-ndaa-fails-four-republicans",
+      "topic": "Trending"
     },
     {
       "n": 4,
-      "claim": "Trump Mulls More Fighting In Deeply Unpopular Iran War",
-      "verdict": "FALSE",
-      "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/14/iran-war-powers-congress-trump-unpopular",
-      "topic": "Politics"
-    },
-    {
-      "n": 5,
       "claim": "The reality of solar geoengineering: science against the conspiracy theories",
       "verdict": "FALSE",
       "source": "Science Feedback",
@@ -47,55 +39,47 @@
       "topic": "Science"
     },
     {
-      "n": 6,
-      "claim": "Church vandalised, pastors beaten up in north Bengal: 2 attacks in 3 days in Jalpaiguri district",
+      "n": 5,
+      "claim": "of police thrashing assault accused in Ahmedabed shared with false communal angle",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/church-vandalised-pastors-beaten-up-in-north-bengal-2-attacks-in-3-days-in-jalpaiguri-district/",
+      "url": "https://www.altnews.in/viral-clip-of-police-thrashing-assault-accused-in-ahmedabed-shared-with-false-communal-angle/",
+      "topic": "Trending"
+    },
+    {
+      "n": 6,
+      "claim": "Facebook posts about state pension ‘robbery’ spread online again",
+      "verdict": "FALSE",
+      "source": "Full Fact",
+      "url": "https://fullfact.org/economy/misleading-pension-post-shared-again/",
       "topic": "Trending"
     },
     {
       "n": 7,
-      "claim": "Clip of refugee saying ‘I’m here for my money and my free house’ has been altered",
+      "claim": "FAKE Video of Trump Blasting Macron in G20 Speech, Saying He Has 'Zero Respect' for Him, Is Altered -- He Did NOT Name Names",
       "verdict": "MISLEADING",
-      "source": "Full Fact",
-      "url": "https://fullfact.org/immigration/video-refugee-money-free-house-altered/",
-      "topic": "World"
+      "source": "Lead Stories",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-of-trump-blasting-macron-in-g20-speech-saying-he-has-zero-respect-for-him-is-altered-he-did-not-name-names.html",
+      "topic": "Politics"
     },
     {
       "n": 8,
-      "claim": "House Speaker Mike Johnson Did NOT Send Letter To 14 Incoming Democrats Saying They Can Only Swear The Oath On The Bible",
+      "claim": "Did El-Sayed and Whitmer announce alcohol, bacon ban for Michigan?",
       "verdict": "FALSE",
-      "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-speaker-mike-johnson-did-not-send-letter-14-incoming-democrats-saying-they-can-only-swear-oath-on-bible.html",
+      "source": "Snopes",
+      "url": "https://www.snopes.com/fact-check/el-sayed-ban-alcohol-bacon-michigan/",
       "topic": "Trending"
     },
     {
       "n": 9,
-      "claim": "Does James Lankford have 'bomb' decorated like Christmas tree in Senate office?",
-      "verdict": "FALSE",
-      "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/senator-lankford-christmas-bomb/",
-      "topic": "Politics"
-    },
-    {
-      "n": 10,
-      "claim": "CDC Director Wrongly Suggests Lawsuit Prevents Vaccine Promotion, Website Update",
-      "verdict": "FALSE",
-      "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/12/cdc-director-wrongly-suggests-lawsuit-prevents-vaccine-promotion-website-update/",
-      "topic": "Health"
-    },
-    {
-      "n": 11,
-      "claim": "Swamp’s Lame-Duck Push To ‘Rubber Stamp’ Warrantless Spy Powers Faces Conservative Wall",
+      "claim": "Syria Arrests ISIS Figure Linked To Killing US Personnel, Burning Pilot Alive In Cage",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/14/swamp-fisa-702-rubber-stamp-house-freedom-caucus",
+      "url": "https://dailycaller.com/2026/12/15/syria-captures-isis-figure-al-agal-manbij-jordanian-pilot",
       "topic": "Trending"
     },
     {
-      "n": 12,
+      "n": 10,
       "claim": "YouTube and TikTok rarely act on climate misinformation, even when it breaks their own rules",
       "verdict": "FALSE",
       "source": "Science Feedback",
@@ -103,73 +87,129 @@
       "topic": "Science"
     },
     {
-      "n": 13,
-      "claim": "Meet Mohit Raj: From actor and content creator to Hindutva influencer and ‘saint’",
+      "n": 11,
+      "claim": "Old video of Trump’s motorcade in Canada falsely viral as Modi’s",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/who-is-mohit-raj-an-actor-or-national-spokesperson-or-hindutva-propagandist/",
-      "topic": "Celebrity"
+      "url": "https://www.altnews.in/old-video-of-trumps-motorcade-in-canada-falsely-viral-as-modis/",
+      "topic": "Politics"
+    },
+    {
+      "n": 12,
+      "claim": "Deepfake video of Andy Burnham supposedly saying spare rooms should be used for migrants circulates online",
+      "verdict": "FALSE",
+      "source": "Full Fact",
+      "url": "https://fullfact.org/immigration/deepfake-andy-burnham-video/",
+      "topic": "Tech / AI"
+    },
+    {
+      "n": 13,
+      "claim": "Does NOT Show Trump Calling Milwaukee Islamic Center Shooter A 'Coward' -- Clip Is From 2019 ISIS Leader Speech",
+      "verdict": "FALSE",
+      "source": "Lead Stories",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-video-does-not-show-president-trump-calling-milwaukee-islamic-center-shooter-coward-old-video-about-isis-leader-al-baghdadi-death.html",
+      "topic": "Politics"
     },
     {
       "n": 14,
-      "claim": "Clip of Syrian refugee winning Pride of Britain award is from 2021",
+      "claim": "Did Bette Midler say Mamdani's pied-à-terre tax pushed her out of midtown Manhattan?",
       "verdict": "FALSE",
-      "source": "Full Fact",
-      "url": "https://fullfact.org/culture-and-society/clip-syrian-refugee-pride-of-britain-award-miscaptioned/",
-      "topic": "World"
+      "source": "Snopes",
+      "url": "https://www.snopes.com/fact-check/bette-midler-tax-bill-mamdani/",
+      "topic": "Money"
     },
     {
       "n": 15,
-      "claim": "What We Know: AI Was Used To Enhance Image Of Trump And Miss Moscow '88 -- Earlier Image Shown On Russian TV In Mid-2000s",
+      "claim": "Schools Can’t Stay Open And We’re Losing Cherished American Pastime With Them",
       "verdict": "FALSE",
-      "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/what-we-know-ai-was-used-to-enhance-image-of-trump-and-miss-moscow-88-shown-on-russian-tv-in-mid-2000s.html",
-      "topic": "Politics"
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/15/texas-high-school-football-season-friday-night-lights-cancelled-enrollment-numbers-birth-rates-kids",
+      "topic": "Trending"
     },
     {
       "n": 16,
-      "claim": "26 surprisingly real things Trump said or posted in 2026",
+      "claim": "Shedding light on sunscreen myths",
       "verdict": "FALSE",
-      "source": "Snopes",
-      "url": "https://www.snopes.com/collections/real-trump-quotes-posts-2026/",
-      "topic": "Politics"
+      "source": "Science Feedback",
+      "url": "https://science.feedback.org/shedding-light-on-sunscreen-myths/",
+      "topic": "Trending"
     },
     {
       "n": 17,
-      "claim": "Medicaid Work Requirements Are Coming Soon. Here’s What to Know",
+      "claim": "‘Purifying’ road after Mamata visit: IANS interviews BJP leader, passes him off as ‘local resident’",
       "verdict": "FALSE",
-      "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/12/medicaid-work-requirements-are-coming-soon-heres-what-to-know/",
+      "source": "Alt News",
+      "url": "https://www.altnews.in/purifying-road-after-mamata-visit-ians-interviews-bjp-leader-passes-him-off-as-local-resident/",
       "topic": "Trending"
     }
   ],
   "reliable": [
     {
       "n": 1,
-      "headline": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now",
+      "headline": "Trump closes G20 summit by defending relationship with Putin",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2026-12-15T00:57:29+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "topic": "Politics",
+      "published": "2026-12-16T02:34:59+00:00"
     },
     {
       "n": 2,
-      "headline": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+      "headline": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
       "topic": "Trending",
-      "published": "2026-12-14T22:01:23+00:00"
+      "published": "2026-12-16T02:03:40+00:00"
     },
     {
       "n": 3,
-      "headline": "G20 summit opens at Trump's golf resort with AI, energy and trade on agenda",
+      "headline": "WATCH: Rubio says his chat with Russian Foreign Minister Lavrov was 'mostly casual and social",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/g20-summit-opens-at-trumps-golf-resort-with-ai-energy-and-trade-on-agenda",
-      "topic": "Science",
-      "published": "2026-12-14T23:55:16+00:00"
+      "url": "https://www.pbs.org/newshour/politics/watch-rubio-says-his-chat-with-russian-foreign-minister-lavrov-was-mostly-casual-and-social",
+      "topic": "Politics",
+      "published": "2026-12-16T01:08:38+00:00"
     },
     {
       "n": 4,
+      "headline": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+      "topic": "Trending",
+      "published": "2026-12-15T05:00:12+00:00"
+    },
+    {
+      "n": 5,
+      "headline": "Ukraine: Trump questions Zelenskyy's interest in Russia peace deal",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-all-1573-rdf",
+      "topic": "Politics",
+      "published": "2026-12-15T23:41:00+00:00"
+    },
+    {
+      "n": 6,
+      "headline": "G20 exposes rifts between Trump and allies on Russia",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "topic": "Politics",
+      "published": "2026-12-16T01:44:27+00:00"
+    },
+    {
+      "n": 7,
+      "headline": "BBC lawyers to question Trump under oath next month in defamation case",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+      "topic": "Politics",
+      "published": "2026-12-15T22:37:17+00:00"
+    },
+    {
+      "n": 8,
+      "headline": "Supreme Court won't intervene in lawsuit over Washington state's trans athlete rules",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/supreme-court-wont-intervene-in-lawsuit-over-washington-states-trans-athlete-rules",
+      "topic": "Trending",
+      "published": "2026-12-16T00:58:57+00:00"
+    },
+    {
+      "n": 9,
       "headline": "Morocco appoints first ambassador to Israel to deepen ties",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
@@ -177,39 +217,39 @@
       "published": "2026-12-14T22:54:23+00:00"
     },
     {
-      "n": 5,
-      "headline": "Venezuela grants amnesty to more than 1,000 detainees",
+      "n": 10,
+      "headline": "Germany: Success of AfD puts democracy to the test",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/germany-success-of-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-15T04:16:00+00:00"
+      "published": "2026-12-15T22:06:00+00:00"
     },
     {
-      "n": 6,
-      "headline": "Guterres laments deepening conflict and division in farewell to United Nations",
+      "n": 11,
+      "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-15T02:18:29+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "topic": "World",
+      "published": "2026-12-15T21:32:38+00:00"
     },
     {
-      "n": 7,
-      "headline": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+      "n": 12,
+      "headline": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-      "topic": "Money",
-      "published": "2026-12-14T19:04:49+00:00"
-    },
-    {
-      "n": 8,
-      "headline": "News Wrap: Supreme Court allows states to require Ten Commandments in classrooms",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-allows-states-to-require-ten-commandments-in-classrooms",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
       "topic": "Trending",
-      "published": "2026-12-14T23:50:57+00:00"
+      "published": "2026-12-15T22:06:56+00:00"
     },
     {
-      "n": 9,
+      "n": 13,
+      "headline": "Grand jury refused to indict Comey in classified leak case, prosecutor says",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/grand-jury-refused-to-indict-comey-in-classified-leak-case-prosecutor-says",
+      "topic": "Trending",
+      "published": "2026-12-16T00:38:30+00:00"
+    },
+    {
+      "n": 14,
       "headline": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
@@ -217,68 +257,28 @@
       "published": "2026-12-14T13:33:39+00:00"
     },
     {
-      "n": 10,
-      "headline": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-14T21:34:00+00:00"
-    },
-    {
-      "n": 11,
-      "headline": "First major redesign of euro banknotes revealed",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-15T02:21:05+00:00"
-    },
-    {
-      "n": 12,
-      "headline": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
-      "topic": "Trending",
-      "published": "2026-12-14T14:33:06+00:00"
-    },
-    {
-      "n": 13,
-      "headline": "Israel launches Oct. 7 inquiry after years of Netanyahu resistance",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/israel-launches-oct-7-inquiry-after-years-of-netanyahu-resistance",
-      "topic": "World",
-      "published": "2026-12-14T23:45:28+00:00"
-    },
-    {
-      "n": 14,
-      "headline": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-      "topic": "World",
-      "published": "2026-12-14T09:57:54+00:00"
-    },
-    {
       "n": 15,
-      "headline": "G20 Summit: Germany's Merz calls out Russia over Ukraine war",
+      "headline": "Israel's new PM Eisenkot stirs hopes, reservations across the region",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/g20-summit-germany-s-merz-calls-out-russia-over-ukraine-war/live-80214236?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-all-1573-rdf",
       "topic": "World",
-      "published": "2026-12-14T20:58:00+00:00"
+      "published": "2026-12-15T19:52:00+00:00"
     },
     {
       "n": 16,
-      "headline": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "headline": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2026-12-14T16:03:02+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "topic": "Tech / AI",
+      "published": "2026-12-15T18:02:43+00:00"
     },
     {
       "n": 17,
-      "headline": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+      "headline": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
-      "topic": "World",
-      "published": "2026-12-14T12:42:40+00:00"
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+      "topic": "Trending",
+      "published": "2026-12-15T19:10:20+00:00"
     }
   ]
 }
