@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:14:23Z",
+  "generated_at": "2026-12-18T03:44:00Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -8,19 +8,19 @@
   "popular": [
     {
       "n": 1,
-      "claim": "Bill Gates Did NOT Write Blog Post Titled 'Our Last Christmas Before Everything Changes' -- Foundation",
-      "verdict": "FALSE",
+      "claim": "Evidence Over 6 Million Avengers: Doomsday Tickets Refunded in Last 24 Hours -- Marvel Movie Predicted to Shatter Box Office Records",
+      "verdict": "UNPROVEN",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-bill-gates-did-not-write-a-blog-post-entitled-our-last-christmas-before-everything-changes.html",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-no-evidence-over-6-million-avengers-doomsday-tickets-refunded-in-last-24-hours-marvel-movie-predicted-to-shatter-box-office-records.html",
       "topic": "Trending"
     },
     {
       "n": 2,
-      "claim": "Little Debbie Christmas Tree Cakes contain paint whitener. What does that mean?",
+      "claim": "proof Mamdani paid protesters to attend 'Tax the Rich' rally",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/little-debbie-christmas-tree-cakes-paint/",
-      "topic": "Trending"
+      "url": "https://www.snopes.com/fact-check/mamdani-tax-the-rich-rally/",
+      "topic": "Money"
     },
     {
       "n": 3,
@@ -32,11 +32,11 @@
     },
     {
       "n": 4,
-      "claim": "House Votes To Override Trump’s Veto On Epstein",
+      "claim": "Majority Of Americans Support Universal Healthcare For First Time, Poll Shows",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/17/house-overrides-trump-veto-jeffrey-epstein-files-transparency-act-ii",
-      "topic": "Politics"
+      "url": "https://dailycaller.com/2026/12/17/majority-americans-support-universal-healthcare-first-time-poll-shows",
+      "topic": "Trending"
     },
     {
       "n": 5,
@@ -64,19 +64,19 @@
     },
     {
       "n": 8,
-      "claim": "Michelle Obama Was NOT 'Ordered To Repay' $1.2 Million Grant For White House Vegetable Garden -- It Is Satire",
+      "claim": "FAKE Video Shows Elon Musk Threatening Macron Over 'Disrespectful Attitude' Toward Trump and Demanding Apology",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-michelle-obama-was-not-ordered-to-repay-grant-for-maintaining-white-house-vegetable-garden.html",
-      "topic": "Trending"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-elon-musk-threatening-macron-over-disrespectful-attitude-toward-trump-and-demanding-apology.html",
+      "topic": "Politics"
     },
     {
       "n": 9,
-      "claim": "Will US Marine Reserves be automatically enrolled in IDF? Don't be fooled",
+      "claim": "Investigating claim Trump's name can be redacted from Epstein files as honorary FBI agent",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/marine-corps-reserves-idf/",
-      "topic": "Trending"
+      "url": "https://www.snopes.com/news/2026/12/17/trump-epstein-files-fbi-agent/",
+      "topic": "Politics"
     },
     {
       "n": 10,
@@ -88,11 +88,11 @@
     },
     {
       "n": 11,
-      "claim": "A Swampy Night In Congress Sends Controversial Spy Tool To The Senate",
+      "claim": "More People Left America Than Arrived For First Time Since 1930s, Census Reveals",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/17/swampy-night-congress-sends-controversial-spy-tool-fisa-702-senate",
-      "topic": "Politics"
+      "url": "https://dailycaller.com/2026/12/17/emigration-immigration-america-arrivals-census-bureau-data-birth-rates-declining-trump-ice",
+      "topic": "Trending"
     },
     {
       "n": 12,
@@ -120,18 +120,18 @@
     },
     {
       "n": 15,
-      "claim": "Son Of U.K. PM Andy Burnham NOT Arrested For Possessing 'Indecent Images Of Children",
+      "claim": "FAKE Video Shows 5-Year-Old Boy Destroying $100,000 LEGO Taj Mahal Masterpiece -- It Is AI-Generated",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-son-of-uk-pm-andy-burnham-not-arrested-for-possessing-indecent-images-of-children.html",
-      "topic": "Trending"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-5-year-old-boy-destroying-100000-dollar-lego-taj-mahal-masterpiece-it-is-ai-generated.html",
+      "topic": "Tech / AI"
     },
     {
       "n": 16,
-      "claim": "Does Indiana law allow ICE into grade schools? What the legislation says",
+      "claim": "Did US Supreme Court say oaths not taken on Bible violate 'so help me God' clause?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/news/2026/12/17/indiana-governor-ice-schools/",
+      "url": "https://www.snopes.com/fact-check/supreme-court-affirm-oaths-bible/",
       "topic": "Trending"
     },
     {
@@ -146,14 +146,54 @@
   "reliable": [
     {
       "n": 1,
-      "headline": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "headline": "New Epstein files bill becomes law after US Congress overrides Trump veto",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
       "topic": "Politics",
-      "published": "2026-12-17T11:20:14+00:00"
+      "published": "2026-12-17T23:57:19+00:00"
     },
     {
       "n": 2,
+      "headline": "The EU fines TikTok $2 billion over its 'addictive' design",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+      "topic": "Trending",
+      "published": "2026-12-17T22:09:22+00:00"
+    },
+    {
+      "n": 3,
+      "headline": "Australian antisemitism inquiry finds no intelligence failures before Bondi Beach shooting",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/australian-antisemitism-inquiry-finds-no-intelligence-failures-before-bondi-beach-shooting",
+      "topic": "Trending",
+      "published": "2026-12-18T00:20:15+00:00"
+    },
+    {
+      "n": 4,
+      "headline": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+      "topic": "Politics",
+      "published": "2026-12-17T21:58:47+00:00"
+    },
+    {
+      "n": 5,
+      "headline": "New York: 15-year-old girl bailed in Jacky Liang murder case",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-18T01:52:00+00:00"
+    },
+    {
+      "n": 6,
+      "headline": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+      "topic": "World",
+      "published": "2026-12-18T02:02:10+00:00"
+    },
+    {
+      "n": 7,
       "headline": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
@@ -161,15 +201,15 @@
       "published": "2026-12-17T19:04:18+00:00"
     },
     {
-      "n": 3,
-      "headline": "Supreme Court tosses out lower court finding that Alabama map discriminates against Black voters",
+      "n": 8,
+      "headline": "Turning Point USA convenes AmericaFest as it confronts a post-Trump Republican Party",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/supreme-court-tosses-out-lower-court-finding-that-alabama-map-discriminates-against-black-voters",
-      "topic": "Trending",
-      "published": "2026-12-17T20:06:56+00:00"
+      "url": "https://www.pbs.org/newshour/politics/turning-point-usa-convenes-americafest-as-it-confronts-a-post-trump-republican-party",
+      "topic": "Politics",
+      "published": "2026-12-18T00:10:34+00:00"
     },
     {
-      "n": 4,
+      "n": 9,
       "headline": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
@@ -177,23 +217,23 @@
       "published": "2026-12-17T09:45:09+00:00"
     },
     {
-      "n": 5,
-      "headline": "Israel-Syria security deal in high demand, but details still unclear",
+      "n": 10,
+      "headline": "US Commerce chief Howard Lutnick denies criticism over Nvidia scandal",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-all-1573-rdf",
-      "topic": "World",
-      "published": "2026-12-17T19:32:00+00:00"
+      "url": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-17T23:36:00+00:00"
     },
     {
-      "n": 6,
-      "headline": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "n": 11,
+      "headline": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "topic": "World",
-      "published": "2026-12-17T15:55:52+00:00"
+      "published": "2026-12-17T23:22:33+00:00"
     },
     {
-      "n": 7,
+      "n": 12,
       "headline": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
@@ -201,15 +241,15 @@
       "published": "2026-12-17T18:25:13+00:00"
     },
     {
-      "n": 8,
-      "headline": "WATCH: 'Do you just sit at the kiddie table?' Warren slams Lutnick for deflecting blame in hearing",
+      "n": 13,
+      "headline": "Congress pushes back against Trump, overriding his Epstein files veto",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/watch-do-you-just-sit-at-the-kiddie-table-warren-slams-lutnick-for-deflecting-blame-in-hearing",
-      "topic": "Trending",
-      "published": "2026-12-17T19:57:43+00:00"
+      "url": "https://www.pbs.org/newshour/show/congress-pushes-back-against-trump-overriding-his-epstein-files-veto",
+      "topic": "Politics",
+      "published": "2026-12-17T23:55:41+00:00"
     },
     {
-      "n": 9,
+      "n": 14,
       "headline": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
@@ -217,68 +257,28 @@
       "published": "2026-12-16T16:31:39+00:00"
     },
     {
-      "n": 10,
-      "headline": "US Congress overrides Trump's veto of Epstein files bill",
+      "n": 15,
+      "headline": "US sees more departures than arrivals amid immigration crackdown",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
-      "topic": "Politics",
-      "published": "2026-12-17T19:15:00+00:00"
-    },
-    {
-      "n": 11,
-      "headline": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-17T19:29:17+00:00"
+      "published": "2026-12-17T20:35:00+00:00"
     },
     {
-      "n": 12,
+      "n": 16,
+      "headline": "Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "topic": "Tech / AI",
+      "published": "2026-12-18T00:32:48+00:00"
+    },
+    {
+      "n": 17,
       "headline": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
       "topic": "Trending",
       "published": "2026-12-17T16:34:58+00:00"
-    },
-    {
-      "n": 13,
-      "headline": "Epstein files bill becomes law after Senate and House swiftly override Trump's veto",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto",
-      "topic": "Politics",
-      "published": "2026-12-17T19:22:50+00:00"
-    },
-    {
-      "n": 14,
-      "headline": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-      "topic": "Trending",
-      "published": "2026-12-15T05:00:12+00:00"
-    },
-    {
-      "n": 15,
-      "headline": "How much power does Germany's first AfD state premier have?",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/how-much-power-does-germany-s-first-afd-state-premier-have/a-80255079?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-17T17:18:00+00:00"
-    },
-    {
-      "n": 16,
-      "headline": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "topic": "Politics",
-      "published": "2026-12-17T14:55:05+00:00"
-    },
-    {
-      "n": 17,
-      "headline": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
-      "topic": "Trending",
-      "published": "2026-12-17T16:00:00+00:00"
     }
   ]
 }
