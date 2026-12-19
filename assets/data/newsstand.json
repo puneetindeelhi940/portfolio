@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:47:24Z",
+  "generated_at": "2026-12-19T19:28:55Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -8,18 +8,18 @@
   "popular": [
     {
       "n": 1,
-      "claim": "Fox News Did NOT Broadcast A Chyron That Said 'Stay On Your Planet!' About A Message Received From Voyager 2",
+      "claim": "CEN Report About 92% of Ukrainian Steel Being Defective -- FBI Did Not Report About One Either",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fox-news-did-not-broadcast-a-chyron-that-said-stay-on-your-planet-about-a-message-received-from-voyager-2.html",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-ukraine-92-percent-steel-defective-cen-report.html",
       "topic": "Trending"
     },
     {
       "n": 2,
-      "claim": "12 Luigi Mangione claims we fact-checked before his sentencing",
+      "claim": "Looking back on 2026: 11 Snopes member-exclusive investigations",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/collections/luigi-mangione-sentencing/",
+      "url": "https://www.snopes.com/collections/2026-snopes-investigations-member-exclusives/",
       "topic": "Trending"
     },
     {
@@ -64,19 +64,19 @@
     },
     {
       "n": 8,
-      "claim": "TMZ Did NOT Publish Photos Of Alex Jones, Tucker Carlson, Peter Thiel, Nick Fuentes And Others Headed To Rallies In Arizona",
+      "claim": "Fox News Did NOT Broadcast A Chyron That Said 'Stay On Your Planet!' About A Message Received From Voyager 2",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-tmz-did-not-publish-photos-of-alex-jones-tucker-carlson-peter-thiel-nick-fuentes-others-headed-to-rallies-in-arizona.html",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fox-news-did-not-broadcast-a-chyron-that-said-stay-on-your-planet-about-a-message-received-from-voyager-2.html",
       "topic": "Trending"
     },
     {
       "n": 9,
-      "claim": "Will Trump sue Congress over Epstein files bill?",
+      "claim": "12 Luigi Mangione claims we fact-checked before his sentencing",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/news/2026/12/18/trump-sue-congress-epstein-files/",
-      "topic": "Politics"
+      "url": "https://www.snopes.com/collections/luigi-mangione-sentencing/",
+      "topic": "Trending"
     },
     {
       "n": 10,
@@ -88,10 +88,10 @@
     },
     {
       "n": 11,
-      "claim": "Luigi Mangione Sentenced To 35 Years In Murder Of UnitedHealthCare CEO",
+      "claim": "Did Supreme Court Tip Its Hand On Semi-Auto Gun Case By Taking Up Magazine Bans?",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/18/luigi-mangione-unitedhealthcare-ceo-brian-thompson-guilty-35-years",
+      "url": "https://dailycaller.com/2026/12/19/did-supreme-court-tip-its-hand-on-semiautomatic-gun-ban-case-by-taking-up-magazine-bans",
       "topic": "Trending"
     },
     {
@@ -120,18 +120,18 @@
     },
     {
       "n": 15,
-      "claim": "New York Times Did NOT Publish 'How Every Classic Christmas Movie Perpetuates White Supremacy' -- Times Calls Image 'Fabricated",
+      "claim": "TMZ Did NOT Publish Photos Of Alex Jones, Tucker Carlson, Peter Thiel, Nick Fuentes And Others Headed To Rallies In Arizona",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-the-new-york-times-did-not-publish-article-under-headline-how-every-classic-christmas-movie-perpetuates-white-supremacy.html",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-tmz-did-not-publish-photos-of-alex-jones-tucker-carlson-peter-thiel-nick-fuentes-others-headed-to-rallies-in-arizona.html",
       "topic": "Trending"
     },
     {
       "n": 16,
-      "claim": "Did Trump give El-Sayed 24-hour ultimatum to step down or face 'constitutional confrontation'?",
+      "claim": "Will Trump sue Congress over Epstein files bill?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/trump-el-sayed-ultimatum/",
+      "url": "https://www.snopes.com/news/2026/12/18/trump-sue-congress-epstein-files/",
       "topic": "Politics"
     },
     {
@@ -146,15 +146,15 @@
   "reliable": [
     {
       "n": 1,
-      "headline": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-18T23:54:54+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "topic": "World",
+      "published": "2026-12-19T17:22:40+00:00"
     },
     {
       "n": 2,
-      "headline": "These widows lost nearly everything. They want to ensure that never happens to others",
+      "headline": "As in-laws take their property, these widows have no time to mourn",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
       "topic": "Trending",
@@ -162,11 +162,11 @@
     },
     {
       "n": 3,
-      "headline": "Somali refugees without permanent residence can be deported, Rubio determines",
+      "headline": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines",
+      "url": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s",
       "topic": "Trending",
-      "published": "2026-12-19T00:31:58+00:00"
+      "published": "2026-12-19T19:06:56+00:00"
     },
     {
       "n": 4,
@@ -178,19 +178,19 @@
     },
     {
       "n": 5,
-      "headline": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
+      "headline": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-19T12:34:00+00:00"
+      "published": "2026-12-19T18:57:00+00:00"
     },
     {
       "n": 6,
-      "headline": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2026-12-19T12:37:58+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "topic": "Politics",
+      "published": "2026-12-19T19:12:38+00:00"
     },
     {
       "n": 7,
@@ -202,11 +202,11 @@
     },
     {
       "n": 8,
-      "headline": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
+      "headline": "Trump's D.C. National Guard mission is poised to rely on fewer Republican-run states for troops",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
-      "topic": "Trending",
-      "published": "2026-12-19T00:13:48+00:00"
+      "url": "https://www.pbs.org/newshour/politics/trumps-d-c-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops",
+      "topic": "Politics",
+      "published": "2026-12-19T17:26:33+00:00"
     },
     {
       "n": 9,
@@ -218,19 +218,19 @@
     },
     {
       "n": 10,
-      "headline": "France braces for fresh cost-of-living protests before Christmas",
+      "headline": "France: Hundreds arrested in cost-of-living protests before Christmas",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/france-braces-for-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-19T12:16:00+00:00"
+      "published": "2026-12-19T18:44:00+00:00"
     },
     {
       "n": 11,
-      "headline": "US says thousands of Somali refugees could be deported",
+      "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-19T07:27:23+00:00"
+      "published": "2026-12-19T15:59:59+00:00"
     },
     {
       "n": 12,
@@ -242,11 +242,11 @@
     },
     {
       "n": 13,
-      "headline": "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
+      "headline": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice",
-      "topic": "Tech / AI",
-      "published": "2026-12-19T00:07:39+00:00"
+      "url": "https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response",
+      "topic": "Trending",
+      "published": "2026-12-19T17:04:41+00:00"
     },
     {
       "n": 14,
@@ -258,19 +258,19 @@
     },
     {
       "n": 15,
-      "headline": "Germany news: Berlin marks 10 years since Christmas market attack",
+      "headline": "Doctors, police urge ban on New Year's Eve fireworks in Germany",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/germany-news-berlin-marks-10-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
-      "topic": "Money",
-      "published": "2026-12-19T10:48:00+00:00"
+      "url": "https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-19T16:54:00+00:00"
     },
     {
       "n": 16,
-      "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "headline": "Anglo American copper mine in Chile ordered to suspend operations after spill",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2026-12-19T05:13:33+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-19T19:07:20+00:00"
     },
     {
       "n": 17,
