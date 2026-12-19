@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:16:58Z",
+  "generated_at": "2026-12-19T03:40:02Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -8,18 +8,18 @@
   "popular": [
     {
       "n": 1,
-      "claim": "FAKE Video Shows Abdul El-Sayed Saying He Wants To 'Build The Biggest Mosque In The World' in Michigan -- Created With OpenAI Tools",
+      "claim": "Fox News Did NOT Broadcast A Chyron That Said 'Stay On Your Planet!' About A Message Received From Voyager 2",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-abdul-el-sayed-saying-he-wants-to-build-the-biggest-mosque-in-the-world-in-michigan.html",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fox-news-did-not-broadcast-a-chyron-that-said-stay-on-your-planet-about-a-message-received-from-voyager-2.html",
       "topic": "Trending"
     },
     {
       "n": 2,
-      "claim": "Epstein files: Facts behind 14 true claims",
+      "claim": "12 Luigi Mangione claims we fact-checked before his sentencing",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/collections/epstein-files-trump-veto-true-rumors/",
+      "url": "https://www.snopes.com/collections/luigi-mangione-sentencing/",
       "topic": "Trending"
     },
     {
@@ -32,10 +32,10 @@
     },
     {
       "n": 4,
-      "claim": "Scandal-Plagued Congressman Cory Mills Could Now Face DOJ Prosecution",
+      "claim": "State Dept. Clears Way To Remove Thousands Of Somalis ‘Who Have Not Integrated Into American Society’",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/18/cory-mills-doj-prosecution-cash-unknown-source",
+      "url": "https://dailycaller.com/2026/12/18/marco-rubio-clears-way-removal-somali-refugees-green-cards",
       "topic": "Trending"
     },
     {
@@ -64,18 +64,18 @@
     },
     {
       "n": 8,
-      "claim": "Vatican Did NOT Release Statement Saying 'This Will Be Your Final Christmas Upon This Earth",
+      "claim": "TMZ Did NOT Publish Photos Of Alex Jones, Tucker Carlson, Peter Thiel, Nick Fuentes And Others Headed To Rallies In Arizona",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-the-vatican-did-not-release-a-statement-saying-this-will-be-your-final-christmas-upon-this-earth.html",
-      "topic": "Science"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-tmz-did-not-publish-photos-of-alex-jones-tucker-carlson-peter-thiel-nick-fuentes-others-headed-to-rallies-in-arizona.html",
+      "topic": "Trending"
     },
     {
       "n": 9,
-      "claim": "Investigating claim Trump's name can be redacted from Epstein files as honorary FBI agent",
+      "claim": "Will Trump sue Congress over Epstein files bill?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/news/2026/12/17/trump-epstein-files-fbi-agent/",
+      "url": "https://www.snopes.com/news/2026/12/18/trump-sue-congress-epstein-files/",
       "topic": "Politics"
     },
     {
@@ -88,10 +88,10 @@
     },
     {
       "n": 11,
-      "claim": "Americans’ Nest Eggs On The Verge Of Being Raided",
+      "claim": "Luigi Mangione Sentenced To 35 Years In Murder Of UnitedHealthCare CEO",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/18/trump-department-of-labor-new-rule-401ks-retirement-plans-private-equity-wall-street-alternative-investment-alts",
+      "url": "https://dailycaller.com/2026/12/18/luigi-mangione-unitedhealthcare-ceo-brian-thompson-guilty-35-years",
       "topic": "Trending"
     },
     {
@@ -120,19 +120,19 @@
     },
     {
       "n": 15,
-      "claim": "Does NOT Show Student Accidentally Taking Off Without Instructor -- It Is Air Show Comedy Act",
+      "claim": "New York Times Did NOT Publish 'How Every Classic Christmas Movie Perpetuates White Supremacy' -- Times Calls Image 'Fabricated",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-video-does-not-show-real-flight-school-mishap-airshow.html",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-the-new-york-times-did-not-publish-article-under-headline-how-every-classic-christmas-movie-perpetuates-white-supremacy.html",
       "topic": "Trending"
     },
     {
       "n": 16,
-      "claim": "Fake clip spreads of Muslims chanting 'death to America' in Michigan mosque",
+      "claim": "Did Trump give El-Sayed 24-hour ultimatum to step down or face 'constitutional confrontation'?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/video-michigan-mosque-death-to-america/",
-      "topic": "Trending"
+      "url": "https://www.snopes.com/fact-check/trump-el-sayed-ultimatum/",
+      "topic": "Politics"
     },
     {
       "n": 17,
@@ -146,14 +146,54 @@
   "reliable": [
     {
       "n": 1,
-      "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "headline": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2026-12-18T18:22:59+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-18T23:54:54+00:00"
     },
     {
       "n": 2,
+      "headline": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+      "topic": "Trending",
+      "published": "2026-12-18T23:47:40+00:00"
+    },
+    {
+      "n": 3,
+      "headline": "Somali refugees without permanent residence can be deported, Rubio determines",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines",
+      "topic": "Trending",
+      "published": "2026-12-19T00:31:58+00:00"
+    },
+    {
+      "n": 4,
+      "headline": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+      "topic": "World",
+      "published": "2026-12-18T20:06:26+00:00"
+    },
+    {
+      "n": 5,
+      "headline": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-19T03:22:00+00:00"
+    },
+    {
+      "n": 6,
+      "headline": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-19T00:12:39+00:00"
+    },
+    {
+      "n": 7,
       "headline": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
@@ -161,15 +201,15 @@
       "published": "2026-12-18T15:53:15+00:00"
     },
     {
-      "n": 3,
-      "headline": "UN approves conditions for drawdown of the nearly 50-year peacekeeping force in Lebanon",
+      "n": 8,
+      "headline": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/un-approves-conditions-for-drawdown-of-the-nearly-50-year-peacekeeping-force-in-lebanon",
-      "topic": "World",
-      "published": "2026-12-18T19:51:09+00:00"
+      "url": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
+      "topic": "Trending",
+      "published": "2026-12-19T00:13:48+00:00"
     },
     {
-      "n": 4,
+      "n": 9,
       "headline": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
@@ -177,23 +217,23 @@
       "published": "2026-12-17T21:58:47+00:00"
     },
     {
-      "n": 5,
-      "headline": "What'll happen with Epstein files after Congress overrides Trump veto?",
+      "n": 10,
+      "headline": "US soldier convicted of fraud over Polymarket bets on Maduro's capture",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/what-ll-happen-with-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf",
-      "topic": "Politics",
-      "published": "2026-12-18T19:17:00+00:00"
-    },
-    {
-      "n": 6,
-      "headline": "Justin Timberlake tells documentary he was abused as a toddler",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-over-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-18T12:49:23+00:00"
+      "published": "2026-12-19T01:54:00+00:00"
     },
     {
-      "n": 7,
+      "n": 11,
+      "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "topic": "World",
+      "published": "2026-12-18T21:45:15+00:00"
+    },
+    {
+      "n": 12,
       "headline": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
@@ -201,15 +241,15 @@
       "published": "2026-12-18T15:52:14+00:00"
     },
     {
-      "n": 8,
-      "headline": "Ex-Philippine vice president accepts her removal from office, asks followers not to protest",
+      "n": 13,
+      "headline": "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/ex-philippine-vice-president-accepts-her-removal-from-office-asks-followers-not-to-protest",
-      "topic": "Politics",
-      "published": "2026-12-18T19:35:37+00:00"
+      "url": "https://www.pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice",
+      "topic": "Tech / AI",
+      "published": "2026-12-19T00:07:39+00:00"
     },
     {
-      "n": 9,
+      "n": 14,
       "headline": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
@@ -217,68 +257,28 @@
       "published": "2026-12-17T09:45:09+00:00"
     },
     {
-      "n": 10,
-      "headline": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+      "n": 15,
+      "headline": "Trump calls Taiwan-made chips 'made in China",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf",
-      "topic": "World",
-      "published": "2026-12-18T17:33:00+00:00"
+      "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf",
+      "topic": "Politics",
+      "published": "2026-12-19T00:08:00+00:00"
     },
     {
-      "n": 11,
-      "headline": "German states back commission to assess possible ban on far-right AfD",
+      "n": 16,
+      "headline": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-18T15:51:58+00:00"
+      "published": "2026-12-18T19:55:02+00:00"
     },
     {
-      "n": 12,
+      "n": 17,
       "headline": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
       "topic": "Politics",
       "published": "2026-12-18T15:26:52+00:00"
-    },
-    {
-      "n": 13,
-      "headline": "State Department disputes China's account of Trump's Taiwan remarks at dinner with Xi",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/state-department-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi",
-      "topic": "Politics",
-      "published": "2026-12-18T19:23:08+00:00"
-    },
-    {
-      "n": 14,
-      "headline": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-      "topic": "World",
-      "published": "2026-12-16T16:31:39+00:00"
-    },
-    {
-      "n": 15,
-      "headline": "France drops 'conjugal duty' from civil code",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/france-drops-conjugal-duty-from-civil-code/a-80263733?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-18T16:29:00+00:00"
-    },
-    {
-      "n": 16,
-      "headline": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2026-12-18T19:57:35+00:00"
-    },
-    {
-      "n": 17,
-      "headline": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-      "topic": "Tech / AI",
-      "published": "2026-12-18T14:15:36+00:00"
     }
   ]
 }
