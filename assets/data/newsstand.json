@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:01:01Z",
+  "generated_at": "2026-12-20T19:45:07Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -16,11 +16,11 @@
     },
     {
       "n": 2,
-      "claim": "Are researchers in tax-funded study killing coyotes to study their grief?",
+      "claim": "Did urinal art installation letting people pee on Trump portrait raise $500K for farmers?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/news/2026/12/20/research-coyotes-killed-grief/",
-      "topic": "Science"
+      "url": "https://www.snopes.com/fact-check/nebraska-urinal-trump/",
+      "topic": "Politics"
     },
     {
       "n": 3,
@@ -72,11 +72,11 @@
     },
     {
       "n": 9,
-      "claim": "Looking back on 2026: 11 Snopes member-exclusive investigations",
+      "claim": "Are researchers in tax-funded study killing coyotes to study their grief?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/collections/2026-snopes-investigations-member-exclusives/",
-      "topic": "Trending"
+      "url": "https://www.snopes.com/news/2026/12/20/research-coyotes-killed-grief/",
+      "topic": "Science"
     },
     {
       "n": 10,
@@ -88,11 +88,11 @@
     },
     {
       "n": 11,
-      "claim": "‘This Isn’t Godly’: Conservative Thought Leaders Clash Over Iran War At AmFest",
+      "claim": "Inside The West Bank Factory Where Jews, Christians And Muslims Build Peace",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/19/this-isnt-godly-conservative-clash-iran-war-amfest",
-      "topic": "World"
+      "url": "https://dailycaller.com/2026/12/20/inside-the-west-bank-factory-where-jews-christians-and-muslims-build-peace",
+      "topic": "Money"
     },
     {
       "n": 12,
@@ -128,10 +128,10 @@
     },
     {
       "n": 16,
-      "claim": "12 Luigi Mangione claims we fact-checked before his sentencing",
+      "claim": "Looking back on 2026: 11 Snopes member-exclusive investigations",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/collections/luigi-mangione-sentencing/",
+      "url": "https://www.snopes.com/collections/2026-snopes-investigations-member-exclusives/",
       "topic": "Trending"
     },
     {
@@ -146,27 +146,27 @@
   "reliable": [
     {
       "n": 1,
-      "headline": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-20T11:14:22+00:00"
+      "published": "2026-12-20T17:57:08+00:00"
     },
     {
       "n": 2,
-      "headline": "Hezbollah supporters stream into Beirut for anti-government protest",
+      "headline": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+      "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
       "topic": "Trending",
-      "published": "2026-12-20T13:41:34+00:00"
+      "published": "2026-12-20T17:02:00+00:00"
     },
     {
       "n": 3,
-      "headline": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
+      "headline": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
+      "url": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks",
       "topic": "Trending",
-      "published": "2026-12-19T22:46:45+00:00"
+      "published": "2026-12-20T18:08:03+00:00"
     },
     {
       "n": 4,
@@ -178,35 +178,35 @@
     },
     {
       "n": 5,
-      "headline": "Companies exploit lack of labor rights for remote workers in Pakistan",
+      "headline": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-20T12:52:00+00:00"
+      "published": "2026-12-20T19:05:00+00:00"
     },
     {
       "n": 6,
-      "headline": "Serbia seeks international help to investigate factory explosion",
+      "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-20T02:00:53+00:00"
+      "published": "2026-12-20T15:50:30+00:00"
     },
     {
       "n": 7,
-      "headline": "What to know about Trump Accounts — and its $1,000 gift",
+      "headline": "Senate burns the midnight oil in last gasp of 119th Congress",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
       "topic": "Politics",
-      "published": "2026-12-20T10:00:00+00:00"
+      "published": "2026-12-20T15:23:20+00:00"
     },
     {
       "n": 8,
-      "headline": "Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding",
+      "headline": "Senate refuses to confirm Trump's pick to lead Government Accountability Office",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-nino-unleash-deadly-flooding",
-      "topic": "Trending",
-      "published": "2026-12-19T22:12:45+00:00"
+      "url": "https://www.pbs.org/newshour/politics/senate-refuses-to-confirm-trumps-pick-to-lead-government-accountability-office",
+      "topic": "Politics",
+      "published": "2026-12-20T17:52:20+00:00"
     },
     {
       "n": 9,
@@ -218,35 +218,35 @@
     },
     {
       "n": 10,
-      "headline": "JD Vance booed by young conservatives at Turning Point event",
+      "headline": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-20T12:02:00+00:00"
+      "published": "2026-12-20T19:04:00+00:00"
     },
     {
       "n": 11,
-      "headline": "Jordan executes three men over deadly church shooting",
+      "headline": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-20T11:32:25+00:00"
+      "published": "2026-12-20T11:14:22+00:00"
     },
     {
       "n": 12,
-      "headline": "4 million Americans have no vote in Congress. Who represents them?",
+      "headline": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-      "topic": "Politics",
-      "published": "2026-12-20T10:00:00+00:00"
+      "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+      "topic": "Trending",
+      "published": "2026-12-20T14:12:40+00:00"
     },
     {
       "n": 13,
-      "headline": "WATCH: Vance speaks at Turning Point USA's AmericaFest conference in Phoenix",
+      "headline": "A new rule bans sexual relations between U.S. senators and staff",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/watch-vance-speaks-at-turning-point-usas-americafest-conference-in-phoenix",
+      "url": "https://www.pbs.org/newshour/politics/a-new-rule-bans-sexual-relations-between-u-s-senators-and-staff",
       "topic": "Trending",
-      "published": "2026-12-19T20:51:20+00:00"
+      "published": "2026-12-20T17:35:39+00:00"
     },
     {
       "n": 14,
@@ -258,27 +258,27 @@
     },
     {
       "n": 15,
-      "headline": "Germany news: Magdeburg marks 2 years since Christmas market attack",
+      "headline": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
-      "topic": "Money",
-      "published": "2026-12-20T10:16:00+00:00"
+      "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-20T15:40:00+00:00"
     },
     {
       "n": 16,
-      "headline": "Vance calls out hecklers as he's booed at conservative conference",
+      "headline": "Serbia seeks international help to investigate factory explosion",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-20T04:15:07+00:00"
+      "published": "2026-12-20T02:00:53+00:00"
     },
     {
       "n": 17,
-      "headline": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+      "headline": "Hezbollah supporters stream into Beirut for anti-government protest",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
-      "topic": "Politics",
-      "published": "2026-12-20T08:27:10+00:00"
+      "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+      "topic": "Trending",
+      "published": "2026-12-20T13:41:34+00:00"
     }
   ]
 }
