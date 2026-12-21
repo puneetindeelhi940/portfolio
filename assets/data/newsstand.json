@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:45:07Z",
+  "generated_at": "2026-12-21T03:44:40Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -16,11 +16,11 @@
     },
     {
       "n": 2,
-      "claim": "Did urinal art installation letting people pee on Trump portrait raise $500K for farmers?",
+      "claim": "Does sugar cause hyperactivity in children? What science shows",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/nebraska-urinal-trump/",
-      "topic": "Politics"
+      "url": "https://www.snopes.com/fact-check/sugar-hyperactivity-children-myth/",
+      "topic": "Trending"
     },
     {
       "n": 3,
@@ -32,11 +32,11 @@
     },
     {
       "n": 4,
-      "claim": "Did Supreme Court Tip Its Hand On Semi-Auto Gun Case By Taking Up Magazine Bans?",
+      "claim": "Senate Passes Extension Of Warrantless Spying Tool Following Last-Minute Bipartisan Deal In House",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/19/did-supreme-court-tip-its-hand-on-semiautomatic-gun-ban-case-by-taking-up-magazine-bans",
-      "topic": "Trending"
+      "url": "https://dailycaller.com/2026/12/20/senate-passes-section-702-house-deal-democrats-no-warrant",
+      "topic": "Politics"
     },
     {
       "n": 5,
@@ -72,11 +72,11 @@
     },
     {
       "n": 9,
-      "claim": "Are researchers in tax-funded study killing coyotes to study their grief?",
+      "claim": "Did urinal art installation letting people pee on Trump portrait raise $500K for farmers?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/news/2026/12/20/research-coyotes-killed-grief/",
-      "topic": "Science"
+      "url": "https://www.snopes.com/fact-check/nebraska-urinal-trump/",
+      "topic": "Politics"
     },
     {
       "n": 10,
@@ -88,11 +88,11 @@
     },
     {
       "n": 11,
-      "claim": "Inside The West Bank Factory Where Jews, Christians And Muslims Build Peace",
+      "claim": "NBC News’s Kristen Welker Forces Rep Massie To Admit Accusation Of Melania Trump Connection To Epstein Files Is Just Speculation",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/20/inside-the-west-bank-factory-where-jews-christians-and-muslims-build-peace",
-      "topic": "Money"
+      "url": "https://dailycaller.com/2026/12/20/nbc-news-meet-press-kristen-welker-presses-thomas-massie-melania-trump-jeffrey-epstein-claims-apology-speculation",
+      "topic": "Politics"
     },
     {
       "n": 12,
@@ -128,11 +128,11 @@
     },
     {
       "n": 16,
-      "claim": "Looking back on 2026: 11 Snopes member-exclusive investigations",
+      "claim": "Are researchers in tax-funded study killing coyotes to study their grief?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/collections/2026-snopes-investigations-member-exclusives/",
-      "topic": "Trending"
+      "url": "https://www.snopes.com/news/2026/12/20/research-coyotes-killed-grief/",
+      "topic": "Science"
     },
     {
       "n": 17,
@@ -146,27 +146,27 @@
   "reliable": [
     {
       "n": 1,
-      "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-20T17:57:08+00:00"
+      "published": "2026-12-20T22:19:15+00:00"
     },
     {
       "n": 2,
-      "headline": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
+      "headline": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
-      "topic": "Trending",
-      "published": "2026-12-20T17:02:00+00:00"
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+      "topic": "Tech / AI",
+      "published": "2026-12-21T00:08:55+00:00"
     },
     {
       "n": 3,
-      "headline": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+      "headline": "Why is Christmas celebrated on Dec. 25?",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks",
+      "url": "https://www.pbs.org/newshour/world/why-is-christmas-celebrated-on-dec-25",
       "topic": "Trending",
-      "published": "2026-12-20T18:08:03+00:00"
+      "published": "2026-12-20T22:40:10+00:00"
     },
     {
       "n": 4,
@@ -178,35 +178,35 @@
     },
     {
       "n": 5,
-      "headline": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+      "headline": "Gunmen kill several in shooting as Colombia sees surge in violence",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-20T19:05:00+00:00"
+      "published": "2026-12-21T00:21:00+00:00"
     },
     {
       "n": 6,
-      "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-20T15:50:30+00:00"
+      "published": "2026-12-21T03:20:39+00:00"
     },
     {
       "n": 7,
-      "headline": "Senate burns the midnight oil in last gasp of 119th Congress",
+      "headline": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
-      "topic": "Politics",
-      "published": "2026-12-20T15:23:20+00:00"
+      "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+      "topic": "Trending",
+      "published": "2026-12-20T17:02:00+00:00"
     },
     {
       "n": 8,
-      "headline": "Senate refuses to confirm Trump's pick to lead Government Accountability Office",
+      "headline": "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/senate-refuses-to-confirm-trumps-pick-to-lead-government-accountability-office",
-      "topic": "Politics",
-      "published": "2026-12-20T17:52:20+00:00"
+      "url": "https://www.pbs.org/newshour/science/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship",
+      "topic": "Trending",
+      "published": "2026-12-20T21:59:28+00:00"
     },
     {
       "n": 9,
@@ -218,35 +218,35 @@
     },
     {
       "n": 10,
-      "headline": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+      "headline": "Serbia to seek international help over arms factory blast",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-20T19:04:00+00:00"
+      "published": "2026-12-20T21:28:00+00:00"
     },
     {
       "n": 11,
-      "headline": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+      "headline": "Stanford student charged with rape is back in class - many on campus want to know why",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-20T11:14:22+00:00"
+      "published": "2026-12-21T02:48:47+00:00"
     },
     {
       "n": 12,
-      "headline": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+      "headline": "Senate burns the midnight oil in last gasp of 119th Congress",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-      "topic": "Trending",
-      "published": "2026-12-20T14:12:40+00:00"
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+      "topic": "Politics",
+      "published": "2026-12-20T15:23:20+00:00"
     },
     {
       "n": 13,
-      "headline": "A new rule bans sexual relations between U.S. senators and staff",
+      "headline": "Water crisis in the Amazon tests Brazil's reliance on hydropower as data centers expand",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/a-new-rule-bans-sexual-relations-between-u-s-senators-and-staff",
-      "topic": "Trending",
-      "published": "2026-12-20T17:35:39+00:00"
+      "url": "https://www.pbs.org/newshour/science/water-crisis-in-the-amazon-tests-brazils-reliance-on-hydropower-as-data-centers-expand",
+      "topic": "Money",
+      "published": "2026-12-20T21:33:51+00:00"
     },
     {
       "n": 14,
@@ -258,27 +258,27 @@
     },
     {
       "n": 15,
-      "headline": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+      "headline": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-20T15:40:00+00:00"
+      "published": "2026-12-20T19:05:00+00:00"
     },
     {
       "n": 16,
-      "headline": "Serbia seeks international help to investigate factory explosion",
+      "headline": "US braces for storm that could bring Christmas travel disruption",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-20T02:00:53+00:00"
+      "published": "2026-12-21T02:09:25+00:00"
     },
     {
       "n": 17,
-      "headline": "Hezbollah supporters stream into Beirut for anti-government protest",
+      "headline": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+      "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
       "topic": "Trending",
-      "published": "2026-12-20T13:41:34+00:00"
+      "published": "2026-12-20T14:12:40+00:00"
     }
   ]
 }
