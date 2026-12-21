@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:44:40Z",
+  "generated_at": "2026-12-21T17:29:51Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -16,11 +16,11 @@
     },
     {
       "n": 2,
-      "claim": "Does sugar cause hyperactivity in children? What science shows",
+      "claim": "Did 46 Minnesota Republicans vote against bill permanently banning guns for domestic abusers?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/sugar-hyperactivity-children-myth/",
-      "topic": "Trending"
+      "url": "https://www.snopes.com/fact-check/minnesota-domestic-abuse-guns/",
+      "topic": "Politics"
     },
     {
       "n": 3,
@@ -48,18 +48,18 @@
     },
     {
       "n": 6,
-      "claim": "Religious cult video from Pune falsely viral as Asansol mine tragedy",
+      "claim": "Rahul Gandhi did not blame Hindus for communal tensions; he was referring to BJP",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/religious-cult-video-from-pune-falsely-viral-as-asansol-mine-tragedy/",
+      "url": "https://www.altnews.in/no-rahul-gandhi-did-not-blame-hindus-for-communal-tensions-he-was-referring-to-bjp/",
       "topic": "Trending"
     },
     {
       "n": 7,
-      "claim": "female police officers don’t now have to wear a hijab to enter a Muslim’s home",
+      "claim": "Myth that coughing hard can help during a heart attack recirculates online",
       "verdict": "FALSE",
       "source": "Full Fact",
-      "url": "https://fullfact.org/crime/female-police-officers-hijab-new-policing-rules-false/",
+      "url": "https://fullfact.org/health/coughing-helps-heart-attack-myth-repeat/",
       "topic": "Trending"
     },
     {
@@ -72,10 +72,10 @@
     },
     {
       "n": 9,
-      "claim": "Did urinal art installation letting people pee on Trump portrait raise $500K for farmers?",
+      "claim": "doesn't show Trump pocketing cash meant for church tithe",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/nebraska-urinal-trump/",
+      "url": "https://www.snopes.com/fact-check/video-trump-church-money/",
       "topic": "Politics"
     },
     {
@@ -88,11 +88,11 @@
     },
     {
       "n": 11,
-      "claim": "NBC News’s Kristen Welker Forces Rep Massie To Admit Accusation Of Melania Trump Connection To Epstein Files Is Just Speculation",
+      "claim": "Coming AI Apocalypse? Top Safety Engineers Are Resigning In Protest",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/20/nbc-news-meet-press-kristen-welker-presses-thomas-massie-melania-trump-jeffrey-epstein-claims-apology-speculation",
-      "topic": "Politics"
+      "url": "https://dailycaller.com/2026/12/19/artificial-intelligence-apocalypse-top-safety-engineers-resigning-protest-google-anthropic-openai-axios",
+      "topic": "Tech / AI"
     },
     {
       "n": 12,
@@ -104,18 +104,18 @@
     },
     {
       "n": 13,
-      "claim": "SBI website hacked? Bank terms claims fake, archive shows page was indeed defaced",
+      "claim": "‘Miya-free Assam’: Muslim vendors, daily wagers threatened, vegetable stalls vandalised in Upper Assam",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/sbi-calls-its-website-hack-claim-fake-news-but-archive-records-show-evidence-of-hacking/",
-      "topic": "Money"
+      "url": "https://www.altnews.in/miya-free-assam-muslim-vendors-daily-wagers-threatened-vegetable-stalls-vandalised-in-upper-assam/",
+      "topic": "Trending"
     },
     {
       "n": 14,
-      "claim": "shows police arresting woman for violent disorder, not post about PM",
+      "claim": "Former Makerfield MP has not become No 10 head of policy",
       "verdict": "FALSE",
       "source": "Full Fact",
-      "url": "https://fullfact.org/crime/video-shows-police-arrest-violent-disorder-not-social-media-post/",
+      "url": "https://fullfact.org/politics/josh-simons-not-head-of-policy-repeat/",
       "topic": "Trending"
     },
     {
@@ -128,11 +128,11 @@
     },
     {
       "n": 16,
-      "claim": "Are researchers in tax-funded study killing coyotes to study their grief?",
+      "claim": "20 claims about AI technologies we examined in 2026",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/news/2026/12/20/research-coyotes-killed-grief/",
-      "topic": "Science"
+      "url": "https://www.snopes.com/collections/2026-ai-tech-rumors/",
+      "topic": "Tech / AI"
     },
     {
       "n": 17,
@@ -146,30 +146,110 @@
   "reliable": [
     {
       "n": 1,
-      "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "headline": "China vows measures against US laws to restrict AI chip exports",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-20T22:19:15+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "topic": "World",
+      "published": "2026-12-21T15:54:41+00:00"
     },
     {
       "n": 2,
-      "headline": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+      "headline": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
-      "topic": "Tech / AI",
-      "published": "2026-12-21T00:08:55+00:00"
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
+      "topic": "Trending",
+      "published": "2026-12-21T14:02:39+00:00"
     },
     {
       "n": 3,
-      "headline": "Why is Christmas celebrated on Dec. 25?",
+      "headline": "Violence means Congo's Ebola outbreak could last at least until vaccine is ready, WHO chief says",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/why-is-christmas-celebrated-on-dec-25",
-      "topic": "Trending",
-      "published": "2026-12-20T22:40:10+00:00"
+      "url": "https://www.pbs.org/newshour/world/violence-means-congos-ebola-outbreak-could-last-at-least-until-vaccine-is-ready-who-chief-says",
+      "topic": "Health",
+      "published": "2026-12-21T17:24:27+00:00"
     },
     {
       "n": 4,
+      "headline": "King of Egyptian pop Mohamed Mounir dies aged 72",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+      "topic": "Trending",
+      "published": "2026-12-21T16:37:32+00:00"
+    },
+    {
+      "n": 5,
+      "headline": "UK man gets life sentence for drugging, raping his wife",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/uk-man-gets-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-21T15:10:00+00:00"
+    },
+    {
+      "n": 6,
+      "headline": "Four Seasons singer Frankie Valli dies aged 92",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "topic": "Celebrity",
+      "published": "2026-12-21T13:26:08+00:00"
+    },
+    {
+      "n": 7,
+      "headline": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
+      "topic": "Politics",
+      "published": "2026-12-21T12:10:21+00:00"
+    },
+    {
+      "n": 8,
+      "headline": "It's displayed precision for centuries. Winter solstice aligns with historic Angel Mounds in Indiana",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/its-displayed-precision-for-centuries-winter-solstice-aligns-with-historic-angel-mounds-in-indiana",
+      "topic": "Trending",
+      "published": "2026-12-21T16:53:09+00:00"
+    },
+    {
+      "n": 9,
+      "headline": "Storm Diane batters Spain with 20-metre waves",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
+      "topic": "Trending",
+      "published": "2026-12-21T09:28:17+00:00"
+    },
+    {
+      "n": 10,
+      "headline": "Why Asia continues to struggle with deadly mining accidents",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-21T13:44:00+00:00"
+    },
+    {
+      "n": 11,
+      "headline": "European investigators to help Serbia establish cause of deadly explosion",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-21T13:08:30+00:00"
+    },
+    {
+      "n": 12,
+      "headline": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+      "topic": "Politics",
+      "published": "2026-12-21T12:00:25+00:00"
+    },
+    {
+      "n": 13,
+      "headline": "John McEntee used to carry Trump's bags. Can he ride a social media wave into a campaign of his own?",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/john-mcentee-used-to-carry-trumps-bags-can-he-ride-a-social-media-wave-into-a-campaign-of-his-own",
+      "topic": "Politics",
+      "published": "2026-12-21T15:59:03+00:00"
+    },
+    {
+      "n": 14,
       "headline": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
@@ -177,108 +257,28 @@
       "published": "2026-12-20T06:00:59+00:00"
     },
     {
-      "n": 5,
-      "headline": "Gunmen kill several in shooting as Colombia sees surge in violence",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-21T00:21:00+00:00"
-    },
-    {
-      "n": 6,
-      "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-21T03:20:39+00:00"
-    },
-    {
-      "n": 7,
-      "headline": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
-      "topic": "Trending",
-      "published": "2026-12-20T17:02:00+00:00"
-    },
-    {
-      "n": 8,
-      "headline": "Fuel leak halts launch countdown for SpaceX's super-sized Starship",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/science/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship",
-      "topic": "Trending",
-      "published": "2026-12-20T21:59:28+00:00"
-    },
-    {
-      "n": 9,
-      "headline": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-      "topic": "World",
-      "published": "2026-12-18T20:06:26+00:00"
-    },
-    {
-      "n": 10,
-      "headline": "Serbia to seek international help over arms factory blast",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-20T21:28:00+00:00"
-    },
-    {
-      "n": 11,
-      "headline": "Stanford student charged with rape is back in class - many on campus want to know why",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-21T02:48:47+00:00"
-    },
-    {
-      "n": 12,
-      "headline": "Senate burns the midnight oil in last gasp of 119th Congress",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
-      "topic": "Politics",
-      "published": "2026-12-20T15:23:20+00:00"
-    },
-    {
-      "n": 13,
-      "headline": "Water crisis in the Amazon tests Brazil's reliance on hydropower as data centers expand",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/science/water-crisis-in-the-amazon-tests-brazils-reliance-on-hydropower-as-data-centers-expand",
-      "topic": "Money",
-      "published": "2026-12-20T21:33:51+00:00"
-    },
-    {
-      "n": 14,
-      "headline": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-      "topic": "Politics",
-      "published": "2026-12-17T21:58:47+00:00"
-    },
-    {
       "n": 15,
-      "headline": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+      "headline": "Why are Iran's top universities slipping in the rankings?",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-20T19:05:00+00:00"
+      "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf",
+      "topic": "World",
+      "published": "2026-12-21T13:36:00+00:00"
     },
     {
       "n": 16,
-      "headline": "US braces for storm that could bring Christmas travel disruption",
+      "headline": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-21T02:09:25+00:00"
+      "published": "2026-12-21T09:41:29+00:00"
     },
     {
       "n": 17,
-      "headline": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+      "headline": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
       "topic": "Trending",
-      "published": "2026-12-20T14:12:40+00:00"
+      "published": "2026-12-21T10:00:00+00:00"
     }
   ]
 }
