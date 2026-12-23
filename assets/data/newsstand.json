@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:35:20Z",
+  "generated_at": "2026-12-23T15:27:39Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -16,10 +16,10 @@
     },
     {
       "n": 2,
-      "claim": "Did Chick-fil-A deliver food for employees of Texas ICE facility?",
+      "claim": "Was 81-year-old grandma arrested for spiking eggnog at church choir rehearsal?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/chick-fil-a-texas-ice/",
+      "url": "https://www.snopes.com/fact-check/grandma-arrested-spiking-eggnog/",
       "topic": "Trending"
     },
     {
@@ -48,19 +48,19 @@
     },
     {
       "n": 6,
-      "claim": "Murshidabad man, three sons deported to Bangladesh without due process; HC slams Bengal police",
+      "claim": "Visuals from South African festival falsely viral as Chhattisgarh assembly disruption",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/murshidabad-man-three-sons-deported-to-bangladesh-without-due-process-hc-slams-bengal-police/",
+      "url": "https://www.altnews.in/visuals-from-south-african-festival-falsely-viral-as-chhattisgarh-assembly-disruption/",
       "topic": "Trending"
     },
     {
       "n": 7,
-      "claim": "London Christmas drone show isn’t real",
+      "claim": "Fake Trump quote about Republican voters reshared online",
       "verdict": "FALSE",
       "source": "Full Fact",
-      "url": "https://fullfact.org/culture-and-society/viral-christmas-drone-show-ai/",
-      "topic": "Trending"
+      "url": "https://fullfact.org/us/fake-trump-quote-republican-voters/",
+      "topic": "Politics"
     },
     {
       "n": 8,
@@ -72,10 +72,10 @@
     },
     {
       "n": 9,
-      "claim": "8 rumors about presidential libraries, examined",
+      "claim": "Did Chick-fil-A deliver food for employees of Texas ICE facility?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/collections/presidential-libraries-collection/",
+      "url": "https://www.snopes.com/fact-check/chick-fil-a-texas-ice/",
       "topic": "Trending"
     },
     {
@@ -104,19 +104,19 @@
     },
     {
       "n": 13,
-      "claim": "Rahul Gandhi did not blame Hindus for communal tensions; he was referring to BJP",
+      "claim": "Parental consent for Christmas in school: NHRC full bench sets aside Priyank Kanoongo’s order",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/no-rahul-gandhi-did-not-blame-hindus-for-communal-tensions-he-was-referring-to-bjp/",
+      "url": "https://www.altnews.in/parental-consent-for-christmas-in-school-nhrc-full-bench-sets-aside-priyank-kanoongos-order/",
       "topic": "Trending"
     },
     {
       "n": 14,
-      "claim": "Your most important reader isn't human",
+      "claim": "claims that Covid-19 vaccines make people magnetic continue to circulate online",
       "verdict": "FALSE",
       "source": "Full Fact",
-      "url": "https://fullfact.org/technology/your-most-important-reader-isnt-human/",
-      "topic": "Trending"
+      "url": "https://fullfact.org/health/covid-vaccine-magnet-false-repeat/",
+      "topic": "Health"
     },
     {
       "n": 15,
@@ -128,11 +128,11 @@
     },
     {
       "n": 16,
-      "claim": "Is Trump buying Red Cross property for his presidential library? What we know",
+      "claim": "Check the halls with these 8 Christmas rumors",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/news/2026/12/02/trump-red-cross-presidential-library/",
-      "topic": "Politics"
+      "url": "https://www.snopes.com/collections/christmas-rumors-collection/",
+      "topic": "Trending"
     },
     {
       "n": 17,
@@ -150,26 +150,66 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "topic": "Politics",
-      "published": "2026-12-23T01:08:35+00:00"
+      "published": "2026-12-23T10:54:54+00:00"
     },
     {
       "n": 2,
-      "headline": "CDC releases a measles-response plan, but it's short on specifics",
+      "headline": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
       "topic": "Trending",
-      "published": "2026-12-22T17:51:18+00:00"
+      "published": "2026-12-23T15:15:40+00:00"
     },
     {
       "n": 3,
-      "headline": "Clint Eastwood, 'Dirty Harry' actor and Oscar-winning director of 'Unforgiven,' has died at 96",
+      "headline": "Kenya declared Ebola-free after 42 days with no new infections",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/arts/clint-eastwood-dirty-harry-actor-and-oscar-winning-director-of-unforgiven-has-died-at-96",
-      "topic": "Celebrity",
-      "published": "2026-12-23T02:06:00+00:00"
+      "url": "https://www.pbs.org/newshour/world/kenya-declared-ebola-free-after-42-days-with-no-new-infections",
+      "topic": "Trending",
+      "published": "2026-12-23T14:42:36+00:00"
     },
     {
       "n": 4,
+      "headline": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "topic": "Trending",
+      "published": "2026-12-23T06:00:25+00:00"
+    },
+    {
+      "n": 5,
+      "headline": "Pakistan's mineral ambitions hampered by division, violence",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-23T14:15:00+00:00"
+    },
+    {
+      "n": 6,
+      "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "topic": "Politics",
+      "published": "2026-12-23T15:26:37+00:00"
+    },
+    {
+      "n": 7,
+      "headline": "Novelist William Kennedy, who made Albany his muse, dies at 98",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+      "topic": "Trending",
+      "published": "2026-12-23T15:06:47+00:00"
+    },
+    {
+      "n": 8,
+      "headline": "European Union and the Netherlands push back on new U.S. chip restrictions",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/european-union-and-the-netherlands-push-back-on-new-u-s-chip-restrictions",
+      "topic": "Trending",
+      "published": "2026-12-23T14:30:57+00:00"
+    },
+    {
+      "n": 9,
       "headline": "US homeland security orders Somali refugees to leave country or be deported",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
@@ -177,39 +217,39 @@
       "published": "2026-12-23T00:55:17+00:00"
     },
     {
-      "n": 5,
-      "headline": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable",
+      "n": 10,
+      "headline": "DR Congo: Fighting threatens efforts to contain Ebola",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-23T04:04:00+00:00"
+      "published": "2026-12-23T13:41:00+00:00"
     },
     {
-      "n": 6,
-      "headline": "SpaceX makes historic double catch of Starship rocket",
+      "n": 11,
+      "headline": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-22T20:13:34+00:00"
+      "published": "2026-12-23T13:37:26+00:00"
     },
     {
-      "n": 7,
-      "headline": "OpenAI agents wrote poetry and organized a 'wedding",
+      "n": 12,
+      "headline": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
-      "topic": "Trending",
-      "published": "2026-12-22T16:12:09+00:00"
-    },
-    {
-      "n": 8,
-      "headline": "What's at stake as Israel's Eisenkot meets with Trump",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/israeli-prime-minister-visit",
+      "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
       "topic": "Politics",
-      "published": "2026-12-22T23:55:02+00:00"
+      "published": "2026-12-23T12:14:37+00:00"
     },
     {
-      "n": 9,
+      "n": 13,
+      "headline": "China warns of countermeasures if U.S. proceeds with AI export controls",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/china-warns-of-countermeasures-if-u-s-proceeds-with-ai-export-controls",
+      "topic": "World",
+      "published": "2026-12-23T14:00:15+00:00"
+    },
+    {
+      "n": 14,
       "headline": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
@@ -217,68 +257,28 @@
       "published": "2026-12-22T05:00:56+00:00"
     },
     {
-      "n": 10,
-      "headline": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-all-1573-rdf",
-      "topic": "Celebrity",
-      "published": "2026-12-23T04:01:00+00:00"
-    },
-    {
-      "n": 11,
-      "headline": "What we know about Ukraine's new ballistic missile",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-22T20:04:03+00:00"
-    },
-    {
-      "n": 12,
-      "headline": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
-      "topic": "Politics",
-      "published": "2026-12-22T15:48:40+00:00"
-    },
-    {
-      "n": 13,
-      "headline": "News Wrap: Winter weather and storms make travel treacherous",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/news-wrap-winter-weather-and-storms-make-travel-treacherous",
-      "topic": "Science",
-      "published": "2026-12-22T23:50:16+00:00"
-    },
-    {
-      "n": 14,
-      "headline": "King of Egyptian pop Mohamed Mounir dies aged 72",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-      "topic": "Trending",
-      "published": "2026-12-21T16:37:32+00:00"
-    },
-    {
       "n": 15,
-      "headline": "Trump meets new Israeli PM Eisenkot for first time",
+      "headline": "German cities turn to controversial tax to bolster budgets",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
-      "topic": "Politics",
-      "published": "2026-12-22T22:22:00+00:00"
+      "url": "https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514?maca=en-rss-en-all-1573-rdf",
+      "topic": "Money",
+      "published": "2026-12-23T13:33:00+00:00"
     },
     {
       "n": 16,
-      "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "headline": "Anthropic's internal AI agents could cheat safety controls, report says",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2026-12-22T21:32:03+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "topic": "Tech / AI",
+      "published": "2026-12-23T12:36:17+00:00"
     },
     {
       "n": 17,
-      "headline": "As famine looms, the people of the world's youngest nation are losing hope",
+      "headline": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-      "topic": "Trending",
-      "published": "2026-12-22T14:43:21+00:00"
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
+      "topic": "Tech / AI",
+      "published": "2026-12-23T10:00:00+00:00"
     }
   ]
 }
