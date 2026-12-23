@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:27:39Z",
+  "generated_at": "2026-12-23T21:01:18Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -8,38 +8,30 @@
   "popular": [
     {
       "n": 1,
-      "claim": "FAKE Image of Former Manchester United Manager Alex Ferguson Accosting Club Co-Owner Jim Ratcliffe Was Made by AI",
-      "verdict": "FALSE",
+      "claim": "FAKE Video Shows Dua Lipa Endorsing John McEntee For President -- Footage Is Doctored",
+      "verdict": "MISLEADING",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-image-of-former-manchester-united-manager-alex-ferguson-accosting-club-co-owner-jim-ratcliffe-was-made-by-ai.html",
-      "topic": "Tech / AI"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-dua-lipa-endorsing-john-mcentee-for-president-footage-is-doctored.html",
+      "topic": "Politics"
     },
     {
       "n": 2,
-      "claim": "Was 81-year-old grandma arrested for spiking eggnog at church choir rehearsal?",
+      "claim": "Did American Airlines ban employees from wearing Christmas attire in memo?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/grandma-arrested-spiking-eggnog/",
+      "url": "https://www.snopes.com/news/2026/12/23/american-airlines-christmas-attire/",
       "topic": "Trending"
     },
     {
       "n": 3,
-      "claim": "In Touting Farm Bill, Jeffries Exaggerates How Many Were ‘On the Verge of Losing’ SNAP",
+      "claim": "From ‘Wine Moms’ To Jamaican Bobsleds, Rand Paul’s 2026 Festivus Report Exposes Bizarre Government Spending",
       "verdict": "FALSE",
-      "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/12/in-touting-farm-bill-jeffries-exaggerates-how-many-were-on-the-verge-of-losing-snap/",
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/23/wine-moms-jamaican-bobsleds-rand-paul-festivus-report-government-waste",
       "topic": "Trending"
     },
     {
       "n": 4,
-      "claim": "Vance Held Private Meeting With Young GOPs Moments After Tumultuous TPUSA Speech: Report",
-      "verdict": "FALSE",
-      "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/22/jd-vance-youth-meeting-tpusa-hecklers-trump-iran-war-2028-future",
-      "topic": "Trending"
-    },
-    {
-      "n": 5,
       "claim": "The reality of solar geoengineering: science against the conspiracy theories",
       "verdict": "FALSE",
       "source": "Science Feedback",
@@ -47,7 +39,7 @@
       "topic": "Science"
     },
     {
-      "n": 6,
+      "n": 5,
       "claim": "Visuals from South African festival falsely viral as Chhattisgarh assembly disruption",
       "verdict": "FALSE",
       "source": "Alt News",
@@ -55,47 +47,39 @@
       "topic": "Trending"
     },
     {
-      "n": 7,
-      "claim": "Fake Trump quote about Republican voters reshared online",
+      "n": 6,
+      "claim": "Suzy Eddie Izzard is not guest editing Woman’s Hour this Christmas",
       "verdict": "FALSE",
       "source": "Full Fact",
-      "url": "https://fullfact.org/us/fake-trump-quote-republican-voters/",
-      "topic": "Politics"
+      "url": "https://fullfact.org/culture-and-society/suzy-eddie-izzard-womans-hour-false/",
+      "topic": "Trending"
+    },
+    {
+      "n": 7,
+      "claim": "Newsmax Report About German Children Circumcised And Converted To Islam Without Parental Consent -- Fake Site, Video",
+      "verdict": "FALSE",
+      "source": "Lead Stories",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-newsmax-german-chldren-circumcised.html",
+      "topic": "Trending"
     },
     {
       "n": 8,
-      "claim": "of ICE Agent Gregory Feathers Is NOT Original and Unedited -- AI Used to Create or Alter Image",
+      "claim": "Is Whole Foods large investor in 'lab-made chicken' company helmed by Bill Gates?",
       "verdict": "FALSE",
-      "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-image-of-ice-agent-gregory-feathers-is-not-original-and-unedited-ai-used-to-create-or-alter-image.html",
-      "topic": "Tech / AI"
+      "source": "Snopes",
+      "url": "https://www.snopes.com/news/2026/12/23/whole-foods-gates-lab-grown-chicken/",
+      "topic": "Trending"
     },
     {
       "n": 9,
-      "claim": "Did Chick-fil-A deliver food for employees of Texas ICE facility?",
+      "claim": "Trump’s Gamble On Nvidia Becoming Deadly Serious After US Chips Reportedly Found In Iranian Drones",
       "verdict": "FALSE",
-      "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/chick-fil-a-texas-ice/",
-      "topic": "Trending"
-    },
-    {
-      "n": 10,
-      "claim": "Lutnick Misleads on Chip Export Controls in Senate Hearing",
-      "verdict": "FALSE",
-      "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/12/lutnick-misleads-on-chip-export-controls-in-senate-hearing/",
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/23/iran-drones-american-chips-nvidia-middle-east-trump-lutnick-china",
       "topic": "Politics"
     },
     {
-      "n": 11,
-      "claim": "Clint Eastwood Dead At 96",
-      "verdict": "FALSE",
-      "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/22/legendary-actor-clint-eastwood-dead-96-obituary",
-      "topic": "Trending"
-    },
-    {
-      "n": 12,
+      "n": 10,
       "claim": "YouTube and TikTok rarely act on climate misinformation, even when it breaks their own rules",
       "verdict": "FALSE",
       "source": "Science Feedback",
@@ -103,7 +87,7 @@
       "topic": "Science"
     },
     {
-      "n": 13,
+      "n": 11,
       "claim": "Parental consent for Christmas in school: NHRC full bench sets aside Priyank Kanoongo’s order",
       "verdict": "FALSE",
       "source": "Alt News",
@@ -111,49 +95,105 @@
       "topic": "Trending"
     },
     {
-      "n": 14,
-      "claim": "claims that Covid-19 vaccines make people magnetic continue to circulate online",
-      "verdict": "FALSE",
+      "n": 12,
+      "claim": "Still no evidence for viral ‘idiot’ quote attributed to Donald Trump’s mum",
+      "verdict": "UNPROVEN",
       "source": "Full Fact",
-      "url": "https://fullfact.org/health/covid-vaccine-magnet-false-repeat/",
-      "topic": "Health"
+      "url": "https://fullfact.org/us/no-evidence-donald-trump-mother-called-son-idiot/",
+      "topic": "Politics"
+    },
+    {
+      "n": 13,
+      "claim": "Audit did NOT Find $3 Million Missing From Hakeem Jeffries' Office -- Comedian Repeated Claim From Satire Site",
+      "verdict": "FALSE",
+      "source": "Lead Stories",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-audit-did-not-find-3-million-missing-from-hakeem-jeffries-office-comedian-repeated-claim-from-satire-site.html",
+      "topic": "Trending"
+    },
+    {
+      "n": 14,
+      "claim": "Clint Eastwood: 12 rumors about late actor, fact-checked",
+      "verdict": "FALSE",
+      "source": "Snopes",
+      "url": "https://www.snopes.com/collections/clint-eastwood-death-rumors-collection/",
+      "topic": "Celebrity"
     },
     {
       "n": 15,
-      "claim": "Evidence Video Shows Pope Leo XIV Needing Help Walking Between Cars -- Detection Tools Estimate Clip Is AI-Generated",
-      "verdict": "UNPROVEN",
-      "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-unverified-video-does-not-prove-pope-leo-needed-help-walking-from-one-car-to-another.html",
-      "topic": "Tech / AI"
+      "claim": "ROOKE: The Christmas Tradition Nobody Asked For: Trashing American Culture",
+      "verdict": "FALSE",
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/23/rooke-christmas-dinesh-dsouza-vivek-ramaswamy-american-identity",
+      "topic": "Trending"
     },
     {
       "n": 16,
-      "claim": "Check the halls with these 8 Christmas rumors",
+      "claim": "Shedding light on sunscreen myths",
       "verdict": "FALSE",
-      "source": "Snopes",
-      "url": "https://www.snopes.com/collections/christmas-rumors-collection/",
+      "source": "Science Feedback",
+      "url": "https://science.feedback.org/shedding-light-on-sunscreen-myths/",
       "topic": "Trending"
     },
     {
       "n": 17,
-      "claim": "The Whoppers of 2026",
+      "claim": "Murshidabad man, three sons deported to Bangladesh without due process; HC slams Bengal police",
       "verdict": "FALSE",
-      "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/12/the-whoppers-of-2026/",
+      "source": "Alt News",
+      "url": "https://www.altnews.in/murshidabad-man-three-sons-deported-to-bangladesh-without-due-process-hc-slams-bengal-police/",
       "topic": "Trending"
     }
   ],
   "reliable": [
     {
       "n": 1,
-      "headline": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "topic": "Politics",
-      "published": "2026-12-23T10:54:54+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-23T18:43:15+00:00"
     },
     {
       "n": 2,
+      "headline": "Snow and heavy rains are making a mess of Christmas holiday travel",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+      "topic": "Trending",
+      "published": "2026-12-23T17:19:49+00:00"
+    },
+    {
+      "n": 3,
+      "headline": "FDA will decide next year whether to approve the first psychedelic medicine for depression",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/health/fda-will-decide-next-year-whether-to-approve-the-first-psychedelic-medicine-for-depression",
+      "topic": "Trending",
+      "published": "2026-12-23T20:54:59+00:00"
+    },
+    {
+      "n": 4,
+      "headline": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+      "topic": "Politics",
+      "published": "2026-12-23T19:33:50+00:00"
+    },
+    {
+      "n": 5,
+      "headline": "El Nino fueled mudslides kill dozens in Peru",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-23T20:33:00+00:00"
+    },
+    {
+      "n": 6,
+      "headline": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "topic": "Celebrity",
+      "published": "2026-12-23T16:02:19+00:00"
+    },
+    {
+      "n": 7,
       "headline": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
@@ -161,15 +201,15 @@
       "published": "2026-12-23T15:15:40+00:00"
     },
     {
-      "n": 3,
-      "headline": "Kenya declared Ebola-free after 42 days with no new infections",
+      "n": 8,
+      "headline": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/kenya-declared-ebola-free-after-42-days-with-no-new-infections",
-      "topic": "Trending",
-      "published": "2026-12-23T14:42:36+00:00"
+      "url": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees",
+      "topic": "Politics",
+      "published": "2026-12-23T19:46:43+00:00"
     },
     {
-      "n": 4,
+      "n": 9,
       "headline": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
@@ -177,23 +217,23 @@
       "published": "2026-12-23T06:00:25+00:00"
     },
     {
-      "n": 5,
-      "headline": "Pakistan's mineral ambitions hampered by division, violence",
+      "n": 10,
+      "headline": "AfD remigration plans in Saxony-Anhalt: How far can they go?",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-23T14:15:00+00:00"
+      "published": "2026-12-23T19:18:00+00:00"
     },
     {
-      "n": 6,
-      "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "n": 11,
+      "headline": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "topic": "Politics",
-      "published": "2026-12-23T15:26:37+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-23T16:56:28+00:00"
     },
     {
-      "n": 7,
+      "n": 12,
       "headline": "Novelist William Kennedy, who made Albany his muse, dies at 98",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
@@ -201,15 +241,15 @@
       "published": "2026-12-23T15:06:47+00:00"
     },
     {
-      "n": 8,
-      "headline": "European Union and the Netherlands push back on new U.S. chip restrictions",
+      "n": 13,
+      "headline": "MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/european-union-and-the-netherlands-push-back-on-new-u-s-chip-restrictions",
-      "topic": "Trending",
-      "published": "2026-12-23T14:30:57+00:00"
+      "url": "https://www.pbs.org/newshour/nation/mlb-says-it-has-lost-money-7-straight-seasons-in-letter-to-congress-defending-salary-cap-push",
+      "topic": "Politics",
+      "published": "2026-12-23T19:36:15+00:00"
     },
     {
-      "n": 9,
+      "n": 14,
       "headline": "US homeland security orders Somali refugees to leave country or be deported",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
@@ -217,52 +257,12 @@
       "published": "2026-12-23T00:55:17+00:00"
     },
     {
-      "n": 10,
-      "headline": "DR Congo: Fighting threatens efforts to contain Ebola",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-23T13:41:00+00:00"
-    },
-    {
-      "n": 11,
-      "headline": "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-23T13:37:26+00:00"
-    },
-    {
-      "n": 12,
-      "headline": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-      "topic": "Politics",
-      "published": "2026-12-23T12:14:37+00:00"
-    },
-    {
-      "n": 13,
-      "headline": "China warns of countermeasures if U.S. proceeds with AI export controls",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/china-warns-of-countermeasures-if-u-s-proceeds-with-ai-export-controls",
-      "topic": "World",
-      "published": "2026-12-23T14:00:15+00:00"
-    },
-    {
-      "n": 14,
-      "headline": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-      "topic": "Trending",
-      "published": "2026-12-22T05:00:56+00:00"
-    },
-    {
       "n": 15,
-      "headline": "German cities turn to controversial tax to bolster budgets",
+      "headline": "Spain to boycott Eurovision for second year in a row",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514?maca=en-rss-en-all-1573-rdf",
-      "topic": "Money",
-      "published": "2026-12-23T13:33:00+00:00"
+      "url": "https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-23T17:27:00+00:00"
     },
     {
       "n": 16,
@@ -274,11 +274,11 @@
     },
     {
       "n": 17,
-      "headline": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
+      "headline": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
-      "topic": "Tech / AI",
-      "published": "2026-12-23T10:00:00+00:00"
+      "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+      "topic": "Politics",
+      "published": "2026-12-23T12:14:37+00:00"
     }
   ]
 }
