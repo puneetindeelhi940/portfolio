@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:21:37Z",
+  "generated_at": "2026-12-24T20:59:11Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -8,19 +8,19 @@
   "popular": [
     {
       "n": 1,
-      "claim": "Lead Stories' Top Debunks Of 2026: AI, Epstein, Fake Documents, ICE And Elections",
+      "claim": "Trump Did NOT Post On Truth Social Saying, 'Jesus Died Once. I Have Been Persecuted Every Single Day For Years",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/analysis/2026/12/analysis-top-debunks-of-2026.html",
-      "topic": "Tech / AI"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-on-truth-social-saying-jesus-died-once-i-have-been-persecuted-every-single-day-for-years.html",
+      "topic": "Politics"
     },
     {
       "n": 2,
-      "claim": "Contextualizing claim California bill would give immigrants up to $2K monthly for rent",
+      "claim": "Did Trump post that no one has sacrificed more for Christianity than him?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/california-bill-immigrants-rent/",
-      "topic": "Trending"
+      "url": "https://www.snopes.com/fact-check/trump-christmasy-post-jesus/",
+      "topic": "Politics"
     },
     {
       "n": 3,
@@ -64,19 +64,19 @@
     },
     {
       "n": 8,
-      "claim": "Is NOT Real Photo of Clint Eastwood Celebrating 96th Birthday with De Niro, Pacino, Hopkins, Nicholson and Ford -- Online Detectors Say It Was Made with AI",
+      "claim": "Lead Stories' Top Debunks Of 2026: AI, Epstein, Fake Documents, ICE And Elections",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-image-is-not-real-photo-of-clint-eastwood-celebrating-96th-birthday.html",
+      "url": "https://leadstories.com/analysis/2026/12/analysis-top-debunks-of-2026.html",
       "topic": "Tech / AI"
     },
     {
       "n": 9,
-      "claim": "8 claims about OpenAI, examined",
+      "claim": "Did Trump announce 'Office of Seafood' within USDA? Tracing the timeline",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/collections/openai-collection/",
-      "topic": "Trending"
+      "url": "https://www.snopes.com/fact-check/trump-office-of-seafood-usda/",
+      "topic": "Politics"
     },
     {
       "n": 10,
@@ -120,19 +120,19 @@
     },
     {
       "n": 15,
-      "claim": "Evidence for Story About 3 Ukrainian Soldiers Detained in Jordan Over Shooting -- Article Was in Sponsored Section of Ahram Online, Now Taken Down",
-      "verdict": "UNPROVEN",
+      "claim": "Is NOT Real Photo of Clint Eastwood Celebrating 96th Birthday with De Niro, Pacino, Hopkins, Nicholson and Ford -- Online Detectors Say It Was Made with AI",
+      "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-no-evidence-for-story-about-3-ukrainian-soldiers-detained-in-jordan-over-shooting-article-was-in-sponsored-section-of-ahram-online-now-taken-down.html",
-      "topic": "Trending"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-image-is-not-real-photo-of-clint-eastwood-celebrating-96th-birthday.html",
+      "topic": "Tech / AI"
     },
     {
       "n": 16,
-      "claim": "Will TikTok allow AI training on user content? What terms of service say",
+      "claim": "Contextualizing claim California bill would give immigrants up to $2K monthly for rent",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/tiktok-ai-training-user-content/",
-      "topic": "Tech / AI"
+      "url": "https://www.snopes.com/fact-check/california-bill-immigrants-rent/",
+      "topic": "Trending"
     },
     {
       "n": 17,
@@ -146,27 +146,27 @@
   "reliable": [
     {
       "n": 1,
-      "headline": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-24T13:27:00+00:00"
+      "published": "2026-12-24T17:14:35+00:00"
     },
     {
       "n": 2,
-      "headline": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "headline": "Small fixes helping cities like New York recover faster from heavy rains and floods",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-      "topic": "World",
-      "published": "2026-12-24T14:40:34+00:00"
+      "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+      "topic": "Trending",
+      "published": "2026-12-24T19:39:49+00:00"
     },
     {
       "n": 3,
-      "headline": "Russia bombards Ukraine ahead of Christmas ceasefire",
+      "headline": "Eat too much during the holidays? In the NFL, you could pay the price",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
-      "topic": "World",
-      "published": "2026-12-23T23:50:00+00:00"
+      "url": "https://www.pbs.org/newshour/nation/eat-too-much-during-the-holidays-in-the-nfl-you-could-pay-the-price",
+      "topic": "Money",
+      "published": "2026-12-24T20:17:48+00:00"
     },
     {
       "n": 4,
@@ -178,11 +178,11 @@
     },
     {
       "n": 5,
-      "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "headline": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
-      "topic": "Tech / AI",
-      "published": "2026-12-24T15:06:00+00:00"
+      "url": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-24T18:59:00+00:00"
     },
     {
       "n": 6,
@@ -194,19 +194,19 @@
     },
     {
       "n": 7,
-      "headline": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+      "headline": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
       "topic": "World",
-      "published": "2026-12-24T11:30:18+00:00"
+      "published": "2026-12-24T14:40:34+00:00"
     },
     {
       "n": 8,
-      "headline": "News Wrap: Pakistan launches deadly airstrikes on Afghanistan",
+      "headline": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/news-wrap-pakistan-launches-deadly-airstrikes-on-afghanistan",
-      "topic": "Trending",
-      "published": "2026-12-23T23:45:46+00:00"
+      "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
+      "topic": "Politics",
+      "published": "2026-12-24T19:51:30+00:00"
     },
     {
       "n": 9,
@@ -218,35 +218,35 @@
     },
     {
       "n": 10,
-      "headline": "India and Pakistan close 2026 with old rows, new accusations",
+      "headline": "Why the AfD wants to unravel the COVID debate again",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-24T12:56:00+00:00"
+      "url": "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf",
+      "topic": "Health",
+      "published": "2026-12-24T16:05:00+00:00"
     },
     {
       "n": 11,
-      "headline": "Sale of Meta smart glasses banned in Netherlands",
+      "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "topic": "Tech / AI",
-      "published": "2026-12-24T12:32:00+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-24T15:31:12+00:00"
     },
     {
       "n": 12,
-      "headline": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+      "headline": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-      "topic": "Trending",
-      "published": "2026-12-24T11:13:06+00:00"
+      "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+      "topic": "World",
+      "published": "2026-12-24T11:30:18+00:00"
     },
     {
       "n": 13,
-      "headline": "The security challenges of Trump's 23-day stay at Mar-a-Lago",
+      "headline": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/the-security-challenges-of-trumps-23-day-stay-at-mar-a-lago",
-      "topic": "Politics",
-      "published": "2026-12-23T23:40:03+00:00"
+      "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+      "topic": "Tech / AI",
+      "published": "2026-12-24T19:21:07+00:00"
     },
     {
       "n": 14,
@@ -258,27 +258,27 @@
     },
     {
       "n": 15,
-      "headline": "Why Japan's LGBTQ+ campaigners see resistance as progress",
+      "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-24T12:55:00+00:00"
+      "url": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
+      "topic": "Tech / AI",
+      "published": "2026-12-24T15:06:00+00:00"
     },
     {
       "n": 16,
-      "headline": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "headline": "Belgium's king uses Christmas message to call for end to political crisis",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-24T14:53:43+00:00"
+      "published": "2026-12-24T16:58:08+00:00"
     },
     {
       "n": 17,
-      "headline": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+      "headline": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-      "topic": "Tech / AI",
-      "published": "2026-12-24T10:01:00+00:00"
+      "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+      "topic": "Trending",
+      "published": "2026-12-24T11:13:06+00:00"
     }
   ]
 }
