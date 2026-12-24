@@ -1,9 +1,9 @@
 {
   "composite_index": {
-    "current_value": 6.9,
+    "current_value": 6.8,
     "previous_value": 6.9,
-    "change_pct": 0.0,
-    "trend": "stable",
+    "change_pct": -1.4,
+    "trend": "falling",
     "ai_contribution_ppt": 1.1,
     "description": "AI contributed approximately 1.1 percentage points to technology inflation globally this quarter.",
     "period": "Q2 2026"
@@ -12,7 +12,7 @@
     "technology_hardware": {
       "label": "Technology Hardware",
       "weight": 0.2,
-      "value": 5.8,
+      "value": 5.5,
       "trend": "falling",
       "drivers": [
         "GPU demand",
@@ -24,8 +24,8 @@
     "cloud_services": {
       "label": "Cloud Computing",
       "weight": 0.15,
-      "value": 6.1,
-      "trend": "falling",
+      "value": 6.3,
+      "trend": "rising",
       "drivers": [
         "GPU instance demand",
         "Data center expansion",
@@ -36,8 +36,8 @@
     "ai_subscriptions": {
       "label": "AI Subscriptions",
       "weight": 0.1,
-      "value": 12.9,
-      "trend": "falling",
+      "value": 13.1,
+      "trend": "rising",
       "drivers": [
         "Inference cost",
         "Model competition",
@@ -48,8 +48,8 @@
     "electricity": {
       "label": "Electricity & Energy",
       "weight": 0.2,
-      "value": 8.7,
-      "trend": "rising",
+      "value": 8.6,
+      "trend": "falling",
       "drivers": [
         "Data center demand",
         "Grid strain",
@@ -61,7 +61,7 @@
       "label": "Consumer Electronics",
       "weight": 0.15,
       "value": 6.3,
-      "trend": "rising",
+      "trend": "stable",
       "drivers": [
         "Component allocation to AI",
         "Memory prices",
@@ -72,8 +72,8 @@
     "enterprise_software": {
       "label": "Enterprise Software",
       "weight": 0.1,
-      "value": 5.4,
-      "trend": "rising",
+      "value": 5.2,
+      "trend": "falling",
       "drivers": [
         "AI feature premiums",
         "Copilot add-ons",
@@ -84,8 +84,8 @@
     "infrastructure": {
       "label": "Infrastructure & Construction",
       "weight": 0.1,
-      "value": 3.0,
-      "trend": "rising",
+      "value": 2.9,
+      "trend": "falling",
       "drivers": [
         "Data center construction",
         "Power infrastructure",
@@ -124,7 +124,7 @@
       "source": "IDC, Gartner"
     }
   ],
-  "last_updated": "2026-12-23T12:46:45Z",
+  "last_updated": "2026-12-24T12:53:29Z",
   "methodology_version": "1.0",
   "sources_summary": "Composite index weighted from BLS, IEA, Synergy Research, SIA, IDC, Gartner, company pricing data, and national statistics offices."
 }
