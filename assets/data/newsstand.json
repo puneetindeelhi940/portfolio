@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:41:15Z",
+  "generated_at": "2026-12-24T15:21:37Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -8,19 +8,19 @@
   "popular": [
     {
       "n": 1,
-      "claim": "Is NOT Real Photo of Clint Eastwood Celebrating 96th Birthday with De Niro, Pacino, Hopkins, Nicholson and Ford -- Online Detectors Say It Was Made with AI",
+      "claim": "Lead Stories' Top Debunks Of 2026: AI, Epstein, Fake Documents, ICE And Elections",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-image-is-not-real-photo-of-clint-eastwood-celebrating-96th-birthday.html",
+      "url": "https://leadstories.com/analysis/2026/12/analysis-top-debunks-of-2026.html",
       "topic": "Tech / AI"
     },
     {
       "n": 2,
-      "claim": "Scathing obituary of woman named Dorothy Mae Whitaker is an AI fake",
+      "claim": "Contextualizing claim California bill would give immigrants up to $2K monthly for rent",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/dorothy-mae-whitaker-obituary/",
-      "topic": "Tech / AI"
+      "url": "https://www.snopes.com/fact-check/california-bill-immigrants-rent/",
+      "topic": "Trending"
     },
     {
       "n": 3,
@@ -48,10 +48,10 @@
     },
     {
       "n": 6,
-      "claim": "Old, unrelated videos falsely viral amid speculation over Sheikh Hasina’s return to Bangladesh",
+      "claim": "Old and unrelated video from Tamil Nadu falsely shared as Sheikh Hasina supporters protesting in Bangladesh",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/old-unrelated-videos-falsely-viral-amid-speculation-over-sheikh-hasinas-return-to-bangladesh/",
+      "url": "https://www.altnews.in/old-and-unrelated-video-from-tamil-nadu-falsely-shared-as-sheikh-hasina-supporters-protesting-in-bangladesh/",
       "topic": "Trending"
     },
     {
@@ -64,18 +64,18 @@
     },
     {
       "n": 8,
-      "claim": "Evidence for Story About 3 Ukrainian Soldiers Detained in Jordan Over Shooting -- Article Was in Sponsored Section of Ahram Online, Now Taken Down",
-      "verdict": "UNPROVEN",
+      "claim": "Is NOT Real Photo of Clint Eastwood Celebrating 96th Birthday with De Niro, Pacino, Hopkins, Nicholson and Ford -- Online Detectors Say It Was Made with AI",
+      "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-no-evidence-for-story-about-3-ukrainian-soldiers-detained-in-jordan-over-shooting-article-was-in-sponsored-section-of-ahram-online-now-taken-down.html",
-      "topic": "Trending"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-image-is-not-real-photo-of-clint-eastwood-celebrating-96th-birthday.html",
+      "topic": "Tech / AI"
     },
     {
       "n": 9,
-      "claim": "Did El-Sayed say opposing Shariah makes you white supremacist?",
+      "claim": "8 claims about OpenAI, examined",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/el-sayed-shariah-white-supremacist/",
+      "url": "https://www.snopes.com/collections/openai-collection/",
       "topic": "Trending"
     },
     {
@@ -104,10 +104,10 @@
     },
     {
       "n": 13,
-      "claim": "Visuals from South African festival falsely viral as Chhattisgarh assembly disruption",
+      "claim": "Old, unrelated videos falsely viral amid speculation over Sheikh Hasina’s return to Bangladesh",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/visuals-from-south-african-festival-falsely-viral-as-chhattisgarh-assembly-disruption/",
+      "url": "https://www.altnews.in/old-unrelated-videos-falsely-viral-amid-speculation-over-sheikh-hasinas-return-to-bangladesh/",
       "topic": "Trending"
     },
     {
@@ -120,19 +120,19 @@
     },
     {
       "n": 15,
-      "claim": "FAKE Video Shows Religious Statue Falling on Priest's Head During Church Service",
-      "verdict": "FALSE",
+      "claim": "Evidence for Story About 3 Ukrainian Soldiers Detained in Jordan Over Shooting -- Article Was in Sponsored Section of Ahram Online, Now Taken Down",
+      "verdict": "UNPROVEN",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-religious-statue-falling-on-priests-head-during-church-service.html",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-no-evidence-for-story-about-3-ukrainian-soldiers-detained-in-jordan-over-shooting-article-was-in-sponsored-section-of-ahram-online-now-taken-down.html",
       "topic": "Trending"
     },
     {
       "n": 16,
-      "claim": "Did Mel Gibson say removing 'Muslim culture' from America is 'survival,' not racism?",
+      "claim": "Will TikTok allow AI training on user content? What terms of service say",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/mel-gibson-radical-islam-survival/",
-      "topic": "Trending"
+      "url": "https://www.snopes.com/fact-check/tiktok-ai-training-user-content/",
+      "topic": "Tech / AI"
     },
     {
       "n": 17,
@@ -146,19 +146,19 @@
   "reliable": [
     {
       "n": 1,
-      "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "headline": "Ukraine and European allies call for 48-hour truce to extend into January",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-23T18:43:15+00:00"
+      "published": "2026-12-24T13:27:00+00:00"
     },
     {
       "n": 2,
-      "headline": "Snow and heavy rains are making a mess of Christmas holiday travel",
+      "headline": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
-      "topic": "Trending",
-      "published": "2026-12-23T17:19:49+00:00"
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+      "topic": "World",
+      "published": "2026-12-24T14:40:34+00:00"
     },
     {
       "n": 3,
@@ -178,27 +178,27 @@
     },
     {
       "n": 5,
-      "headline": "US, China extend trade truce by six months amid AI chip tensions",
+      "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
-      "topic": "World",
-      "published": "2026-12-24T03:37:00+00:00"
+      "url": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
+      "topic": "Tech / AI",
+      "published": "2026-12-24T15:06:00+00:00"
     },
     {
       "n": 6,
-      "headline": "US and China agree to extend trade truce by six months",
+      "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2026-12-24T00:39:29+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "topic": "Tech / AI",
+      "published": "2026-12-24T12:52:12+00:00"
     },
     {
       "n": 7,
-      "headline": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+      "headline": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
-      "topic": "Trending",
-      "published": "2026-12-23T15:15:40+00:00"
+      "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+      "topic": "World",
+      "published": "2026-12-24T11:30:18+00:00"
     },
     {
       "n": 8,
@@ -218,27 +218,27 @@
     },
     {
       "n": 10,
-      "headline": "Catherine Pollard sworn in as UN's first female interim leader",
+      "headline": "India and Pakistan close 2026 with old rows, new accusations",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf",
-      "topic": "World",
-      "published": "2026-12-24T00:11:00+00:00"
+      "url": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-24T12:56:00+00:00"
     },
     {
       "n": 11,
-      "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "headline": "Sale of Meta smart glasses banned in Netherlands",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
       "topic": "Tech / AI",
-      "published": "2026-12-23T23:54:02+00:00"
+      "published": "2026-12-24T12:32:00+00:00"
     },
     {
       "n": 12,
-      "headline": "Novelist William Kennedy, who made Albany his muse, dies at 98",
+      "headline": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
       "topic": "Trending",
-      "published": "2026-12-23T15:06:47+00:00"
+      "published": "2026-12-24T11:13:06+00:00"
     },
     {
       "n": 13,
@@ -258,27 +258,27 @@
     },
     {
       "n": 15,
-      "headline": "Steinmeier: German democracy 'stronger than some believe",
+      "headline": "Why Japan's LGBTQ+ campaigners see resistance as progress",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-23T23:04:00+00:00"
+      "published": "2026-12-24T12:55:00+00:00"
     },
     {
       "n": 16,
-      "headline": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "headline": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "topic": "Science",
-      "published": "2026-12-24T01:46:12+00:00"
+      "topic": "Trending",
+      "published": "2026-12-24T14:53:43+00:00"
     },
     {
       "n": 17,
-      "headline": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+      "headline": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-      "topic": "Politics",
-      "published": "2026-12-23T12:14:37+00:00"
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+      "topic": "Tech / AI",
+      "published": "2026-12-24T10:01:00+00:00"
     }
   ]
 }
