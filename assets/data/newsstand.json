@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:01:18Z",
+  "generated_at": "2026-12-24T04:41:15Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -8,70 +8,30 @@
   "popular": [
     {
       "n": 1,
-      "claim": "FAKE Video Shows Dua Lipa Endorsing John McEntee For President -- Footage Is Doctored",
-      "verdict": "MISLEADING",
+      "claim": "Is NOT Real Photo of Clint Eastwood Celebrating 96th Birthday with De Niro, Pacino, Hopkins, Nicholson and Ford -- Online Detectors Say It Was Made with AI",
+      "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-dua-lipa-endorsing-john-mcentee-for-president-footage-is-doctored.html",
-      "topic": "Politics"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-image-is-not-real-photo-of-clint-eastwood-celebrating-96th-birthday.html",
+      "topic": "Tech / AI"
     },
     {
       "n": 2,
-      "claim": "Did American Airlines ban employees from wearing Christmas attire in memo?",
+      "claim": "Scathing obituary of woman named Dorothy Mae Whitaker is an AI fake",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/news/2026/12/23/american-airlines-christmas-attire/",
-      "topic": "Trending"
+      "url": "https://www.snopes.com/fact-check/dorothy-mae-whitaker-obituary/",
+      "topic": "Tech / AI"
     },
     {
       "n": 3,
-      "claim": "From ‘Wine Moms’ To Jamaican Bobsleds, Rand Paul’s 2026 Festivus Report Exposes Bizarre Government Spending",
+      "claim": "Trump Twists Shared Cost of American Military in South Korea",
       "verdict": "FALSE",
-      "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/23/wine-moms-jamaican-bobsleds-rand-paul-festivus-report-government-waste",
-      "topic": "Trending"
+      "source": "FactCheck.org",
+      "url": "https://www.factcheck.org/2026/12/trump-twists-shared-cost-of-american-military-in-south-korea/",
+      "topic": "Politics"
     },
     {
       "n": 4,
-      "claim": "The reality of solar geoengineering: science against the conspiracy theories",
-      "verdict": "FALSE",
-      "source": "Science Feedback",
-      "url": "https://science.feedback.org/the-reality-of-solar-geoengineering/",
-      "topic": "Science"
-    },
-    {
-      "n": 5,
-      "claim": "Visuals from South African festival falsely viral as Chhattisgarh assembly disruption",
-      "verdict": "FALSE",
-      "source": "Alt News",
-      "url": "https://www.altnews.in/visuals-from-south-african-festival-falsely-viral-as-chhattisgarh-assembly-disruption/",
-      "topic": "Trending"
-    },
-    {
-      "n": 6,
-      "claim": "Suzy Eddie Izzard is not guest editing Woman’s Hour this Christmas",
-      "verdict": "FALSE",
-      "source": "Full Fact",
-      "url": "https://fullfact.org/culture-and-society/suzy-eddie-izzard-womans-hour-false/",
-      "topic": "Trending"
-    },
-    {
-      "n": 7,
-      "claim": "Newsmax Report About German Children Circumcised And Converted To Islam Without Parental Consent -- Fake Site, Video",
-      "verdict": "FALSE",
-      "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-newsmax-german-chldren-circumcised.html",
-      "topic": "Trending"
-    },
-    {
-      "n": 8,
-      "claim": "Is Whole Foods large investor in 'lab-made chicken' company helmed by Bill Gates?",
-      "verdict": "FALSE",
-      "source": "Snopes",
-      "url": "https://www.snopes.com/news/2026/12/23/whole-foods-gates-lab-grown-chicken/",
-      "topic": "Trending"
-    },
-    {
-      "n": 9,
       "claim": "Trump’s Gamble On Nvidia Becoming Deadly Serious After US Chips Reportedly Found In Iranian Drones",
       "verdict": "FALSE",
       "source": "Check Your Fact",
@@ -79,7 +39,63 @@
       "topic": "Politics"
     },
     {
+      "n": 5,
+      "claim": "The reality of solar geoengineering: science against the conspiracy theories",
+      "verdict": "FALSE",
+      "source": "Science Feedback",
+      "url": "https://science.feedback.org/the-reality-of-solar-geoengineering/",
+      "topic": "Science"
+    },
+    {
+      "n": 6,
+      "claim": "Old, unrelated videos falsely viral amid speculation over Sheikh Hasina’s return to Bangladesh",
+      "verdict": "FALSE",
+      "source": "Alt News",
+      "url": "https://www.altnews.in/old-unrelated-videos-falsely-viral-amid-speculation-over-sheikh-hasinas-return-to-bangladesh/",
+      "topic": "Trending"
+    },
+    {
+      "n": 7,
+      "claim": "Suzy Eddie Izzard is not guest editing Woman’s Hour this Christmas",
+      "verdict": "FALSE",
+      "source": "Full Fact",
+      "url": "https://fullfact.org/culture-and-society/suzy-eddie-izzard-womans-hour-false/",
+      "topic": "Trending"
+    },
+    {
+      "n": 8,
+      "claim": "Evidence for Story About 3 Ukrainian Soldiers Detained in Jordan Over Shooting -- Article Was in Sponsored Section of Ahram Online, Now Taken Down",
+      "verdict": "UNPROVEN",
+      "source": "Lead Stories",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-no-evidence-for-story-about-3-ukrainian-soldiers-detained-in-jordan-over-shooting-article-was-in-sponsored-section-of-ahram-online-now-taken-down.html",
+      "topic": "Trending"
+    },
+    {
+      "n": 9,
+      "claim": "Did El-Sayed say opposing Shariah makes you white supremacist?",
+      "verdict": "FALSE",
+      "source": "Snopes",
+      "url": "https://www.snopes.com/fact-check/el-sayed-shariah-white-supremacist/",
+      "topic": "Trending"
+    },
+    {
       "n": 10,
+      "claim": "Lutnick’s ‘Wildly False’ Climate Change Video",
+      "verdict": "FALSE",
+      "source": "FactCheck.org",
+      "url": "https://www.factcheck.org/2026/12/lutnicks-wildly-false-climate-change-video/",
+      "topic": "Science"
+    },
+    {
+      "n": 11,
+      "claim": "Trump Admin Tells Americans To Trust Them On FISA Spying Before Releasing Court Rulings Flagging Surveillance Abuses",
+      "verdict": "FALSE",
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/23/surveillance-abuses-jay-clayton-fisa-section-702-trump-administration-fisc-ruling-ron-wyden-fourth-amendment-congress",
+      "topic": "Politics"
+    },
+    {
+      "n": 12,
       "claim": "YouTube and TikTok rarely act on climate misinformation, even when it breaks their own rules",
       "verdict": "FALSE",
       "source": "Science Feedback",
@@ -87,15 +103,15 @@
       "topic": "Science"
     },
     {
-      "n": 11,
-      "claim": "Parental consent for Christmas in school: NHRC full bench sets aside Priyank Kanoongo’s order",
+      "n": 13,
+      "claim": "Visuals from South African festival falsely viral as Chhattisgarh assembly disruption",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/parental-consent-for-christmas-in-school-nhrc-full-bench-sets-aside-priyank-kanoongos-order/",
+      "url": "https://www.altnews.in/visuals-from-south-african-festival-falsely-viral-as-chhattisgarh-assembly-disruption/",
       "topic": "Trending"
     },
     {
-      "n": 12,
+      "n": 14,
       "claim": "Still no evidence for viral ‘idiot’ quote attributed to Donald Trump’s mum",
       "verdict": "UNPROVEN",
       "source": "Full Fact",
@@ -103,43 +119,27 @@
       "topic": "Politics"
     },
     {
-      "n": 13,
-      "claim": "Audit did NOT Find $3 Million Missing From Hakeem Jeffries' Office -- Comedian Repeated Claim From Satire Site",
+      "n": 15,
+      "claim": "FAKE Video Shows Religious Statue Falling on Priest's Head During Church Service",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-audit-did-not-find-3-million-missing-from-hakeem-jeffries-office-comedian-repeated-claim-from-satire-site.html",
-      "topic": "Trending"
-    },
-    {
-      "n": 14,
-      "claim": "Clint Eastwood: 12 rumors about late actor, fact-checked",
-      "verdict": "FALSE",
-      "source": "Snopes",
-      "url": "https://www.snopes.com/collections/clint-eastwood-death-rumors-collection/",
-      "topic": "Celebrity"
-    },
-    {
-      "n": 15,
-      "claim": "ROOKE: The Christmas Tradition Nobody Asked For: Trashing American Culture",
-      "verdict": "FALSE",
-      "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/23/rooke-christmas-dinesh-dsouza-vivek-ramaswamy-american-identity",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-shows-religious-statue-falling-on-priests-head-during-church-service.html",
       "topic": "Trending"
     },
     {
       "n": 16,
-      "claim": "Shedding light on sunscreen myths",
+      "claim": "Did Mel Gibson say removing 'Muslim culture' from America is 'survival,' not racism?",
       "verdict": "FALSE",
-      "source": "Science Feedback",
-      "url": "https://science.feedback.org/shedding-light-on-sunscreen-myths/",
+      "source": "Snopes",
+      "url": "https://www.snopes.com/fact-check/mel-gibson-radical-islam-survival/",
       "topic": "Trending"
     },
     {
       "n": 17,
-      "claim": "Murshidabad man, three sons deported to Bangladesh without due process; HC slams Bengal police",
+      "claim": "In Touting Farm Bill, Jeffries Exaggerates How Many Were ‘On the Verge of Losing’ SNAP",
       "verdict": "FALSE",
-      "source": "Alt News",
-      "url": "https://www.altnews.in/murshidabad-man-three-sons-deported-to-bangladesh-without-due-process-hc-slams-bengal-police/",
+      "source": "FactCheck.org",
+      "url": "https://www.factcheck.org/2026/12/in-touting-farm-bill-jeffries-exaggerates-how-many-were-on-the-verge-of-losing-snap/",
       "topic": "Trending"
     }
   ],
@@ -162,11 +162,11 @@
     },
     {
       "n": 3,
-      "headline": "FDA will decide next year whether to approve the first psychedelic medicine for depression",
+      "headline": "Russia bombards Ukraine ahead of Christmas ceasefire",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/health/fda-will-decide-next-year-whether-to-approve-the-first-psychedelic-medicine-for-depression",
-      "topic": "Trending",
-      "published": "2026-12-23T20:54:59+00:00"
+      "url": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
+      "topic": "World",
+      "published": "2026-12-23T23:50:00+00:00"
     },
     {
       "n": 4,
@@ -174,23 +174,23 @@
       "source": "The Guardian",
       "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
       "topic": "Politics",
-      "published": "2026-12-23T19:33:50+00:00"
+      "published": "2026-12-23T20:55:41+00:00"
     },
     {
       "n": 5,
-      "headline": "El Nino fueled mudslides kill dozens in Peru",
+      "headline": "US, China extend trade truce by six months amid AI chip tensions",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-23T20:33:00+00:00"
+      "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+      "topic": "World",
+      "published": "2026-12-24T03:37:00+00:00"
     },
     {
       "n": 6,
-      "headline": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "headline": "US and China agree to extend trade truce by six months",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "topic": "Celebrity",
-      "published": "2026-12-23T16:02:19+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "topic": "World",
+      "published": "2026-12-24T00:39:29+00:00"
     },
     {
       "n": 7,
@@ -202,11 +202,11 @@
     },
     {
       "n": 8,
-      "headline": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
+      "headline": "News Wrap: Pakistan launches deadly airstrikes on Afghanistan",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees",
-      "topic": "Politics",
-      "published": "2026-12-23T19:46:43+00:00"
+      "url": "https://www.pbs.org/newshour/show/news-wrap-pakistan-launches-deadly-airstrikes-on-afghanistan",
+      "topic": "Trending",
+      "published": "2026-12-23T23:45:46+00:00"
     },
     {
       "n": 9,
@@ -218,19 +218,19 @@
     },
     {
       "n": 10,
-      "headline": "AfD remigration plans in Saxony-Anhalt: How far can they go?",
+      "headline": "Catherine Pollard sworn in as UN's first female interim leader",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-23T19:18:00+00:00"
+      "url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf",
+      "topic": "World",
+      "published": "2026-12-24T00:11:00+00:00"
     },
     {
       "n": 11,
-      "headline": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-23T16:56:28+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "topic": "Tech / AI",
+      "published": "2026-12-23T23:54:02+00:00"
     },
     {
       "n": 12,
@@ -242,11 +242,11 @@
     },
     {
       "n": 13,
-      "headline": "MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push",
+      "headline": "The security challenges of Trump's 23-day stay at Mar-a-Lago",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/mlb-says-it-has-lost-money-7-straight-seasons-in-letter-to-congress-defending-salary-cap-push",
+      "url": "https://www.pbs.org/newshour/show/the-security-challenges-of-trumps-23-day-stay-at-mar-a-lago",
       "topic": "Politics",
-      "published": "2026-12-23T19:36:15+00:00"
+      "published": "2026-12-23T23:40:03+00:00"
     },
     {
       "n": 14,
@@ -258,19 +258,19 @@
     },
     {
       "n": 15,
-      "headline": "Spain to boycott Eurovision for second year in a row",
+      "headline": "Steinmeier: German democracy 'stronger than some believe",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/steinmeier-german-democracy-stronger-than-some-believe/a-80287059?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-23T17:27:00+00:00"
+      "published": "2026-12-23T23:04:00+00:00"
     },
     {
       "n": 16,
-      "headline": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "headline": "Severe weather sweeps across US on busiest travel day before Christmas",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "topic": "Tech / AI",
-      "published": "2026-12-23T12:36:17+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "topic": "Science",
+      "published": "2026-12-24T01:46:12+00:00"
     },
     {
       "n": 17,
