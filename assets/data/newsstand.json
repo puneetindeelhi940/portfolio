@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:23:39Z",
+  "generated_at": "2026-12-25T15:25:45Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -16,14 +16,22 @@
     },
     {
       "n": 2,
-      "claim": "evidence Rep. Brandon Gill digitally lightened wife's skin in family Christmas photo",
-      "verdict": "UNPROVEN",
+      "claim": "Did nearly 30K Canadians die while waiting for medical care? Here's what the data shows",
+      "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/news/2026/12/24/brandon-gill-christmas-photo-wife/",
+      "url": "https://www.snopes.com/fact-check/canada-waitlist-deaths/",
       "topic": "Trending"
     },
     {
       "n": 3,
+      "claim": "Trump Twists Shared Cost of American Military in South Korea",
+      "verdict": "FALSE",
+      "source": "FactCheck.org",
+      "url": "https://www.factcheck.org/2026/12/trump-twists-shared-cost-of-american-military-in-south-korea/",
+      "topic": "Politics"
+    },
+    {
+      "n": 4,
       "claim": "ROOKE: The Christmas Tradition Nobody Asked For: Trashing American Culture",
       "verdict": "FALSE",
       "source": "Check Your Fact",
@@ -31,7 +39,7 @@
       "topic": "Trending"
     },
     {
-      "n": 4,
+      "n": 5,
       "claim": "The reality of solar geoengineering: science against the conspiracy theories",
       "verdict": "FALSE",
       "source": "Science Feedback",
@@ -39,7 +47,7 @@
       "topic": "Science"
     },
     {
-      "n": 5,
+      "n": 6,
       "claim": "Old video from Uttarakhand bypoll falsely shared as Muslim women queuing for UP’s CM Kamal Yojana",
       "verdict": "FALSE",
       "source": "Alt News",
@@ -47,7 +55,7 @@
       "topic": "Trending"
     },
     {
-      "n": 6,
+      "n": 7,
       "claim": "Suzy Eddie Izzard is not guest editing Woman’s Hour this Christmas",
       "verdict": "FALSE",
       "source": "Full Fact",
@@ -55,7 +63,7 @@
       "topic": "Trending"
     },
     {
-      "n": 7,
+      "n": 8,
       "claim": "Lead Stories' Top Debunks Of 2026: AI, Epstein, Fake Documents, ICE And Elections",
       "verdict": "FALSE",
       "source": "Lead Stories",
@@ -63,23 +71,31 @@
       "topic": "Tech / AI"
     },
     {
-      "n": 8,
-      "claim": "Did Trump post that no one has sacrificed more for Christianity than him?",
+      "n": 9,
+      "claim": "12 rumors about Obama that spread after he left office, fact-checked",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/trump-christmasy-post-jesus/",
-      "topic": "Politics"
-    },
-    {
-      "n": 9,
-      "claim": "NYC Marks 11th Subway Murder In Mamdani’s First Year As Mayor",
-      "verdict": "FALSE",
-      "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/24/nyc-marks-11th-subway-murder-in-mamdanis-first-year-as-mayor",
+      "url": "https://www.snopes.com/collections/obama-rumors-collection/",
       "topic": "Trending"
     },
     {
       "n": 10,
+      "claim": "Lutnick’s ‘Wildly False’ Climate Change Video",
+      "verdict": "FALSE",
+      "source": "FactCheck.org",
+      "url": "https://www.factcheck.org/2026/12/lutnicks-wildly-false-climate-change-video/",
+      "topic": "Science"
+    },
+    {
+      "n": 11,
+      "claim": "One Year After Trump’s Christmas Strikes, What Has Actually Changed For Nigeria’s Christians?",
+      "verdict": "FALSE",
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/25/nigeria-christian-persecution-continues-one-year-later-donald-trump-strike-christmas-sean-nelson-judd-saul-scott-morgan",
+      "topic": "Politics"
+    },
+    {
+      "n": 12,
       "claim": "YouTube and TikTok rarely act on climate misinformation, even when it breaks their own rules",
       "verdict": "FALSE",
       "source": "Science Feedback",
@@ -87,7 +103,7 @@
       "topic": "Science"
     },
     {
-      "n": 11,
+      "n": 13,
       "claim": "Old and unrelated video from Tamil Nadu falsely shared as Sheikh Hasina supporters protesting in Bangladesh",
       "verdict": "FALSE",
       "source": "Alt News",
@@ -95,7 +111,7 @@
       "topic": "Trending"
     },
     {
-      "n": 12,
+      "n": 14,
       "claim": "Still no evidence for viral ‘idiot’ quote attributed to Donald Trump’s mum",
       "verdict": "UNPROVEN",
       "source": "Full Fact",
@@ -103,7 +119,7 @@
       "topic": "Politics"
     },
     {
-      "n": 13,
+      "n": 15,
       "claim": "Is NOT Real Photo of Clint Eastwood Celebrating 96th Birthday with De Niro, Pacino, Hopkins, Nicholson and Ford -- Online Detectors Say It Was Made with AI",
       "verdict": "FALSE",
       "source": "Lead Stories",
@@ -111,62 +127,46 @@
       "topic": "Tech / AI"
     },
     {
-      "n": 14,
-      "claim": "Did Trump announce 'Office of Seafood' within USDA? Tracing the timeline",
-      "verdict": "FALSE",
-      "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/trump-office-of-seafood-usda/",
-      "topic": "Politics"
-    },
-    {
-      "n": 15,
-      "claim": "Why We Need To Embrace Our ‘Agency’ And Build Resilience For 2027",
-      "verdict": "FALSE",
-      "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/24/opinion-artificial-intelligence-agency-resilience-lauren-daugherty",
-      "topic": "Trending"
-    },
-    {
       "n": 16,
-      "claim": "Shedding light on sunscreen myths",
-      "verdict": "FALSE",
-      "source": "Science Feedback",
-      "url": "https://science.feedback.org/shedding-light-on-sunscreen-myths/",
+      "claim": "evidence Rep. Brandon Gill digitally lightened wife's skin in family Christmas photo",
+      "verdict": "UNPROVEN",
+      "source": "Snopes",
+      "url": "https://www.snopes.com/news/2026/12/24/brandon-gill-christmas-photo-wife/",
       "topic": "Trending"
     },
     {
       "n": 17,
-      "claim": "Old, unrelated videos falsely viral amid speculation over Sheikh Hasina’s return to Bangladesh",
+      "claim": "In Touting Farm Bill, Jeffries Exaggerates How Many Were ‘On the Verge of Losing’ SNAP",
       "verdict": "FALSE",
-      "source": "Alt News",
-      "url": "https://www.altnews.in/old-unrelated-videos-falsely-viral-amid-speculation-over-sheikh-hasinas-return-to-bangladesh/",
+      "source": "FactCheck.org",
+      "url": "https://www.factcheck.org/2026/12/in-touting-farm-bill-jeffries-exaggerates-how-many-were-on-the-verge-of-losing-snap/",
       "topic": "Trending"
     }
   ],
   "reliable": [
     {
       "n": 1,
-      "headline": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "headline": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
       "topic": "World",
-      "published": "2026-12-25T03:16:22+00:00"
+      "published": "2026-12-25T13:03:48+00:00"
     },
     {
       "n": 2,
-      "headline": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+      "headline": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-      "topic": "Trending",
-      "published": "2026-12-24T21:27:24+00:00"
+      "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+      "topic": "World",
+      "published": "2026-12-25T12:21:37+00:00"
     },
     {
       "n": 3,
-      "headline": "News Wrap: Suicide bomber kills 27 at funeral in Pakistan",
+      "headline": "Trump says he likes John McEntee but questions the potential 2028 GOP hopeful's position on Iran",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan",
-      "topic": "Trending",
-      "published": "2026-12-24T23:55:22+00:00"
+      "url": "https://www.pbs.org/newshour/politics/trump-says-he-likes-john-mcentee-but-questions-the-potential-2028-gop-hopefuls-position-on-iran",
+      "topic": "Politics",
+      "published": "2026-12-25T14:57:39+00:00"
     },
     {
       "n": 4,
@@ -178,11 +178,11 @@
     },
     {
       "n": 5,
-      "headline": "Libya reopens Tripoli airport after 12-year closure due to conflict",
+      "headline": "Finland downed suspected Russian cruise missile, Stubb says",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-25T00:37:00+00:00"
+      "published": "2026-12-25T13:45:00+00:00"
     },
     {
       "n": 6,
@@ -194,19 +194,19 @@
     },
     {
       "n": 7,
-      "headline": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+      "headline": "How AI companies can avoid paying their fair share",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
-      "topic": "Trending",
-      "published": "2026-12-24T19:39:49+00:00"
+      "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+      "topic": "Tech / AI",
+      "published": "2026-12-25T12:00:00+00:00"
     },
     {
       "n": 8,
-      "headline": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+      "headline": "News Wrap: Suicide bomber kills 27 at funeral in Pakistan",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands",
-      "topic": "World",
-      "published": "2026-12-24T23:50:41+00:00"
+      "url": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan",
+      "topic": "Trending",
+      "published": "2026-12-24T23:55:22+00:00"
     },
     {
       "n": 9,
@@ -218,35 +218,35 @@
     },
     {
       "n": 10,
-      "headline": "Storms spark US holiday travel chaos",
+      "headline": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-24T21:31:00+00:00"
+      "published": "2026-12-25T13:34:00+00:00"
     },
     {
       "n": 11,
-      "headline": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "headline": "China warns of global economic chaos over US chip law",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-25T01:21:15+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "topic": "World",
+      "published": "2026-12-25T14:01:20+00:00"
     },
     {
       "n": 12,
-      "headline": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "headline": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-      "topic": "World",
-      "published": "2026-12-24T14:40:34+00:00"
+      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+      "topic": "Politics",
+      "published": "2026-12-25T10:56:42+00:00"
     },
     {
       "n": 13,
-      "headline": "Prominent Gaza doctor detained by Israel for 2 years as health deteriorates",
+      "headline": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/prominent-gaza-doctor-detained-by-israel-for-2-years-as-health-deteriorates",
-      "topic": "Health",
-      "published": "2026-12-24T23:45:20+00:00"
+      "url": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands",
+      "topic": "World",
+      "published": "2026-12-24T23:50:41+00:00"
     },
     {
       "n": 14,
@@ -258,27 +258,27 @@
     },
     {
       "n": 15,
-      "headline": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
+      "headline": "Iran: Victims without justice one year after protests",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-24T18:59:00+00:00"
+      "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf",
+      "topic": "World",
+      "published": "2026-12-25T13:20:00+00:00"
     },
     {
       "n": 16,
-      "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "headline": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-24T15:31:12+00:00"
+      "published": "2026-12-25T13:26:26+00:00"
     },
     {
       "n": 17,
-      "headline": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+      "headline": "How 'love thy neighbor' became a political rallying cry",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-      "topic": "World",
-      "published": "2026-12-24T11:30:18+00:00"
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+      "topic": "Trending",
+      "published": "2026-12-25T10:00:00+00:00"
     }
   ]
 }
