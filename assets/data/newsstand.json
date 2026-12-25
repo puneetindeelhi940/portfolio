@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:59:11Z",
+  "generated_at": "2026-12-25T04:23:39Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -16,30 +16,22 @@
     },
     {
       "n": 2,
-      "claim": "Did Trump post that no one has sacrificed more for Christianity than him?",
-      "verdict": "FALSE",
+      "claim": "evidence Rep. Brandon Gill digitally lightened wife's skin in family Christmas photo",
+      "verdict": "UNPROVEN",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/trump-christmasy-post-jesus/",
-      "topic": "Politics"
+      "url": "https://www.snopes.com/news/2026/12/24/brandon-gill-christmas-photo-wife/",
+      "topic": "Trending"
     },
     {
       "n": 3,
-      "claim": "Trump Twists Shared Cost of American Military in South Korea",
+      "claim": "ROOKE: The Christmas Tradition Nobody Asked For: Trashing American Culture",
       "verdict": "FALSE",
-      "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/12/trump-twists-shared-cost-of-american-military-in-south-korea/",
-      "topic": "Politics"
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/23/rooke-christmas-dinesh-dsouza-vivek-ramaswamy-american-identity",
+      "topic": "Trending"
     },
     {
       "n": 4,
-      "claim": "Trump’s Gamble On Nvidia Becoming Deadly Serious After US Chips Reportedly Found In Iranian Drones",
-      "verdict": "FALSE",
-      "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/23/iran-drones-american-chips-nvidia-middle-east-trump-lutnick-china",
-      "topic": "Politics"
-    },
-    {
-      "n": 5,
       "claim": "The reality of solar geoengineering: science against the conspiracy theories",
       "verdict": "FALSE",
       "source": "Science Feedback",
@@ -47,15 +39,15 @@
       "topic": "Science"
     },
     {
-      "n": 6,
-      "claim": "Old and unrelated video from Tamil Nadu falsely shared as Sheikh Hasina supporters protesting in Bangladesh",
+      "n": 5,
+      "claim": "Old video from Uttarakhand bypoll falsely shared as Muslim women queuing for UP’s CM Kamal Yojana",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/old-and-unrelated-video-from-tamil-nadu-falsely-shared-as-sheikh-hasina-supporters-protesting-in-bangladesh/",
+      "url": "https://www.altnews.in/uttrakhand-video-shared-as-muslims-women-in-long-queue-for-cm-kamal-yojna-in-up/",
       "topic": "Trending"
     },
     {
-      "n": 7,
+      "n": 6,
       "claim": "Suzy Eddie Izzard is not guest editing Woman’s Hour this Christmas",
       "verdict": "FALSE",
       "source": "Full Fact",
@@ -63,7 +55,7 @@
       "topic": "Trending"
     },
     {
-      "n": 8,
+      "n": 7,
       "claim": "Lead Stories' Top Debunks Of 2026: AI, Epstein, Fake Documents, ICE And Elections",
       "verdict": "FALSE",
       "source": "Lead Stories",
@@ -71,31 +63,23 @@
       "topic": "Tech / AI"
     },
     {
-      "n": 9,
-      "claim": "Did Trump announce 'Office of Seafood' within USDA? Tracing the timeline",
+      "n": 8,
+      "claim": "Did Trump post that no one has sacrificed more for Christianity than him?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/trump-office-of-seafood-usda/",
+      "url": "https://www.snopes.com/fact-check/trump-christmasy-post-jesus/",
       "topic": "Politics"
+    },
+    {
+      "n": 9,
+      "claim": "NYC Marks 11th Subway Murder In Mamdani’s First Year As Mayor",
+      "verdict": "FALSE",
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/24/nyc-marks-11th-subway-murder-in-mamdanis-first-year-as-mayor",
+      "topic": "Trending"
     },
     {
       "n": 10,
-      "claim": "Lutnick’s ‘Wildly False’ Climate Change Video",
-      "verdict": "FALSE",
-      "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/12/lutnicks-wildly-false-climate-change-video/",
-      "topic": "Science"
-    },
-    {
-      "n": 11,
-      "claim": "Trump Admin Tells Americans To Trust Them On FISA Spying Before Releasing Court Rulings Flagging Surveillance Abuses",
-      "verdict": "FALSE",
-      "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/23/surveillance-abuses-jay-clayton-fisa-section-702-trump-administration-fisc-ruling-ron-wyden-fourth-amendment-congress",
-      "topic": "Politics"
-    },
-    {
-      "n": 12,
       "claim": "YouTube and TikTok rarely act on climate misinformation, even when it breaks their own rules",
       "verdict": "FALSE",
       "source": "Science Feedback",
@@ -103,15 +87,15 @@
       "topic": "Science"
     },
     {
-      "n": 13,
-      "claim": "Old, unrelated videos falsely viral amid speculation over Sheikh Hasina’s return to Bangladesh",
+      "n": 11,
+      "claim": "Old and unrelated video from Tamil Nadu falsely shared as Sheikh Hasina supporters protesting in Bangladesh",
       "verdict": "FALSE",
       "source": "Alt News",
-      "url": "https://www.altnews.in/old-unrelated-videos-falsely-viral-amid-speculation-over-sheikh-hasinas-return-to-bangladesh/",
+      "url": "https://www.altnews.in/old-and-unrelated-video-from-tamil-nadu-falsely-shared-as-sheikh-hasina-supporters-protesting-in-bangladesh/",
       "topic": "Trending"
     },
     {
-      "n": 14,
+      "n": 12,
       "claim": "Still no evidence for viral ‘idiot’ quote attributed to Donald Trump’s mum",
       "verdict": "UNPROVEN",
       "source": "Full Fact",
@@ -119,7 +103,7 @@
       "topic": "Politics"
     },
     {
-      "n": 15,
+      "n": 13,
       "claim": "Is NOT Real Photo of Clint Eastwood Celebrating 96th Birthday with De Niro, Pacino, Hopkins, Nicholson and Ford -- Online Detectors Say It Was Made with AI",
       "verdict": "FALSE",
       "source": "Lead Stories",
@@ -127,46 +111,62 @@
       "topic": "Tech / AI"
     },
     {
-      "n": 16,
-      "claim": "Contextualizing claim California bill would give immigrants up to $2K monthly for rent",
+      "n": 14,
+      "claim": "Did Trump announce 'Office of Seafood' within USDA? Tracing the timeline",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/california-bill-immigrants-rent/",
+      "url": "https://www.snopes.com/fact-check/trump-office-of-seafood-usda/",
+      "topic": "Politics"
+    },
+    {
+      "n": 15,
+      "claim": "Why We Need To Embrace Our ‘Agency’ And Build Resilience For 2027",
+      "verdict": "FALSE",
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/24/opinion-artificial-intelligence-agency-resilience-lauren-daugherty",
+      "topic": "Trending"
+    },
+    {
+      "n": 16,
+      "claim": "Shedding light on sunscreen myths",
+      "verdict": "FALSE",
+      "source": "Science Feedback",
+      "url": "https://science.feedback.org/shedding-light-on-sunscreen-myths/",
       "topic": "Trending"
     },
     {
       "n": 17,
-      "claim": "In Touting Farm Bill, Jeffries Exaggerates How Many Were ‘On the Verge of Losing’ SNAP",
+      "claim": "Old, unrelated videos falsely viral amid speculation over Sheikh Hasina’s return to Bangladesh",
       "verdict": "FALSE",
-      "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/12/in-touting-farm-bill-jeffries-exaggerates-how-many-were-on-the-verge-of-losing-snap/",
+      "source": "Alt News",
+      "url": "https://www.altnews.in/old-unrelated-videos-falsely-viral-amid-speculation-over-sheikh-hasinas-return-to-bangladesh/",
       "topic": "Trending"
     }
   ],
   "reliable": [
     {
       "n": 1,
-      "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "headline": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-24T17:14:35+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "topic": "World",
+      "published": "2026-12-25T03:16:22+00:00"
     },
     {
       "n": 2,
-      "headline": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+      "headline": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
       "topic": "Trending",
-      "published": "2026-12-24T19:39:49+00:00"
+      "published": "2026-12-24T21:27:24+00:00"
     },
     {
       "n": 3,
-      "headline": "Eat too much during the holidays? In the NFL, you could pay the price",
+      "headline": "News Wrap: Suicide bomber kills 27 at funeral in Pakistan",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/eat-too-much-during-the-holidays-in-the-nfl-you-could-pay-the-price",
-      "topic": "Money",
-      "published": "2026-12-24T20:17:48+00:00"
+      "url": "https://www.pbs.org/newshour/show/news-wrap-suicide-bomber-kills-27-at-funeral-in-pakistan",
+      "topic": "Trending",
+      "published": "2026-12-24T23:55:22+00:00"
     },
     {
       "n": 4,
@@ -178,35 +178,35 @@
     },
     {
       "n": 5,
-      "headline": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
+      "headline": "Libya reopens Tripoli airport after 12-year closure due to conflict",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-24T18:59:00+00:00"
+      "published": "2026-12-25T00:37:00+00:00"
     },
     {
       "n": 6,
-      "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "headline": "We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "topic": "Tech / AI",
-      "published": "2026-12-24T12:52:12+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-24T20:56:02+00:00"
     },
     {
       "n": 7,
-      "headline": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "headline": "Small fixes helping cities like New York recover faster from heavy rains and floods",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-      "topic": "World",
-      "published": "2026-12-24T14:40:34+00:00"
+      "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+      "topic": "Trending",
+      "published": "2026-12-24T19:39:49+00:00"
     },
     {
       "n": 8,
-      "headline": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+      "headline": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
-      "topic": "Politics",
-      "published": "2026-12-24T19:51:30+00:00"
+      "url": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands",
+      "topic": "World",
+      "published": "2026-12-24T23:50:41+00:00"
     },
     {
       "n": 9,
@@ -218,35 +218,35 @@
     },
     {
       "n": 10,
-      "headline": "Why the AfD wants to unravel the COVID debate again",
+      "headline": "Storms spark US holiday travel chaos",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf",
-      "topic": "Health",
-      "published": "2026-12-24T16:05:00+00:00"
+      "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-24T21:31:00+00:00"
     },
     {
       "n": 11,
-      "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "headline": "Christmas Eve storms bring flight chaos and flood warnings to US",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-24T15:31:12+00:00"
+      "published": "2026-12-25T01:21:15+00:00"
     },
     {
       "n": 12,
-      "headline": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+      "headline": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
       "topic": "World",
-      "published": "2026-12-24T11:30:18+00:00"
+      "published": "2026-12-24T14:40:34+00:00"
     },
     {
       "n": 13,
-      "headline": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns",
+      "headline": "Prominent Gaza doctor detained by Israel for 2 years as health deteriorates",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
-      "topic": "Tech / AI",
-      "published": "2026-12-24T19:21:07+00:00"
+      "url": "https://www.pbs.org/newshour/show/prominent-gaza-doctor-detained-by-israel-for-2-years-as-health-deteriorates",
+      "topic": "Health",
+      "published": "2026-12-24T23:45:20+00:00"
     },
     {
       "n": 14,
@@ -258,27 +258,27 @@
     },
     {
       "n": 15,
-      "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "headline": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
-      "topic": "Tech / AI",
-      "published": "2026-12-24T15:06:00+00:00"
+      "url": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-24T18:59:00+00:00"
     },
     {
       "n": 16,
-      "headline": "Belgium's king uses Christmas message to call for end to political crisis",
+      "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-24T16:58:08+00:00"
+      "published": "2026-12-24T15:31:12+00:00"
     },
     {
       "n": 17,
-      "headline": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+      "headline": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-      "topic": "Trending",
-      "published": "2026-12-24T11:13:06+00:00"
+      "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+      "topic": "World",
+      "published": "2026-12-24T11:30:18+00:00"
     }
   ]
 }
