@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:38:13Z",
+  "generated_at": "2026-12-26T19:53:33Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -16,11 +16,11 @@
     },
     {
       "n": 2,
-      "claim": "Merck's rabies vaccine is killing dogs and cats. Here's the truth",
+      "claim": "Chick-fil-A: 8 claims, examined",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/merck-vaccine-dogs-and-cats/",
-      "topic": "Health"
+      "url": "https://www.snopes.com/collections/chick-fil-a-claims/",
+      "topic": "Trending"
     },
     {
       "n": 3,
@@ -32,11 +32,11 @@
     },
     {
       "n": 4,
-      "claim": "Pope Leo Decries Plight Of Unborn Children, Victims Of War In Christmas Message",
+      "claim": "Philadelphia Gives Google Control Over Traffic, Critics Say ‘Nothing In Life Is Free’",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/25/pope-leo-abortion-gaza-ukraine-christmas-message-urbi-orbi",
-      "topic": "World"
+      "url": "https://dailycaller.com/2026/12/26/philadelphia-google-control-traffic-green-light-artificial-intelligence",
+      "topic": "Tech / AI"
     },
     {
       "n": 5,
@@ -72,10 +72,10 @@
     },
     {
       "n": 9,
-      "claim": "Did nearly 30K Canadians die while waiting for medical care? Here's what the data shows",
+      "claim": "Is Whole Foods large investor in 'lab-made chicken' company helmed by Bill Gates?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/canada-waitlist-deaths/",
+      "url": "https://www.snopes.com/news/2026/12/23/whole-foods-gates-lab-grown-chicken/",
       "topic": "Trending"
     },
     {
@@ -88,11 +88,11 @@
     },
     {
       "n": 11,
-      "claim": "The 5 Most Memorable White House Christmas Displays In Recent History",
+      "claim": "Russia Decrees Massive Military Draft On Christmas Day",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/25/memorable-white-house-christmas-displays-recent-history-bush-clinton-trump",
-      "topic": "Trending"
+      "url": "https://dailycaller.com/2026/12/26/russia-orders-286000-conscripts-russian-citizens-second-largest-russian-military-draft-decade-christmas-day-decree",
+      "topic": "World"
     },
     {
       "n": 12,
@@ -128,11 +128,11 @@
     },
     {
       "n": 16,
-      "claim": "12 rumors about Obama that spread after he left office, fact-checked",
+      "claim": "Merck's rabies vaccine is killing dogs and cats. Here's the truth",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/collections/obama-rumors-collection/",
-      "topic": "Trending"
+      "url": "https://www.snopes.com/fact-check/merck-vaccine-dogs-and-cats/",
+      "topic": "Health"
     },
     {
       "n": 17,
@@ -146,27 +146,27 @@
   "reliable": [
     {
       "n": 1,
-      "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "headline": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
+      "topic": "Trending",
       "published": "2026-12-26T13:05:14+00:00"
     },
     {
       "n": 2,
-      "headline": "Perspective: Another year, another chat with the man in the big red suit",
+      "headline": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
-      "topic": "Trending",
-      "published": "2026-12-26T13:00:00+00:00"
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+      "topic": "World",
+      "published": "2026-12-26T17:13:16+00:00"
     },
     {
       "n": 3,
-      "headline": "Trinidad and Tobago pulls diplomats from Cuba as fears of U.S. military intervention grow",
+      "headline": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow",
-      "topic": "Trending",
-      "published": "2026-12-25T23:57:42+00:00"
+      "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
+      "topic": "World",
+      "published": "2026-12-26T19:14:07+00:00"
     },
     {
       "n": 4,
@@ -178,11 +178,11 @@
     },
     {
       "n": 5,
-      "headline": "North Korea's Kim opens ski resort in tourism drive",
+      "headline": "Nigeria: At least 20 women killed in second Christmas stampede",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-26T13:47:00+00:00"
+      "published": "2026-12-26T19:00:00+00:00"
     },
     {
       "n": 6,
@@ -190,23 +190,23 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
       "topic": "World",
-      "published": "2026-12-26T13:50:26+00:00"
+      "published": "2026-12-26T16:48:08+00:00"
     },
     {
       "n": 7,
-      "headline": "Boko Haram attack kills dozens of Chadian soldiers",
+      "headline": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+      "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
       "topic": "Trending",
-      "published": "2026-12-26T11:32:03+00:00"
+      "published": "2026-12-26T15:10:21+00:00"
     },
     {
       "n": 8,
-      "headline": "West Bank Christians celebrate Christmas amid attacks on homes and churches",
+      "headline": "Why your electric bills have gone up so much in recent years",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/west-bank-christians-celebrate-christmas-amid-attacks-on-homes-and-churches",
-      "topic": "Money",
-      "published": "2026-12-25T23:40:04+00:00"
+      "url": "https://www.pbs.org/newshour/economy/why-your-electric-bills-have-gone-up-so-much-in-recent-years",
+      "topic": "Trending",
+      "published": "2026-12-26T18:22:32+00:00"
     },
     {
       "n": 9,
@@ -218,35 +218,35 @@
     },
     {
       "n": 10,
-      "headline": "Far right in power: How Europe's parties compare to AfD",
+      "headline": "Mada Masr case puts press freedom on trial in Egypt",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-26T10:58:00+00:00"
+      "published": "2026-12-26T18:59:00+00:00"
     },
     {
       "n": 11,
-      "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
       "topic": "World",
-      "published": "2026-12-26T08:34:20+00:00"
+      "published": "2026-12-26T19:03:59+00:00"
     },
     {
       "n": 12,
-      "headline": "Ahead of 2028, Vance navigates the VP trap",
+      "headline": "Perspective: Another year, another chat with the man in the big red suit",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
       "topic": "Trending",
-      "published": "2026-12-26T10:00:00+00:00"
+      "published": "2026-12-26T13:00:00+00:00"
     },
     {
       "n": 13,
-      "headline": "Brooks and Capehart on what to expect from Congress, Trump and AI in 2027",
+      "headline": "20 women killed in second Nigeria stampede during Christmas food distribution",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-what-to-expect-from-congress-trump-and-ai-in-2027",
-      "topic": "Politics",
-      "published": "2026-12-25T23:35:53+00:00"
+      "url": "https://www.pbs.org/newshour/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution",
+      "topic": "Trending",
+      "published": "2026-12-26T17:49:14+00:00"
     },
     {
       "n": 14,
@@ -258,27 +258,27 @@
     },
     {
       "n": 15,
-      "headline": "DR Congo: Ebola outbreak death toll tops 7,000",
+      "headline": "Two women killed in Riyadh as Yemen fighting escalates",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-26T10:48:00+00:00"
+      "published": "2026-12-26T17:20:00+00:00"
     },
     {
       "n": 16,
-      "headline": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "headline": "Hezbollah protests hit airport again after Christmas pause in Beirut",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-26T12:10:29+00:00"
+      "published": "2026-12-26T18:27:47+00:00"
     },
     {
       "n": 17,
-      "headline": "How one family went from auto shop owners to environmental campaigners",
+      "headline": "Boko Haram attack kills dozens of Chadian soldiers",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
       "topic": "Trending",
-      "published": "2026-12-26T10:00:00+00:00"
+      "published": "2026-12-26T11:32:03+00:00"
     }
   ]
 }
