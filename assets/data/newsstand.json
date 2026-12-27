@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T03:59:30Z",
+  "generated_at": "2026-12-27T15:00:02Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -56,6 +56,14 @@
     },
     {
       "n": 7,
+      "claim": "Suzy Eddie Izzard is not guest editing Woman’s Hour this Christmas",
+      "verdict": "FALSE",
+      "source": "Full Fact",
+      "url": "https://fullfact.org/culture-and-society/suzy-eddie-izzard-womans-hour-false/",
+      "topic": "Trending"
+    },
+    {
+      "n": 8,
       "claim": "Lead Stories' Top Debunks Of 2026: AI, Epstein, Fake Documents, ICE And Elections",
       "verdict": "FALSE",
       "source": "Lead Stories",
@@ -63,7 +71,7 @@
       "topic": "Tech / AI"
     },
     {
-      "n": 8,
+      "n": 9,
       "claim": "Is Whole Foods large investor in 'lab-made chicken' company helmed by Bill Gates?",
       "verdict": "FALSE",
       "source": "Snopes",
@@ -71,7 +79,7 @@
       "topic": "Trending"
     },
     {
-      "n": 9,
+      "n": 10,
       "claim": "Lutnick’s ‘Wildly False’ Climate Change Video",
       "verdict": "FALSE",
       "source": "FactCheck.org",
@@ -79,7 +87,7 @@
       "topic": "Science"
     },
     {
-      "n": 10,
+      "n": 11,
       "claim": "Japan To Ramp Up Support For Continued US Military Presence By 50%",
       "verdict": "FALSE",
       "source": "Check Your Fact",
@@ -87,7 +95,7 @@
       "topic": "Trending"
     },
     {
-      "n": 11,
+      "n": 12,
       "claim": "YouTube and TikTok rarely act on climate misinformation, even when it breaks their own rules",
       "verdict": "FALSE",
       "source": "Science Feedback",
@@ -95,7 +103,7 @@
       "topic": "Science"
     },
     {
-      "n": 12,
+      "n": 13,
       "claim": "Old and unrelated video from Tamil Nadu falsely shared as Sheikh Hasina supporters protesting in Bangladesh",
       "verdict": "FALSE",
       "source": "Alt News",
@@ -103,7 +111,15 @@
       "topic": "Trending"
     },
     {
-      "n": 13,
+      "n": 14,
+      "claim": "Still no evidence for viral ‘idiot’ quote attributed to Donald Trump’s mum",
+      "verdict": "UNPROVEN",
+      "source": "Full Fact",
+      "url": "https://fullfact.org/us/no-evidence-donald-trump-mother-called-son-idiot/",
+      "topic": "Politics"
+    },
+    {
+      "n": 15,
       "claim": "Is NOT Real Photo of Clint Eastwood Celebrating 96th Birthday with De Niro, Pacino, Hopkins, Nicholson and Ford -- Online Detectors Say It Was Made with AI",
       "verdict": "FALSE",
       "source": "Lead Stories",
@@ -111,7 +127,7 @@
       "topic": "Tech / AI"
     },
     {
-      "n": 14,
+      "n": 16,
       "claim": "Merck's rabies vaccine is killing dogs and cats. Here's the truth",
       "verdict": "FALSE",
       "source": "Snopes",
@@ -119,46 +135,30 @@
       "topic": "Health"
     },
     {
-      "n": 15,
+      "n": 17,
       "claim": "In Touting Farm Bill, Jeffries Exaggerates How Many Were ‘On the Verge of Losing’ SNAP",
       "verdict": "FALSE",
       "source": "FactCheck.org",
       "url": "https://www.factcheck.org/2026/12/in-touting-farm-bill-jeffries-exaggerates-how-many-were-on-the-verge-of-losing-snap/",
-      "topic": "Trending"
-    },
-    {
-      "n": 16,
-      "claim": "UN Ambassador Mike Waltz Highlights ‘Shaky’ Cuban Regime As US Ratchets Up Military Exercises Near Communist Island",
-      "verdict": "FALSE",
-      "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/26/mike-waltz-video-highlights-shaky-cuban-regime-united-states-ratchets-up-military-exercises-near-cuba",
-      "topic": "World"
-    },
-    {
-      "n": 17,
-      "claim": "Shedding light on sunscreen myths",
-      "verdict": "FALSE",
-      "source": "Science Feedback",
-      "url": "https://science.feedback.org/shedding-light-on-sunscreen-myths/",
       "topic": "Trending"
     }
   ],
   "reliable": [
     {
       "n": 1,
-      "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "headline": "Funeral taking place for Hezbollah commander killed in Israeli strike",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2026-12-27T00:38:41+00:00"
+      "topic": "Trending",
+      "published": "2026-12-27T12:53:59+00:00"
     },
     {
       "n": 2,
-      "headline": "Nor'easter could disrupt travel as millions head home after Christmas",
+      "headline": "Israel kills Hezbollah military chief in major attack in Lebanon",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
-      "topic": "Trending",
-      "published": "2026-12-26T23:30:51+00:00"
+      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+      "topic": "World",
+      "published": "2026-12-27T14:56:47+00:00"
     },
     {
       "n": 3,
@@ -174,31 +174,31 @@
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
       "topic": "Politics",
-      "published": "2026-12-26T12:00:22+00:00"
+      "published": "2026-12-27T11:27:19+00:00"
     },
     {
       "n": 5,
-      "headline": "Cuba's president vows 'no surrender' as US tensions rise",
+      "headline": "Germany news: Police probe homophobic attack at Berlin bar",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf",
-      "topic": "Politics",
-      "published": "2026-12-27T03:43:00+00:00"
+      "url": "https://www.dw.com/en/germany-news-police-probe-homophobic-attack-at-berlin-bar/live-80300799?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-27T13:53:00+00:00"
     },
     {
       "n": 6,
-      "headline": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "headline": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-27T00:40:13+00:00"
+      "published": "2026-12-27T08:33:11+00:00"
     },
     {
       "n": 7,
-      "headline": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+      "headline": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-      "topic": "World",
-      "published": "2026-12-26T17:13:16+00:00"
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
+      "topic": "Trending",
+      "published": "2026-12-27T12:00:00+00:00"
     },
     {
       "n": 8,
@@ -218,27 +218,27 @@
     },
     {
       "n": 10,
-      "headline": "Hezbollah blocks roads to Beirut airport, flights canceled",
+      "headline": "Kashmir: Srinagar sees heaviest snowfall in decades",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/kashmir-srinagar-sees-heaviest-snowfall-in-decades/a-80300816?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-26T23:28:00+00:00"
+      "published": "2026-12-27T13:33:00+00:00"
     },
     {
       "n": 11,
-      "headline": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-26T13:05:14+00:00"
+      "published": "2026-12-27T09:13:58+00:00"
     },
     {
       "n": 12,
-      "headline": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
+      "headline": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+      "url": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
       "topic": "Trending",
-      "published": "2026-12-26T15:10:21+00:00"
+      "published": "2026-12-27T10:01:00+00:00"
     },
     {
       "n": 13,
@@ -258,27 +258,27 @@
     },
     {
       "n": 15,
-      "headline": "Germany deports Syrian mother, child stuck at Munich Airport for weeks",
+      "headline": "Israel hits east Lebanon after strike kills Hezbollah leader",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/germany-deports-syrian-mother-child-stuck-at-munich-airport-for-weeks/a-80298655?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-26T20:30:00+00:00"
+      "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
+      "topic": "World",
+      "published": "2026-12-27T10:53:00+00:00"
     },
     {
       "n": 16,
-      "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "headline": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2026-12-26T16:48:08+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-27T12:01:12+00:00"
     },
     {
       "n": 17,
-      "headline": "Perspective: Another year, another chat with the man in the big red suit",
+      "headline": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
-      "topic": "Trending",
-      "published": "2026-12-26T13:00:00+00:00"
+      "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
+      "topic": "Health",
+      "published": "2026-12-27T10:00:00+00:00"
     }
   ]
 }
