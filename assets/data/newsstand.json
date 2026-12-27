@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:00:02Z",
+  "generated_at": "2026-12-27T20:18:36Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -16,11 +16,11 @@
     },
     {
       "n": 2,
-      "claim": "Chick-fil-A: 8 claims, examined",
+      "claim": "20 rumors about the Trump administration we investigated in 2026",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/collections/chick-fil-a-claims/",
-      "topic": "Trending"
+      "url": "https://www.snopes.com/collections/trump-administration-rumors-2026/",
+      "topic": "Politics"
     },
     {
       "n": 3,
@@ -32,11 +32,11 @@
     },
     {
       "n": 4,
-      "claim": "Philadelphia Gives Google Control Over Traffic, Critics Say ‘Nothing In Life Is Free’",
+      "claim": "‘We Probably Got What We Deserved’: Sen Joni Ernst Credits Republicans’ Failure To Fulfill Economic Promises For Flipping Iowa Blue",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/26/philadelphia-google-control-traffic-green-light-artificial-intelligence",
-      "topic": "Tech / AI"
+      "url": "https://dailycaller.com/2026/12/27/joni-ernst-credits-republican-2026-midterm-elections-losses-flip-iowa-broken-economic-promises-cnn-state-union-dana-bash",
+      "topic": "Trending"
     },
     {
       "n": 5,
@@ -72,10 +72,10 @@
     },
     {
       "n": 9,
-      "claim": "Is Whole Foods large investor in 'lab-made chicken' company helmed by Bill Gates?",
+      "claim": "Chick-fil-A: 8 claims, examined",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/news/2026/12/23/whole-foods-gates-lab-grown-chicken/",
+      "url": "https://www.snopes.com/collections/chick-fil-a-claims/",
       "topic": "Trending"
     },
     {
@@ -88,11 +88,11 @@
     },
     {
       "n": 11,
-      "claim": "Japan To Ramp Up Support For Continued US Military Presence By 50%",
+      "claim": "Caribbean Nation Seizes Thousands Of Gallons Of Diesel Headed To Cuba As Trump Steps Up International Pressure",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/26/japan-increase-financial-support-united-states-military-presence",
-      "topic": "Trending"
+      "url": "https://dailycaller.com/2026/12/27/dominican-republic-seize-large-diesel-shipment-with-american-help-military-invasion-rumors",
+      "topic": "Politics"
     },
     {
       "n": 12,
@@ -128,11 +128,11 @@
     },
     {
       "n": 16,
-      "claim": "Merck's rabies vaccine is killing dogs and cats. Here's the truth",
+      "claim": "Is Whole Foods large investor in 'lab-made chicken' company helmed by Bill Gates?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/merck-vaccine-dogs-and-cats/",
-      "topic": "Health"
+      "url": "https://www.snopes.com/news/2026/12/23/whole-foods-gates-lab-grown-chicken/",
+      "topic": "Trending"
     },
     {
       "n": 17,
@@ -146,14 +146,54 @@
   "reliable": [
     {
       "n": 1,
-      "headline": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "headline": "Funeral held for Hezbollah commander killed in Israeli strike",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-27T12:53:59+00:00"
+      "published": "2026-12-27T17:51:10+00:00"
     },
     {
       "n": 2,
+      "headline": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+      "topic": "Trending",
+      "published": "2026-12-27T19:07:38+00:00"
+    },
+    {
+      "n": 3,
+      "headline": "Trump targets Somali remittances in new national security move",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move",
+      "topic": "Politics",
+      "published": "2026-12-27T20:01:16+00:00"
+    },
+    {
+      "n": 4,
+      "headline": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+      "topic": "Trending",
+      "published": "2026-12-27T16:48:23+00:00"
+    },
+    {
+      "n": 5,
+      "headline": "Are plastic-free coffee pods better for the planet or just marketing?",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/are-plastic-free-coffee-pods-better-for-the-planet-or-just-marketing/a-79983624?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-27T19:25:00+00:00"
+    },
+    {
+      "n": 6,
+      "headline": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "topic": "Politics",
+      "published": "2026-12-27T20:01:39+00:00"
+    },
+    {
+      "n": 7,
       "headline": "Israel kills Hezbollah military chief in major attack in Lebanon",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
@@ -161,15 +201,15 @@
       "published": "2026-12-27T14:56:47+00:00"
     },
     {
-      "n": 3,
-      "headline": "Kwanzaa marks 60 years as Detroit, New York and other cities host public celebrations",
+      "n": 8,
+      "headline": "Eisenkot vows a 'firm hand' after violent anti-government protests, and other Middle East news",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/kwanzaa-marks-60-years-as-detroit-new-york-and-other-cities-host-public-celebrations",
+      "url": "https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news",
       "topic": "Trending",
-      "published": "2026-12-26T22:35:30+00:00"
+      "published": "2026-12-27T19:29:30+00:00"
     },
     {
-      "n": 4,
+      "n": 9,
       "headline": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
@@ -177,15 +217,15 @@
       "published": "2026-12-27T11:27:19+00:00"
     },
     {
-      "n": 5,
-      "headline": "Germany news: Police probe homophobic attack at Berlin bar",
+      "n": 10,
+      "headline": "Serbia: Voting wraps up as country awaits new president",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/germany-news-police-probe-homophobic-attack-at-berlin-bar/live-80300799?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-27T13:53:00+00:00"
+      "url": "https://www.dw.com/en/serbia-voting-wraps-up-as-country-awaits-new-president/a-80299723?maca=en-rss-en-all-1573-rdf",
+      "topic": "Politics",
+      "published": "2026-12-27T19:13:00+00:00"
     },
     {
-      "n": 6,
+      "n": 11,
       "headline": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
@@ -193,7 +233,7 @@
       "published": "2026-12-27T08:33:11+00:00"
     },
     {
-      "n": 7,
+      "n": 12,
       "headline": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
@@ -201,15 +241,7 @@
       "published": "2026-12-27T12:00:00+00:00"
     },
     {
-      "n": 8,
-      "headline": "In recent immigration surge, AP data shows dramatic shift of more women and kids",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/in-recent-immigration-surge-ap-data-shows-dramatic-shift-of-more-women-and-kids",
-      "topic": "Trending",
-      "published": "2026-12-26T22:10:08+00:00"
-    },
-    {
-      "n": 9,
+      "n": 13,
       "headline": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
@@ -217,23 +249,23 @@
       "published": "2026-12-26T07:15:27+00:00"
     },
     {
-      "n": 10,
-      "headline": "Kashmir: Srinagar sees heaviest snowfall in decades",
+      "n": 14,
+      "headline": "Ukraine strikes Russia with domestic ballistic missiles for first time",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/kashmir-srinagar-sees-heaviest-snowfall-in-decades/a-80300816?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-27T13:33:00+00:00"
+      "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
+      "topic": "World",
+      "published": "2026-12-27T17:38:00+00:00"
     },
     {
-      "n": 11,
-      "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "n": 15,
+      "headline": "El Niño-linked heatwave in Bolivia kills 13, president says",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-27T09:13:58+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "topic": "Politics",
+      "published": "2026-12-27T13:34:38+00:00"
     },
     {
-      "n": 12,
+      "n": 16,
       "headline": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
@@ -241,44 +273,12 @@
       "published": "2026-12-27T10:01:00+00:00"
     },
     {
-      "n": 13,
-      "headline": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
-      "topic": "World",
-      "published": "2026-12-26T21:09:18+00:00"
-    },
-    {
-      "n": 14,
-      "headline": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-      "topic": "Politics",
-      "published": "2026-12-23T20:55:41+00:00"
-    },
-    {
-      "n": 15,
-      "headline": "Israel hits east Lebanon after strike kills Hezbollah leader",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
-      "topic": "World",
-      "published": "2026-12-27T10:53:00+00:00"
-    },
-    {
-      "n": 16,
-      "headline": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-27T12:01:12+00:00"
-    },
-    {
       "n": 17,
-      "headline": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
-      "topic": "Health",
-      "published": "2026-12-27T10:00:00+00:00"
+      "headline": "Powerful nor'easter poised to strike 14-state region to start year's final week",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week",
+      "topic": "Trending",
+      "published": "2026-12-27T18:20:57+00:00"
     }
   ]
 }
