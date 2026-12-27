@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:53:33Z",
+  "generated_at": "2026-12-27T03:59:30Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -56,14 +56,6 @@
     },
     {
       "n": 7,
-      "claim": "Suzy Eddie Izzard is not guest editing Woman’s Hour this Christmas",
-      "verdict": "FALSE",
-      "source": "Full Fact",
-      "url": "https://fullfact.org/culture-and-society/suzy-eddie-izzard-womans-hour-false/",
-      "topic": "Trending"
-    },
-    {
-      "n": 8,
       "claim": "Lead Stories' Top Debunks Of 2026: AI, Epstein, Fake Documents, ICE And Elections",
       "verdict": "FALSE",
       "source": "Lead Stories",
@@ -71,7 +63,7 @@
       "topic": "Tech / AI"
     },
     {
-      "n": 9,
+      "n": 8,
       "claim": "Is Whole Foods large investor in 'lab-made chicken' company helmed by Bill Gates?",
       "verdict": "FALSE",
       "source": "Snopes",
@@ -79,7 +71,7 @@
       "topic": "Trending"
     },
     {
-      "n": 10,
+      "n": 9,
       "claim": "Lutnick’s ‘Wildly False’ Climate Change Video",
       "verdict": "FALSE",
       "source": "FactCheck.org",
@@ -87,15 +79,15 @@
       "topic": "Science"
     },
     {
-      "n": 11,
-      "claim": "Russia Decrees Massive Military Draft On Christmas Day",
+      "n": 10,
+      "claim": "Japan To Ramp Up Support For Continued US Military Presence By 50%",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/26/russia-orders-286000-conscripts-russian-citizens-second-largest-russian-military-draft-decade-christmas-day-decree",
-      "topic": "World"
+      "url": "https://dailycaller.com/2026/12/26/japan-increase-financial-support-united-states-military-presence",
+      "topic": "Trending"
     },
     {
-      "n": 12,
+      "n": 11,
       "claim": "YouTube and TikTok rarely act on climate misinformation, even when it breaks their own rules",
       "verdict": "FALSE",
       "source": "Science Feedback",
@@ -103,7 +95,7 @@
       "topic": "Science"
     },
     {
-      "n": 13,
+      "n": 12,
       "claim": "Old and unrelated video from Tamil Nadu falsely shared as Sheikh Hasina supporters protesting in Bangladesh",
       "verdict": "FALSE",
       "source": "Alt News",
@@ -111,15 +103,7 @@
       "topic": "Trending"
     },
     {
-      "n": 14,
-      "claim": "Still no evidence for viral ‘idiot’ quote attributed to Donald Trump’s mum",
-      "verdict": "UNPROVEN",
-      "source": "Full Fact",
-      "url": "https://fullfact.org/us/no-evidence-donald-trump-mother-called-son-idiot/",
-      "topic": "Politics"
-    },
-    {
-      "n": 15,
+      "n": 13,
       "claim": "Is NOT Real Photo of Clint Eastwood Celebrating 96th Birthday with De Niro, Pacino, Hopkins, Nicholson and Ford -- Online Detectors Say It Was Made with AI",
       "verdict": "FALSE",
       "source": "Lead Stories",
@@ -127,7 +111,7 @@
       "topic": "Tech / AI"
     },
     {
-      "n": 16,
+      "n": 14,
       "claim": "Merck's rabies vaccine is killing dogs and cats. Here's the truth",
       "verdict": "FALSE",
       "source": "Snopes",
@@ -135,38 +119,54 @@
       "topic": "Health"
     },
     {
-      "n": 17,
+      "n": 15,
       "claim": "In Touting Farm Bill, Jeffries Exaggerates How Many Were ‘On the Verge of Losing’ SNAP",
       "verdict": "FALSE",
       "source": "FactCheck.org",
       "url": "https://www.factcheck.org/2026/12/in-touting-farm-bill-jeffries-exaggerates-how-many-were-on-the-verge-of-losing-snap/",
+      "topic": "Trending"
+    },
+    {
+      "n": 16,
+      "claim": "UN Ambassador Mike Waltz Highlights ‘Shaky’ Cuban Regime As US Ratchets Up Military Exercises Near Communist Island",
+      "verdict": "FALSE",
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/26/mike-waltz-video-highlights-shaky-cuban-regime-united-states-ratchets-up-military-exercises-near-cuba",
+      "topic": "World"
+    },
+    {
+      "n": 17,
+      "claim": "Shedding light on sunscreen myths",
+      "verdict": "FALSE",
+      "source": "Science Feedback",
+      "url": "https://science.feedback.org/shedding-light-on-sunscreen-myths/",
       "topic": "Trending"
     }
   ],
   "reliable": [
     {
       "n": 1,
-      "headline": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-26T13:05:14+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "topic": "World",
+      "published": "2026-12-27T00:38:41+00:00"
     },
     {
       "n": 2,
-      "headline": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+      "headline": "Nor'easter could disrupt travel as millions head home after Christmas",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-      "topic": "World",
-      "published": "2026-12-26T17:13:16+00:00"
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+      "topic": "Trending",
+      "published": "2026-12-26T23:30:51+00:00"
     },
     {
       "n": 3,
-      "headline": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+      "headline": "Kwanzaa marks 60 years as Detroit, New York and other cities host public celebrations",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
-      "topic": "World",
-      "published": "2026-12-26T19:14:07+00:00"
+      "url": "https://www.pbs.org/newshour/nation/kwanzaa-marks-60-years-as-detroit-new-york-and-other-cities-host-public-celebrations",
+      "topic": "Trending",
+      "published": "2026-12-26T22:35:30+00:00"
     },
     {
       "n": 4,
@@ -178,35 +178,35 @@
     },
     {
       "n": 5,
-      "headline": "Nigeria: At least 20 women killed in second Christmas stampede",
+      "headline": "Cuba's president vows 'no surrender' as US tensions rise",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-26T19:00:00+00:00"
+      "url": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf",
+      "topic": "Politics",
+      "published": "2026-12-27T03:43:00+00:00"
     },
     {
       "n": 6,
-      "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "headline": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2026-12-26T16:48:08+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-27T00:40:13+00:00"
     },
     {
       "n": 7,
-      "headline": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
+      "headline": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
-      "topic": "Trending",
-      "published": "2026-12-26T15:10:21+00:00"
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+      "topic": "World",
+      "published": "2026-12-26T17:13:16+00:00"
     },
     {
       "n": 8,
-      "headline": "Why your electric bills have gone up so much in recent years",
+      "headline": "In recent immigration surge, AP data shows dramatic shift of more women and kids",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/economy/why-your-electric-bills-have-gone-up-so-much-in-recent-years",
+      "url": "https://www.pbs.org/newshour/nation/in-recent-immigration-surge-ap-data-shows-dramatic-shift-of-more-women-and-kids",
       "topic": "Trending",
-      "published": "2026-12-26T18:22:32+00:00"
+      "published": "2026-12-26T22:10:08+00:00"
     },
     {
       "n": 9,
@@ -218,35 +218,35 @@
     },
     {
       "n": 10,
-      "headline": "Mada Masr case puts press freedom on trial in Egypt",
+      "headline": "Hezbollah blocks roads to Beirut airport, flights canceled",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-26T18:59:00+00:00"
+      "published": "2026-12-26T23:28:00+00:00"
     },
     {
       "n": 11,
-      "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "headline": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2026-12-26T19:03:59+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-26T13:05:14+00:00"
     },
     {
       "n": 12,
-      "headline": "Perspective: Another year, another chat with the man in the big red suit",
+      "headline": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
+      "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
       "topic": "Trending",
-      "published": "2026-12-26T13:00:00+00:00"
+      "published": "2026-12-26T15:10:21+00:00"
     },
     {
       "n": 13,
-      "headline": "20 women killed in second Nigeria stampede during Christmas food distribution",
+      "headline": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution",
-      "topic": "Trending",
-      "published": "2026-12-26T17:49:14+00:00"
+      "url": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
+      "topic": "World",
+      "published": "2026-12-26T21:09:18+00:00"
     },
     {
       "n": 14,
@@ -258,27 +258,27 @@
     },
     {
       "n": 15,
-      "headline": "Two women killed in Riyadh as Yemen fighting escalates",
+      "headline": "Germany deports Syrian mother, child stuck at Munich Airport for weeks",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/germany-deports-syrian-mother-child-stuck-at-munich-airport-for-weeks/a-80298655?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-26T17:20:00+00:00"
+      "published": "2026-12-26T20:30:00+00:00"
     },
     {
       "n": 16,
-      "headline": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-26T18:27:47+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "topic": "World",
+      "published": "2026-12-26T16:48:08+00:00"
     },
     {
       "n": 17,
-      "headline": "Boko Haram attack kills dozens of Chadian soldiers",
+      "headline": "Perspective: Another year, another chat with the man in the big red suit",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
       "topic": "Trending",
-      "published": "2026-12-26T11:32:03+00:00"
+      "published": "2026-12-26T13:00:00+00:00"
     }
   ]
 }
