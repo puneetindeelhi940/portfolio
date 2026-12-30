@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:44:17Z",
+  "generated_at": "2026-12-30T21:46:12Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -8,30 +8,38 @@
   "popular": [
     {
       "n": 1,
-      "claim": "Virginia Giuffre Did NOT Say She Saw Barack Obama Abusing 'Young Boys' at Jeffrey Epstein's Island",
+      "claim": "FAKE Video Shows Jane Fonda Saying She Is 'Truly Ashamed Of America' -- Post Labeled It AI-Generated",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-virginia-giuffre-did-not-say-she-saw-barack-obama-abusing-young-boys-at-jeffrey-epsteins-island.html",
-      "topic": "Trending"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-jane-fonda-did-not-say-she-is-truly-ashamed-of-america.html",
+      "topic": "Tech / AI"
     },
     {
       "n": 2,
-      "claim": "Did Trump need congressional approval for Cuba strikes? What the law says",
+      "claim": "Did Cuban shipyard struck by US make fuel-saving stoves? What we know",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/news/2026/12/29/trump-congress-approval-cuba-strikes/",
-      "topic": "Politics"
+      "url": "https://www.snopes.com/news/2026/12/30/cuba-shipyard-strikes-stoves/",
+      "topic": "Trending"
     },
     {
       "n": 3,
-      "claim": "REPORT: Intel Assessment Of Cuban Drone Threat Came From Israel",
+      "claim": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
       "verdict": "FALSE",
-      "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/29/intel-assessment-cuban-drone-threat-israel-donald-trump",
-      "topic": "World"
+      "source": "FactCheck.org",
+      "url": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/",
+      "topic": "Politics"
     },
     {
       "n": 4,
+      "claim": "EXCLUSIVE: Daily Caller News Foundation Reporter Detained By Israeli Authorities",
+      "verdict": "FALSE",
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/30/dcnf-reporter-detained-israel-ben-gurion-airport",
+      "topic": "Trending"
+    },
+    {
+      "n": 5,
       "claim": "The reality of solar geoengineering: science against the conspiracy theories",
       "verdict": "FALSE",
       "source": "Science Feedback",
@@ -39,7 +47,7 @@
       "topic": "Science"
     },
     {
-      "n": 5,
+      "n": 6,
       "claim": "Media ran AI generated video as first/exclusive visuals of Sheikh Hasina at Kolkata airport",
       "verdict": "FALSE",
       "source": "Alt News",
@@ -47,7 +55,7 @@
       "topic": "Tech / AI"
     },
     {
-      "n": 6,
+      "n": 7,
       "claim": "Suzy Eddie Izzard is not guest editing Woman’s Hour this Christmas",
       "verdict": "FALSE",
       "source": "Full Fact",
@@ -55,31 +63,39 @@
       "topic": "Trending"
     },
     {
-      "n": 7,
-      "claim": "U.S. Marine Corps Whistleblower William Santiago Did NOT Report Shooting at Guantanamo Bay, Cuba in December 2026 -- 'A Few Good Men' Plot",
+      "n": 8,
+      "claim": "Trump Did NOT Post On Truth Social That 'Governor Carney' Should 'Worry Less About Cuba's Sovereignty' -- It Came From Comedy Account",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-us-marine-corps-whistleblower-william-santiago-did-not-report-shooting-at-guantanamo-bay-cuba-in-december-2026-a-few-good-men-plot.html",
-      "topic": "Trending"
-    },
-    {
-      "n": 8,
-      "claim": "Digging into Trump admin's ties to Cuban cobalt mining after US strikes",
-      "verdict": "FALSE",
-      "source": "Snopes",
-      "url": "https://www.snopes.com/news/2026/12/29/cuba-strikes-trump-cobalt/",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-trump-did-not-post-on-truth-social-saying-governor-carney-should-worry-less-about-cubas-sovereignty-and-more-about-his-own-country.html",
       "topic": "Politics"
     },
     {
       "n": 9,
-      "claim": "DUKE: The LA Times Did Trump A Favor And Republicans Got Mad",
+      "claim": "Did Obama drop more than 26K bombs without approval from Congress?",
       "verdict": "FALSE",
-      "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/30/duke-los-angeles-times-republican-reaction-trump-border-crackdown-human-smuggling-coyotes",
+      "source": "Snopes",
+      "url": "https://www.snopes.com/news/2026/12/30/obama-bombs-congressional-approval/",
       "topic": "Politics"
     },
     {
       "n": 10,
+      "claim": "Trump Twists Shared Cost of American Military in South Korea",
+      "verdict": "FALSE",
+      "source": "FactCheck.org",
+      "url": "https://www.factcheck.org/2026/12/trump-twists-shared-cost-of-american-military-in-south-korea/",
+      "topic": "Politics"
+    },
+    {
+      "n": 11,
+      "claim": "Shocking Study Reveals Who Is Really Behind The UK’s Rape Crisis",
+      "verdict": "FALSE",
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/30/shocking-study-uk-rape-crisis-migrant",
+      "topic": "Science"
+    },
+    {
+      "n": 12,
       "claim": "YouTube and TikTok rarely act on climate misinformation, even when it breaks their own rules",
       "verdict": "FALSE",
       "source": "Science Feedback",
@@ -87,7 +103,7 @@
       "topic": "Science"
     },
     {
-      "n": 11,
+      "n": 13,
       "claim": "The curious case of 17 EPICs of Vikas Yadav: Why UP CEO’s explanation does not add up",
       "verdict": "FALSE",
       "source": "Alt News",
@@ -95,7 +111,7 @@
       "topic": "Trending"
     },
     {
-      "n": 12,
+      "n": 14,
       "claim": "Still no evidence for viral ‘idiot’ quote attributed to Donald Trump’s mum",
       "verdict": "UNPROVEN",
       "source": "Full Fact",
@@ -103,70 +119,54 @@
       "topic": "Politics"
     },
     {
-      "n": 13,
-      "claim": "Email from irs@service.govdelivery.com Is REAL IRS Address -- Not a 'Trump Accounts' Scam",
+      "n": 15,
+      "claim": "FAKE Video Shows Drenched Russian-Speaking Man Filming Storm With Fireballs And Surging Ocean -- It Is AI-Generated",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-email-from-irsservicegovdeliverycom-is-real-irs-address-not-a-trump-accounts-scam.html",
-      "topic": "Politics"
-    },
-    {
-      "n": 14,
-      "claim": "Is Hakeem Jeffries under investigation for warning Cuban leaders of US strikes?",
-      "verdict": "FALSE",
-      "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/hakeem-jeffries-warn-cuba-strikes/",
-      "topic": "Trending"
-    },
-    {
-      "n": 15,
-      "claim": "Rubio Trying To Pull Off The Soft Coup Way Too Soon",
-      "verdict": "FALSE",
-      "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/29/marco-rubio-trump-cuba-bombing-regime-change-2028-presidential-primary",
-      "topic": "Trending"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-apocalyptic-video-shows-drenched-russian-filming-storm-of-fireballs-and-srashing-waves.html",
+      "topic": "Tech / AI"
     },
     {
       "n": 16,
-      "claim": "Shedding light on sunscreen myths",
+      "claim": "Did JK Rowling joke about running over transgender people in the street?",
       "verdict": "FALSE",
-      "source": "Science Feedback",
-      "url": "https://science.feedback.org/shedding-light-on-sunscreen-myths/",
+      "source": "Snopes",
+      "url": "https://www.snopes.com/fact-check/jk-rowling-run-over-transgender/",
       "topic": "Trending"
     },
     {
       "n": 17,
-      "claim": "Hasina return bid: Old video of garment workers’ strike falsely viral",
+      "claim": "Lutnick’s ‘Wildly False’ Climate Change Video",
       "verdict": "FALSE",
-      "source": "Alt News",
-      "url": "https://www.altnews.in/hasina-return-bid-old-video-of-garment-workers-strike-falsely-viral/",
-      "topic": "Trending"
+      "source": "FactCheck.org",
+      "url": "https://www.factcheck.org/2026/12/lutnicks-wildly-false-climate-change-video/",
+      "topic": "Science"
     }
   ],
   "reliable": [
     {
       "n": 1,
-      "headline": "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "topic": "Politics",
-      "published": "2026-12-30T07:34:28+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "topic": "World",
+      "published": "2026-12-30T21:03:27+00:00"
     },
     {
       "n": 2,
-      "headline": "27 ways to change your life in 2027",
+      "headline": "California will ring in the New Year with heavy rain and snow",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
       "topic": "Trending",
-      "published": "2026-12-30T15:18:47+00:00"
+      "published": "2026-12-30T19:57:31+00:00"
     },
     {
       "n": 3,
-      "headline": "At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba",
+      "headline": "Democrats' promises to get tough on data centers face a big test in booming Texas",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/at-miamis-our-lady-of-charity-shrine-cheers-for-u-s-strikes-mix-with-fears-for-relatives-in-cuba",
+      "url": "https://www.pbs.org/newshour/politics/democrats-promises-to-get-tough-on-data-centers-face-a-big-test-in-booming-texas",
       "topic": "Trending",
-      "published": "2026-12-30T15:19:11+00:00"
+      "published": "2026-12-30T21:33:50+00:00"
     },
     {
       "n": 4,
@@ -178,35 +178,35 @@
     },
     {
       "n": 5,
-      "headline": "Can AI replace India's traditional astrologers?",
+      "headline": "How the quest for immortality gave us fireworks",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/can-ai-replace-india-s-traditional-astrologers/a-80321191?maca=en-rss-en-all-1573-rdf",
-      "topic": "Tech / AI",
-      "published": "2026-12-30T15:14:00+00:00"
+      "url": "https://www.dw.com/en/how-the-quest-for-immortality-gave-us-fireworks/a-80260753?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-30T20:24:00+00:00"
     },
     {
       "n": 6,
-      "headline": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "headline": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-29T21:34:32+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "topic": "Politics",
+      "published": "2026-12-30T16:12:12+00:00"
     },
     {
       "n": 7,
-      "headline": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+      "headline": "Greetings from Iraq's central marshes, where water is returning after drought",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
-      "topic": "Politics",
-      "published": "2026-12-30T12:46:19+00:00"
+      "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+      "topic": "Trending",
+      "published": "2026-12-30T17:31:40+00:00"
     },
     {
       "n": 8,
-      "headline": "Elizabeth Holmes' new court fight rests on 'repackaged' failed arguments, prosecutor says",
+      "headline": "Social media ban for children under 15 goes into effect in Greece on New Year's Day",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/elizabeth-holmes-new-court-fight-rests-on-repackaged-failed-arguments-prosecutor-says",
+      "url": "https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day",
       "topic": "Trending",
-      "published": "2026-12-30T15:00:56+00:00"
+      "published": "2026-12-30T20:48:30+00:00"
     },
     {
       "n": 9,
@@ -218,35 +218,35 @@
     },
     {
       "n": 10,
-      "headline": "Trump has 'strong feeling' Putin wants to end war in Ukraine",
+      "headline": "Israel strikes northern Lebanon over alleged Hezbollah weapons",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708?maca=en-rss-en-all-1573-rdf",
-      "topic": "Politics",
-      "published": "2026-12-30T14:33:00+00:00"
+      "url": "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-all-1573-rdf",
+      "topic": "World",
+      "published": "2026-12-30T20:22:00+00:00"
     },
     {
       "n": 11,
-      "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "headline": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2026-12-30T13:14:06+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "topic": "Politics",
+      "published": "2026-12-30T18:49:24+00:00"
     },
     {
       "n": 12,
-      "headline": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+      "headline": "Hacker steals Google's powerful AI code, feds search for attacker",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
-      "topic": "Politics",
-      "published": "2026-12-30T12:19:32+00:00"
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+      "topic": "Tech / AI",
+      "published": "2026-12-30T17:16:54+00:00"
     },
     {
       "n": 13,
-      "headline": "WATCH LIVE: Lindsay Clancy returns to court as judge considers livestream ban for March retrial",
+      "headline": "South Asians to take elected offices across the U.S. in the new year, a first in some states",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/watch-live-lindsay-clancy-returns-to-court-as-judge-considers-livestream-ban-for-march-retrial",
+      "url": "https://www.pbs.org/newshour/politics/south-asians-to-take-elected-offices-across-the-u-s-in-the-new-year-a-first-in-some-states",
       "topic": "Trending",
-      "published": "2026-12-30T14:47:07+00:00"
+      "published": "2026-12-30T20:33:39+00:00"
     },
     {
       "n": 14,
@@ -258,11 +258,11 @@
     },
     {
       "n": 15,
-      "headline": "Russia and Ukraine POW exchange underway in Belarus",
+      "headline": "Snap faces multimillion-dollar payout over youth addiction claims",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/russia-and-ukraine-pow-exchange-underway-in-belarus/a-80320855?maca=en-rss-en-all-1573-rdf",
-      "topic": "World",
-      "published": "2026-12-30T14:22:00+00:00"
+      "url": "https://www.dw.com/en/snap-faces-multimillion-dollar-payout-over-youth-addiction-claims/a-80323137?maca=en-rss-en-all-1573-rdf",
+      "topic": "Money",
+      "published": "2026-12-30T19:50:00+00:00"
     },
     {
       "n": 16,
@@ -270,15 +270,15 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-30T15:10:12+00:00"
+      "published": "2026-12-30T16:27:31+00:00"
     },
     {
       "n": 17,
-      "headline": "In 2026, filmmaking turned to the artifice of storytelling",
+      "headline": "27 ways to change your life in 2027",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027",
       "topic": "Trending",
-      "published": "2026-12-30T12:00:00+00:00"
+      "published": "2026-12-30T15:18:47+00:00"
     }
   ]
 }
