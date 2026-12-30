@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:10:21Z",
+  "generated_at": "2026-12-30T04:44:05Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -8,38 +8,30 @@
   "popular": [
     {
       "n": 1,
-      "claim": "FAKE Video Shows Prince Harry Arguing At Buckingham Palace On Christmas -- Video Is AI-Generated",
+      "claim": "Virginia Giuffre Did NOT Say She Saw Barack Obama Abusing 'Young Boys' at Jeffrey Epstein's Island",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-of-prince-harry-arguing-at-buckingham-palace-christmas-ai.html",
-      "topic": "Tech / AI"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-virginia-giuffre-did-not-say-she-saw-barack-obama-abusing-young-boys-at-jeffrey-epsteins-island.html",
+      "topic": "Trending"
     },
     {
       "n": 2,
-      "claim": "Digging into Trump admin's ties to Cuban cobalt mining after US strikes",
+      "claim": "Did Trump need congressional approval for Cuba strikes? What the law says",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/news/2026/12/29/cuba-strikes-trump-cobalt/",
+      "url": "https://www.snopes.com/news/2026/12/29/trump-congress-approval-cuba-strikes/",
       "topic": "Politics"
     },
     {
       "n": 3,
-      "claim": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
-      "verdict": "FALSE",
-      "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/",
-      "topic": "Politics"
-    },
-    {
-      "n": 4,
-      "claim": "The Winter White House Of War",
+      "claim": "REPORT: Intel Assessment Of Cuban Drone Threat Came From Israel",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/28/mar-a-lago-winter-white-house-trump-military-strikes",
+      "url": "https://dailycaller.com/2026/12/29/intel-assessment-cuban-drone-threat-israel-donald-trump",
       "topic": "World"
     },
     {
-      "n": 5,
+      "n": 4,
       "claim": "The reality of solar geoengineering: science against the conspiracy theories",
       "verdict": "FALSE",
       "source": "Science Feedback",
@@ -47,7 +39,7 @@
       "topic": "Science"
     },
     {
-      "n": 6,
+      "n": 5,
       "claim": "The curious case of 17 EPICs of Vikas Yadav: Why UP CEO’s explanation does not add up",
       "verdict": "FALSE",
       "source": "Alt News",
@@ -55,7 +47,7 @@
       "topic": "Trending"
     },
     {
-      "n": 7,
+      "n": 6,
       "claim": "Suzy Eddie Izzard is not guest editing Woman’s Hour this Christmas",
       "verdict": "FALSE",
       "source": "Full Fact",
@@ -63,39 +55,31 @@
       "topic": "Trending"
     },
     {
-      "n": 8,
-      "claim": "FAKE Video Of Brigitte Macron Attacked By Komodo Dragon Is AI-Generated",
+      "n": 7,
+      "claim": "U.S. Marine Corps Whistleblower William Santiago Did NOT Report Shooting at Guantanamo Bay, Cuba in December 2026 -- 'A Few Good Men' Plot",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-fake-video-brigitte-macron-attacked-komodo-dragon-ai-generated.html",
-      "topic": "Tech / AI"
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-us-marine-corps-whistleblower-william-santiago-did-not-report-shooting-at-guantanamo-bay-cuba-in-december-2026-a-few-good-men-plot.html",
+      "topic": "Trending"
+    },
+    {
+      "n": 8,
+      "claim": "Digging into Trump admin's ties to Cuban cobalt mining after US strikes",
+      "verdict": "FALSE",
+      "source": "Snopes",
+      "url": "https://www.snopes.com/news/2026/12/29/cuba-strikes-trump-cobalt/",
+      "topic": "Politics"
     },
     {
       "n": 9,
-      "claim": "25 fact checks about the Trump family",
+      "claim": "AI Boom Did Heavy Lifting In What Was Otherwise Rough Year For Construction Jobs",
       "verdict": "FALSE",
-      "source": "Snopes",
-      "url": "https://www.snopes.com/collections/trump-family/",
-      "topic": "Politics"
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/29/ai-boom-props-up-construction-hiring-as-homebuilding-sheds-jobs",
+      "topic": "Tech / AI"
     },
     {
       "n": 10,
-      "claim": "Trump Twists Shared Cost of American Military in South Korea",
-      "verdict": "FALSE",
-      "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/12/trump-twists-shared-cost-of-american-military-in-south-korea/",
-      "topic": "Politics"
-    },
-    {
-      "n": 11,
-      "claim": "Trump Cited ‘Unbelievably Sophisticated’ Cuban Weapons To Justify Strikes — Experts Say They’re ‘Crude’ And ‘Limited’",
-      "verdict": "FALSE",
-      "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/28/donald-trump-drone-cuba-weapons-strike-suat-cubukcu-bill-edwards",
-      "topic": "Politics"
-    },
-    {
-      "n": 12,
       "claim": "YouTube and TikTok rarely act on climate misinformation, even when it breaks their own rules",
       "verdict": "FALSE",
       "source": "Science Feedback",
@@ -103,7 +87,7 @@
       "topic": "Science"
     },
     {
-      "n": 13,
+      "n": 11,
       "claim": "Hasina return bid: Old video of garment workers’ strike falsely viral",
       "verdict": "FALSE",
       "source": "Alt News",
@@ -111,7 +95,7 @@
       "topic": "Trending"
     },
     {
-      "n": 14,
+      "n": 12,
       "claim": "Still no evidence for viral ‘idiot’ quote attributed to Donald Trump’s mum",
       "verdict": "UNPROVEN",
       "source": "Full Fact",
@@ -119,54 +103,70 @@
       "topic": "Politics"
     },
     {
-      "n": 15,
-      "claim": "US Special Forces Did NOT Arrest Cuba's President In Ground Operation On Dec. 28, 2026 -- He Was NOT Transferred To US",
+      "n": 13,
+      "claim": "Email from irs@service.govdelivery.com Is REAL IRS Address -- Not a 'Trump Accounts' Scam",
       "verdict": "FALSE",
       "source": "Lead Stories",
-      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-us-special-forces-did-not-arrest-cubas-president-in-ground-operation-on-dec-28-2026-he-was-not-transferred-to-us.html",
+      "url": "https://leadstories.com/hoax-alert/2026/12/fact-check-email-from-irsservicegovdeliverycom-is-real-irs-address-not-a-trump-accounts-scam.html",
       "topic": "Politics"
     },
     {
-      "n": 16,
-      "claim": "Old video falsely linked to aftermath of US strikes on Cuba",
+      "n": 14,
+      "claim": "Is Hakeem Jeffries under investigation for warning Cuban leaders of US strikes?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/us-strikes-cuba-video/",
+      "url": "https://www.snopes.com/fact-check/hakeem-jeffries-warn-cuba-strikes/",
+      "topic": "Trending"
+    },
+    {
+      "n": 15,
+      "claim": "Catholic Cardinal Says Zionism Is ‘Not Compatible’ With Christianity",
+      "verdict": "FALSE",
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/29/cardinal-pierbattista-pizzaballa-zionism",
+      "topic": "Trending"
+    },
+    {
+      "n": 16,
+      "claim": "Shedding light on sunscreen myths",
+      "verdict": "FALSE",
+      "source": "Science Feedback",
+      "url": "https://science.feedback.org/shedding-light-on-sunscreen-myths/",
       "topic": "Trending"
     },
     {
       "n": 17,
-      "claim": "Lutnick’s ‘Wildly False’ Climate Change Video",
+      "claim": "of Dhruv Rathee being attacked is morphed using AI",
       "verdict": "FALSE",
-      "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/12/lutnicks-wildly-false-climate-change-video/",
-      "topic": "Science"
+      "source": "Alt News",
+      "url": "https://www.altnews.in/viral-video-of-dhruv-rathee-being-attacked-is-morphed-using-ai/",
+      "topic": "Tech / AI"
     }
   ],
   "reliable": [
     {
       "n": 1,
-      "headline": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "headline": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "topic": "Politics",
-      "published": "2026-12-29T01:41:10+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "topic": "World",
+      "published": "2026-12-30T01:21:28+00:00"
     },
     {
       "n": 2,
-      "headline": "Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+      "headline": "UN Condemns U.S. Strikes while Miami cheers",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
-      "topic": "Politics",
-      "published": "2026-12-29T15:52:49+00:00"
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+      "topic": "World",
+      "published": "2026-12-29T22:11:00+00:00"
     },
     {
       "n": 3,
-      "headline": "Trump defends Cuba strikes, but critics question evidence of weapons threat",
+      "headline": "U.S. stands by Cuba strikes as world leaders voice criticism at United Nations",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/trump-defends-cuba-strikes-but-critics-question-evidence-of-weapons-threat",
-      "topic": "Politics",
-      "published": "2026-12-28T23:55:12+00:00"
+      "url": "https://www.pbs.org/newshour/show/u-s-stands-by-cuba-strikes-as-world-leaders-voice-criticism-at-united-nations",
+      "topic": "Trending",
+      "published": "2026-12-29T23:55:49+00:00"
     },
     {
       "n": 4,
@@ -178,35 +178,35 @@
     },
     {
       "n": 5,
-      "headline": "What did Hasina achieve by trying to enter Bangladesh?",
+      "headline": "Russia attacks Kyiv ahead of New Year ceasefire",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-all-1573-rdf",
-      "topic": "Trending",
-      "published": "2026-12-29T15:51:00+00:00"
+      "url": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf",
+      "topic": "World",
+      "published": "2026-12-30T03:36:00+00:00"
     },
     {
       "n": 6,
-      "headline": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "headline": "Cuba backlash puts distance between US and European allies",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-29T00:02:30+00:00"
+      "published": "2026-12-30T01:33:11+00:00"
     },
     {
       "n": 7,
-      "headline": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+      "headline": "Report says New Jersey organ transplant organization's practices put patients at risk",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
       "topic": "Trending",
-      "published": "2026-12-29T12:28:58+00:00"
+      "published": "2026-12-29T22:08:49+00:00"
     },
     {
       "n": 8,
-      "headline": "Cuba experts weigh in on U.S. strikes and island's future",
+      "headline": "Experts assess fallout and stakes of U.S. strikes on Cuba",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/cuba-experts-weigh-in-on-u-s-strikes-and-islands-future",
+      "url": "https://www.pbs.org/newshour/show/experts-assess-fallout-and-stakes-of-u-s-strikes-on-cuba",
       "topic": "Trending",
-      "published": "2026-12-28T23:50:27+00:00"
+      "published": "2026-12-29T23:50:48+00:00"
     },
     {
       "n": 9,
@@ -218,35 +218,35 @@
     },
     {
       "n": 10,
-      "headline": "Who decides which African stories gain global visibility?",
+      "headline": "US: F-16 fighter jets collide on tarmac of Arizona airport",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/who-decides-which-african-stories-gain-global-visibility/a-80313074?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-29T15:25:00+00:00"
+      "published": "2026-12-30T01:00:00+00:00"
     },
     {
       "n": 11,
-      "headline": "Putin admits Russian cruise missile entered Finnish airspace",
+      "headline": "Cubans tell of anxiety and fears over what could follow US strikes",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-28T20:03:17+00:00"
+      "published": "2026-12-29T21:34:32+00:00"
     },
     {
       "n": 12,
-      "headline": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+      "headline": "Texas Landowners push back against the Trump administration's border wall plans",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
       "topic": "Politics",
-      "published": "2026-12-29T11:20:54+00:00"
+      "published": "2026-12-29T21:46:38+00:00"
     },
     {
       "n": 13,
-      "headline": "News Wrap: Powerful nor'easter batters East Coast",
+      "headline": "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/news-wrap-powerful-noreaster-batters-east-coast",
+      "url": "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal",
       "topic": "Trending",
-      "published": "2026-12-28T23:45:12+00:00"
+      "published": "2026-12-29T23:50:08+00:00"
     },
     {
       "n": 14,
@@ -258,27 +258,27 @@
     },
     {
       "n": 15,
-      "headline": "Spain's King Felipe asks conservative leader Feijoo to form government",
+      "headline": "Nigeria: ADC appeals ruling against presidential candidate",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/nigeria-adc-appeals-ruling-against-presidential-candidate/a-80317544?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-29T15:07:00+00:00"
+      "published": "2026-12-29T21:22:00+00:00"
     },
     {
       "n": 16,
-      "headline": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "headline": "Google says cutting-edge AI code stolen in Christmas hack",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-29T11:19:52+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "topic": "Tech / AI",
+      "published": "2026-12-30T03:43:45+00:00"
     },
     {
       "n": 17,
-      "headline": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+      "headline": "The last working day for Link, the hospital dog",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-      "topic": "Politics",
-      "published": "2026-12-29T10:00:00+00:00"
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog",
+      "topic": "Health",
+      "published": "2026-12-29T21:46:35+00:00"
     }
   ]
 }
