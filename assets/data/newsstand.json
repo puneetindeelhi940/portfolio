@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:49:34Z",
+  "generated_at": "2026-12-31T15:56:31Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -16,30 +16,22 @@
     },
     {
       "n": 2,
-      "claim": "Everything we know about Howard Buffett's philanthropy for Ukraine",
+      "claim": "Does Alaskan law prohibit children from building snowmen taller than them?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/news/2026/12/30/howard-buffett-ukraine/",
+      "url": "https://www.snopes.com/fact-check/alaska-snowman-law/",
       "topic": "Trending"
     },
     {
       "n": 3,
-      "claim": "Did Trump Need Congressional Authorization for Military Strike on Cuba?",
+      "claim": "EXCLUSIVE: Meet The Sleuths Behind The ‘Great AI Audit’ Upending Science",
       "verdict": "FALSE",
-      "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/",
-      "topic": "Politics"
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/30/exclusive-meet-the-sleuths-great-ai-audit-upending-science",
+      "topic": "Tech / AI"
     },
     {
       "n": 4,
-      "claim": "EXCLUSIVE: Daily Caller News Foundation Reporter Detained By Israeli Authorities",
-      "verdict": "FALSE",
-      "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/30/dcnf-reporter-detained-israel-ben-gurion-airport",
-      "topic": "Trending"
-    },
-    {
-      "n": 5,
       "claim": "The reality of solar geoengineering: science against the conspiracy theories",
       "verdict": "FALSE",
       "source": "Science Feedback",
@@ -47,7 +39,7 @@
       "topic": "Science"
     },
     {
-      "n": 6,
+      "n": 5,
       "claim": "Media ran AI generated video as first/exclusive visuals of Sheikh Hasina at Kolkata airport",
       "verdict": "FALSE",
       "source": "Alt News",
@@ -55,7 +47,7 @@
       "topic": "Tech / AI"
     },
     {
-      "n": 7,
+      "n": 6,
       "claim": "Suzy Eddie Izzard is not guest editing Woman’s Hour this Christmas",
       "verdict": "FALSE",
       "source": "Full Fact",
@@ -63,7 +55,7 @@
       "topic": "Trending"
     },
     {
-      "n": 8,
+      "n": 7,
       "claim": "Proof Obamas' Housekeeper Found Dead at Martha's Vineyard Estate",
       "verdict": "FALSE",
       "source": "Lead Stories",
@@ -71,31 +63,23 @@
       "topic": "Trending"
     },
     {
-      "n": 9,
-      "claim": "Is drone in Rubio's post justifying Cuba strikes available to buy online?",
+      "n": 8,
+      "claim": "Was Kobe Bryant's death related to 'Big Pharma' lawsuit? There's no proof",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/news/2026/12/30/cuban-drone-rubio-online/",
+      "url": "https://www.snopes.com/fact-check/kobe-bryant-big-pharma-death/",
+      "topic": "Trending"
+    },
+    {
+      "n": 9,
+      "claim": "DUKE: America Has Become A Nation Of Killjoys",
+      "verdict": "FALSE",
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/31/duke-young-people-socializing-partying-fun-zoning-laws-bars-neighborhood-nuisance",
       "topic": "Trending"
     },
     {
       "n": 10,
-      "claim": "Trump Twists Shared Cost of American Military in South Korea",
-      "verdict": "FALSE",
-      "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/12/trump-twists-shared-cost-of-american-military-in-south-korea/",
-      "topic": "Politics"
-    },
-    {
-      "n": 11,
-      "claim": "Judge Says Trump Media Selling Early Access To President’s Posts Is Likely Unconstitutional",
-      "verdict": "FALSE",
-      "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/30/judge-says-selling-early-access-to-trump-posts-is-likely-unconstitutional",
-      "topic": "Politics"
-    },
-    {
-      "n": 12,
       "claim": "YouTube and TikTok rarely act on climate misinformation, even when it breaks their own rules",
       "verdict": "FALSE",
       "source": "Science Feedback",
@@ -103,7 +87,7 @@
       "topic": "Science"
     },
     {
-      "n": 13,
+      "n": 11,
       "claim": "The curious case of 17 EPICs of Vikas Yadav: Why UP CEO’s explanation does not add up",
       "verdict": "FALSE",
       "source": "Alt News",
@@ -111,7 +95,7 @@
       "topic": "Trending"
     },
     {
-      "n": 14,
+      "n": 12,
       "claim": "Still no evidence for viral ‘idiot’ quote attributed to Donald Trump’s mum",
       "verdict": "UNPROVEN",
       "source": "Full Fact",
@@ -119,7 +103,7 @@
       "topic": "Politics"
     },
     {
-      "n": 15,
+      "n": 13,
       "claim": "Putin Did NOT Issue Official Statement Giving Trump 24-Hour Ultimatum to Withdraw U.S. Troops from Cuba or Face Russia's Arsenal",
       "verdict": "FALSE",
       "source": "Lead Stories",
@@ -127,41 +111,97 @@
       "topic": "Politics"
     },
     {
-      "n": 16,
-      "claim": "Do people really wear diapers in Times Square on New Year's Eve?",
+      "n": 14,
+      "claim": "Does Pangram train its AI detection models on users' content?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/news/2026/12/30/diapers-times-square-new-years-eve/",
+      "url": "https://www.snopes.com/news/2026/12/31/pangram-train-ai-user-content/",
+      "topic": "Tech / AI"
+    },
+    {
+      "n": 15,
+      "claim": "BOEBERT: The Republican Party Isn’t Dead — It Just Failed To Deliver",
+      "verdict": "FALSE",
+      "source": "Check Your Fact",
+      "url": "https://dailycaller.com/2026/12/31/rep-lauren-boebert-republican-party-gop-midterms-president-donald-trump",
+      "topic": "Politics"
+    },
+    {
+      "n": 16,
+      "claim": "Shedding light on sunscreen myths",
+      "verdict": "FALSE",
+      "source": "Science Feedback",
+      "url": "https://science.feedback.org/shedding-light-on-sunscreen-myths/",
       "topic": "Trending"
     },
     {
       "n": 17,
-      "claim": "Lutnick’s ‘Wildly False’ Climate Change Video",
+      "claim": "Hasina return bid: Old video of garment workers’ strike falsely viral",
       "verdict": "FALSE",
-      "source": "FactCheck.org",
-      "url": "https://www.factcheck.org/2026/12/lutnicks-wildly-false-climate-change-video/",
-      "topic": "Science"
+      "source": "Alt News",
+      "url": "https://www.altnews.in/hasina-return-bid-old-video-of-garment-workers-strike-falsely-viral/",
+      "topic": "Trending"
     }
   ],
   "reliable": [
     {
       "n": 1,
-      "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "headline": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2026-12-30T21:03:27+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-31T13:29:33+00:00"
     },
     {
       "n": 2,
-      "headline": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+      "headline": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+      "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
       "topic": "Trending",
-      "published": "2026-12-30T22:44:09+00:00"
+      "published": "2026-12-31T12:23:21+00:00"
     },
     {
       "n": 3,
+      "headline": "WATCH LIVE: Federal planning commission votes on Trump's embattled D.C. construction projects",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/watch-live-federal-planning-commission-votes-on-trumps-embattled-d-c-construction-projects",
+      "topic": "Politics",
+      "published": "2026-12-31T14:56:47+00:00"
+    },
+    {
+      "n": 4,
+      "headline": "After 30 years, is the ANC’s domination of South African politics fading?",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+      "topic": "Trending",
+      "published": "2026-12-31T06:00:44+00:00"
+    },
+    {
+      "n": 5,
+      "headline": "After US airstrikes, an uneasy calm in Havana",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-rdf",
+      "topic": "Trending",
+      "published": "2026-12-31T15:46:00+00:00"
+    },
+    {
+      "n": 6,
+      "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "topic": "Politics",
+      "published": "2026-12-31T12:33:17+00:00"
+    },
+    {
+      "n": 7,
+      "headline": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+      "topic": "Politics",
+      "published": "2026-12-31T11:13:35+00:00"
+    },
+    {
+      "n": 8,
       "headline": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
       "source": "PBS NewsHour",
       "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
@@ -169,39 +209,39 @@
       "published": "2026-12-31T00:47:30+00:00"
     },
     {
-      "n": 4,
-      "headline": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+      "n": 9,
+      "headline": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+      "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
       "topic": "Trending",
-      "published": "2026-12-28T13:00:20+00:00"
+      "published": "2026-12-31T05:00:42+00:00"
     },
     {
-      "n": 5,
-      "headline": "Wallace & Gromit' creator Nick Park knighted by King Charles",
+      "n": 10,
+      "headline": "The world celebrates Beethoven's bicentennial",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/wallace-gromit-creator-nick-park-knighted-by-king-charles/a-80323555?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/the-world-celebrates-beethoven-s-bicentennial/a-80278947?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-31T03:40:00+00:00"
+      "published": "2026-12-31T14:45:00+00:00"
     },
     {
-      "n": 6,
-      "headline": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "n": 11,
+      "headline": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "topic": "Politics",
-      "published": "2026-12-30T16:12:12+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "topic": "World",
+      "published": "2026-12-31T14:55:56+00:00"
     },
     {
-      "n": 7,
-      "headline": "California will ring in the New Year with heavy rain and snow",
+      "n": 12,
+      "headline": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
-      "topic": "Trending",
-      "published": "2026-12-30T19:57:31+00:00"
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
+      "topic": "Celebrity",
+      "published": "2026-12-31T10:00:00+00:00"
     },
     {
-      "n": 8,
+      "n": 13,
       "headline": "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
       "source": "PBS NewsHour",
       "url": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade",
@@ -209,76 +249,36 @@
       "published": "2026-12-31T00:31:26+00:00"
     },
     {
-      "n": 9,
-      "headline": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
-      "topic": "Trending",
-      "published": "2026-12-28T05:00:10+00:00"
-    },
-    {
-      "n": 10,
-      "headline": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf",
-      "topic": "Tech / AI",
-      "published": "2026-12-31T01:31:00+00:00"
-    },
-    {
-      "n": 11,
-      "headline": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "topic": "Politics",
-      "published": "2026-12-30T18:49:24+00:00"
-    },
-    {
-      "n": 12,
-      "headline": "Greetings from Iraq's central marshes, where water is returning after drought",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-      "topic": "Trending",
-      "published": "2026-12-30T17:31:40+00:00"
-    },
-    {
-      "n": 13,
-      "headline": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says",
-      "topic": "Trending",
-      "published": "2026-12-31T00:13:01+00:00"
-    },
-    {
       "n": 14,
-      "headline": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+      "headline": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+      "url": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
       "topic": "Trending",
-      "published": "2026-12-27T16:48:23+00:00"
+      "published": "2026-12-28T13:00:20+00:00"
     },
     {
       "n": 15,
-      "headline": "India sets up commission to redraw country's electoral map",
+      "headline": "Why the synthesizer is the 2027 Instrument of the Year",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/why-the-synthesizer-is-the-2027-instrument-of-the-year/a-80273830?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2026-12-30T23:19:00+00:00"
+      "published": "2026-12-31T14:45:00+00:00"
     },
     {
       "n": 16,
-      "headline": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "headline": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-31T01:52:39+00:00"
+      "published": "2026-12-31T08:35:33+00:00"
     },
     {
       "n": 17,
-      "headline": "Hacker steals Google's powerful AI code, feds search for attacker",
+      "headline": "4 tiny tweaks to help you get back into an old hobby",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
-      "topic": "Tech / AI",
-      "published": "2026-12-30T17:16:54+00:00"
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
+      "topic": "Trending",
+      "published": "2026-12-31T10:00:00+00:00"
     }
   ]
 }
