@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:42:38Z",
+  "generated_at": "2027-01-01T05:05:58Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -32,11 +32,11 @@
     },
     {
       "n": 4,
-      "claim": "Inside The White House Strategy That Helped Turn The Tide On Violent Crime In Two Major Cities",
+      "claim": "Trump Announces EPA Administrator Lee Zeldin Will Serve As Acting UN Ambassador",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/31/trump-admin-memphis-washington-dc-violent-crime-statistics-task-force-national-guard",
-      "topic": "Trending"
+      "url": "https://dailycaller.com/2026/12/31/trump-announces-epa-administrator-as-acting-un-ambassador-lee-zeldin",
+      "topic": "Politics"
     },
     {
       "n": 5,
@@ -72,10 +72,10 @@
     },
     {
       "n": 9,
-      "claim": "Counterfeit squishy toys may contain dangerous chemicals. Here's what to look out for",
+      "claim": "US strikes on Cuba: Our full coverage so far",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/squishy-toys-dangerous-chemicals/",
+      "url": "https://www.snopes.com/collections/us-strikes-cuba/",
       "topic": "Trending"
     },
     {
@@ -128,11 +128,11 @@
     },
     {
       "n": 16,
-      "claim": "Why do people in the US eat black-eyed peas on New Year's Day?",
+      "claim": "Did Trump say Cuba is 'huge' and like Florida 'because it's South'?",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/articles/474725/black-eyed-peas-new-years/",
-      "topic": "Trending"
+      "url": "https://www.snopes.com/fact-check/trump-cuba-huge-florida/",
+      "topic": "Politics"
     },
     {
       "n": 17,
@@ -146,27 +146,27 @@
   "reliable": [
     {
       "n": 1,
-      "headline": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "headline": "At least 60 dead after avalanche buries Kashmir village",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2026-12-31T17:53:40+00:00"
+      "published": "2027-01-01T01:43:18+00:00"
     },
     {
       "n": 2,
-      "headline": "2026 was the year that AI became impossible to ignore",
+      "headline": "The year ahead: What the world can expect in 2027",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-      "topic": "Tech / AI",
-      "published": "2026-12-31T17:31:03+00:00"
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+      "topic": "Trending",
+      "published": "2027-01-01T05:00:00+00:00"
     },
     {
       "n": 3,
-      "headline": "Unemployment benefit applications rise slightly but stay near historic lows",
+      "headline": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/economy/unemployment-benefit-applications-rise-slightly-but-stay-near-historic-lows",
-      "topic": "Trending",
-      "published": "2026-12-31T18:39:13+00:00"
+      "url": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism",
+      "topic": "Politics",
+      "published": "2027-01-01T01:48:42+00:00"
     },
     {
       "n": 4,
@@ -186,27 +186,27 @@
     },
     {
       "n": 6,
-      "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "topic": "Politics",
-      "published": "2026-12-31T12:33:17+00:00"
+      "published": "2027-01-01T04:10:27+00:00"
     },
     {
       "n": 7,
-      "headline": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+      "headline": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
-      "topic": "Trending",
-      "published": "2026-12-31T17:24:51+00:00"
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+      "topic": "Politics",
+      "published": "2026-12-31T23:16:36+00:00"
     },
     {
       "n": 8,
-      "headline": "Massive winter storm drenches Southern California while blizzard conditions hit the mountains",
+      "headline": "Macron says 'history will judge' his 10 years as president in last New Year's Eve address",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains",
-      "topic": "Trending",
-      "published": "2026-12-31T18:16:15+00:00"
+      "url": "https://www.pbs.org/newshour/world/macron-says-history-will-judge-his-10-years-as-president-in-last-new-years-eve-address",
+      "topic": "Politics",
+      "published": "2027-01-01T01:37:12+00:00"
     },
     {
       "n": 9,
@@ -226,27 +226,27 @@
     },
     {
       "n": 11,
-      "headline": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "headline": "The toughest year for Cubans' - BBC reports from Havana",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2026-12-31T20:15:31+00:00"
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2026-12-31T21:09:02+00:00"
     },
     {
       "n": 12,
-      "headline": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+      "headline": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-      "topic": "Trending",
-      "published": "2026-12-31T12:23:21+00:00"
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
+      "topic": "Politics",
+      "published": "2026-12-31T22:52:55+00:00"
     },
     {
       "n": 13,
-      "headline": "Trump signs aviation safety bill based on lessons from 2025 midair collision",
+      "headline": "Exercising to your own playlist is sound advice, research shows. Here's what works best",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision",
-      "topic": "Politics",
-      "published": "2026-12-31T17:55:31+00:00"
+      "url": "https://www.pbs.org/newshour/health/exercising-to-your-own-playlist-is-sound-advice-research-shows-heres-what-works-best",
+      "topic": "Trending",
+      "published": "2027-01-01T00:51:15+00:00"
     },
     {
       "n": 14,
@@ -266,19 +266,19 @@
     },
     {
       "n": 16,
-      "headline": "The toughest year for Cubans' - BBC reports from Havana",
+      "headline": "Trump says US working to get stranded Americans out of Cuba",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2026-12-31T21:09:02+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "topic": "Politics",
+      "published": "2026-12-31T21:46:27+00:00"
     },
     {
       "n": 17,
-      "headline": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+      "headline": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
       "source": "NPR",
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-      "topic": "Politics",
-      "published": "2026-12-31T11:13:35+00:00"
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+      "topic": "Trending",
+      "published": "2026-12-31T22:50:49+00:00"
     }
   ]
 }
