@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:18:31Z",
+  "generated_at": "2027-01-02T04:38:58Z",
   "refresh_hours": 8,
   "counts": {
     "popular": 17,
@@ -16,11 +16,11 @@
     },
     {
       "n": 2,
-      "claim": "USAID directed nearly $1T to George Soros doesn't add up",
+      "claim": "14 claims about Trump's Mar-a-Lago resort, examined",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/usaid-george-soros-money/",
-      "topic": "Trending"
+      "url": "https://www.snopes.com/collections/trump-mar-a-lago/",
+      "topic": "Politics"
     },
     {
       "n": 3,
@@ -32,11 +32,11 @@
     },
     {
       "n": 4,
-      "claim": "Inside The White House Strategy That Helped Turn The Tide On Violent Crime In Two Major Cities",
+      "claim": "US, Israel Resume Major Strikes Against Iran",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2026/12/31/trump-admin-memphis-washington-dc-violent-crime-statistics-task-force-national-guard",
-      "topic": "Trending"
+      "url": "https://dailycaller.com/2027/01/01/us-israel-renew-strikes-iran-operation-true-alliance-mojtaba-khamenei-targeted",
+      "topic": "World"
     },
     {
       "n": 5,
@@ -72,10 +72,10 @@
     },
     {
       "n": 9,
-      "claim": "Why Marco Rubio's story about his parents fleeing Cuba changed",
+      "claim": "USAID directed nearly $1T to George Soros doesn't add up",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/marco-rubio-parents-cuba/",
+      "url": "https://www.snopes.com/fact-check/usaid-george-soros-money/",
       "topic": "Trending"
     },
     {
@@ -88,11 +88,11 @@
     },
     {
       "n": 11,
-      "claim": "Inside The Church That Israeli Settlers Attacked In Palestine",
+      "claim": "Congress Accuses US Hospital Of Signing Deals To Sell Organs To Foreign Nationals",
       "verdict": "FALSE",
       "source": "Check Your Fact",
-      "url": "https://dailycaller.com/2027/01/01/church-israeli-settlers-attack",
-      "topic": "Trending"
+      "url": "https://dailycaller.com/2027/01/01/congress-accuses-montefiore-medical-center-signing-deals-organs-transplant-united-arab-emirates-saudi-arabia-committee-on-ways-and-means-report",
+      "topic": "Health"
     },
     {
       "n": 12,
@@ -128,10 +128,10 @@
     },
     {
       "n": 16,
-      "claim": "Did JK Rowling joke about running over transgender people in the street?",
+      "claim": "Why Marco Rubio's story about his parents fleeing Cuba changed",
       "verdict": "FALSE",
       "source": "Snopes",
-      "url": "https://www.snopes.com/fact-check/jk-rowling-run-over-transgender/",
+      "url": "https://www.snopes.com/fact-check/marco-rubio-parents-cuba/",
       "topic": "Trending"
     },
     {
@@ -146,27 +146,27 @@
   "reliable": [
     {
       "n": 1,
-      "headline": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+      "headline": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "topic": "Politics",
-      "published": "2027-01-01T10:41:37+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2027-01-01T17:37:50+00:00"
     },
     {
       "n": 2,
-      "headline": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+      "headline": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
       "source": "NPR",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+      "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
       "topic": "Trending",
-      "published": "2027-01-01T14:44:40+00:00"
+      "published": "2027-01-02T03:38:24+00:00"
     },
     {
       "n": 3,
-      "headline": "Number of migrants arriving in UK after crossing English Channel fell to 6-year low in 2026",
+      "headline": "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/number-of-migrants-arriving-in-uk-after-crossing-english-channel-fell-to-6-year-low-in-2026",
-      "topic": "Trending",
-      "published": "2027-01-01T15:34:26+00:00"
+      "url": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran",
+      "topic": "Politics",
+      "published": "2027-01-02T02:25:34+00:00"
     },
     {
       "n": 4,
@@ -178,35 +178,35 @@
     },
     {
       "n": 5,
-      "headline": "Family killed as Israeli strikes on Gaza continue",
+      "headline": "US, Israel launch new strikes on Iran",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf",
       "topic": "World",
-      "published": "2027-01-01T12:49:00+00:00"
+      "published": "2027-01-01T23:52:00+00:00"
     },
     {
       "n": 6,
-      "headline": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+      "headline": "Inside Havana shipyard targeted by US strikes",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
       "topic": "Trending",
-      "published": "2027-01-01T13:10:09+00:00"
+      "published": "2027-01-01T17:12:38+00:00"
     },
     {
       "n": 7,
-      "headline": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+      "headline": "Rose Bowl Game postponed as severe weather pummels Southern California",
       "source": "NPR",
-      "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-      "topic": "Politics",
-      "published": "2027-01-01T12:23:19+00:00"
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+      "topic": "Science",
+      "published": "2027-01-02T01:13:46+00:00"
     },
     {
       "n": 8,
-      "headline": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+      "headline": "Live updates: U.S., Israel launch new strikes against Iran",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law",
+      "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
       "topic": "World",
-      "published": "2027-01-01T15:22:52+00:00"
+      "published": "2027-01-02T00:00:21+00:00"
     },
     {
       "n": 9,
@@ -218,35 +218,35 @@
     },
     {
       "n": 10,
-      "headline": "Can Japan break China's grip on rare earths?",
+      "headline": "US, Israel launch strikes on Iran, Trump and Israeli military say",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-all-1573-rdf",
-      "topic": "World",
-      "published": "2027-01-01T12:00:00+00:00"
+      "url": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf",
+      "topic": "Politics",
+      "published": "2027-01-01T22:46:00+00:00"
     },
     {
       "n": 11,
-      "headline": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
+      "headline": "Cuba says drones targeted in US strikes were for 'defensive' use",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "topic": "World",
-      "published": "2027-01-01T15:39:51+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "topic": "Trending",
+      "published": "2027-01-01T18:18:02+00:00"
     },
     {
       "n": 12,
-      "headline": "Pope urges peace and salvation for world dominated by 'worship of power",
+      "headline": "The U.S. and Israel have launched new strikes against Iran",
       "source": "NPR",
-      "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
-      "topic": "Trending",
-      "published": "2027-01-01T11:50:49+00:00"
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+      "topic": "World",
+      "published": "2027-01-01T23:48:46+00:00"
     },
     {
       "n": 13,
-      "headline": "A stark beginning for Palestinians in Gaza as Israeli strikes kill at least 14",
+      "headline": "New U.S. and Israeli strikes on Iran put regional allies on edge",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14",
+      "url": "https://www.pbs.org/newshour/show/new-u-s-and-israeli-strikes-on-iran-put-regional-allies-on-edge",
       "topic": "World",
-      "published": "2027-01-01T15:07:11+00:00"
+      "published": "2027-01-01T23:56:36+00:00"
     },
     {
       "n": 14,
@@ -258,27 +258,27 @@
     },
     {
       "n": 15,
-      "headline": "New Year's Eve: How the world ushered in 2027",
+      "headline": "Severe storm washes out New Year celebrations across California",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/new-year-s-eve-how-the-world-ushered-in-2027/live-80324032?maca=en-rss-en-all-1573-rdf",
+      "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf",
       "topic": "Trending",
-      "published": "2027-01-01T11:43:00+00:00"
+      "published": "2027-01-01T22:38:00+00:00"
     },
     {
       "n": 16,
-      "headline": "Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "headline": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-      "topic": "Trending",
-      "published": "2027-01-01T15:21:46+00:00"
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "topic": "World",
+      "published": "2027-01-01T22:20:53+00:00"
     },
     {
       "n": 17,
-      "headline": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+      "headline": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
       "source": "NPR",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
-      "topic": "Politics",
-      "published": "2027-01-01T09:17:40+00:00"
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+      "topic": "Trending",
+      "published": "2027-01-01T17:24:12+00:00"
     }
   ]
 }
